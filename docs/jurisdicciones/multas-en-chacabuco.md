@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Chacabuco por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas de tránsito en Chacabuco: Juzgado de Faltas, descargo y rutas en InfraccionesBA. Sitio oficial: chacabuco.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en Chacabuco por patente. Datos de organismo local
 | Pagina publica | [patente.ar/multas-en-chacabuco](https://patente.ar/multas-en-chacabuco) |
 | Slug publico | multas-en-chacabuco |
 | Referencia de integracion | infracciones-chacabuco |
-| Ultima actualizacion | 2026-05-20 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Juzgado de Faltas de Chacabuco |
 | Host oficial | chacabuco.gob.ar |
 
@@ -65,20 +65,20 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Juzgado de Faltas de Chacabuco
-- Direccion publicada: Reconquista 26, Chacabuco, Buenos Aires
-- Horario publicado: Atención municipal en días hábiles; consultar canales vigentes en chacabuco.gob.ar
-- Telefono o canal publicado: 2352 43-0000
+- Direccion publicada: San Martín 81, Chacabuco
+- Horario publicado: 7:30 a 12:00
+- Telefono o canal publicado: 02352 47-0308
 - Sitio oficial: [chacabuco.gob.ar](https://chacabuco.gob.ar/)
 
 
 ## Contexto del organismo
 
-El Juzgado de Faltas municipal interviene en actas de tránsito labradas dentro de Chacabuco. El municipio publica atención y trámites locales desde sus canales oficiales.
+El Juzgado de Faltas municipal interviene en actas de tránsito labradas dentro de Chacabuco. El municipio publica atención y trámites locales desde sus canales oficiales. Dirección, horario y teléfono verificados el 25/11/2026 en InfraccionesBA, el listado provincial de juzgados de tránsito.
 
 
 ## Pago online
 
-El municipio no centraliza en la landing oficial un portal único de pago online para todas las actas de tránsito. Si la infracción pertenece a rutas provinciales o nacionales, consultá el organismo emisor o SINAI.
+El municipio no centraliza en la landing oficial un portal único de pago online para todas las actas de tránsito. Si la infracción pertenece a rutas provinciales o nacionales, consultá InfraccionesBA o el organismo emisor.
 
 
 ## Pago presencial
@@ -93,14 +93,14 @@ Las condiciones de pago voluntario surgen del acta o de la liquidación emitida 
 
 ## Descargo
 
-Si considerás que una multa en Chacabuco fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado de Faltas de Chacabuco. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Chacabuco fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado de Faltas de Chacabuco. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Juzgado de Faltas de Chacabuco o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Juzgado de Faltas de Chacabuco o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado de Faltas de Chacabuco, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de Chacabuco, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +128,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Chacabuco, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Chacabuco, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +146,7 @@ Si estás por comprar o vender un vehículo vinculado a Chacabuco, consultá mul
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Chacabuco y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Juzgado de Faltas de Chacabuco.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Juzgado de Faltas de Chacabuco.
 
 
 ## Flujo recomendado
@@ -193,11 +183,11 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Chaca
 
 ### ¿Qué organismo gestiona las multas en Chacabuco?
 
-Las actas municipales se canalizan por Juzgado de Faltas de Chacabuco. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Juzgado de Faltas de Chacabuco. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Chacabuco online?
 
-El municipio no centraliza en la landing oficial un portal único de pago online para todas las actas de tránsito. Si la infracción pertenece a rutas provinciales o nacionales, consultá el organismo emisor o SINAI.
+El municipio no centraliza en la landing oficial un portal único de pago online para todas las actas de tránsito. Si la infracción pertenece a rutas provinciales o nacionales, consultá InfraccionesBA o el organismo emisor.
 
 ## Probar Chacabuco en Playground
 

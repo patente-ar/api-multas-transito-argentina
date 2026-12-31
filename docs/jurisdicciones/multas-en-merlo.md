@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-merlo/
 
 # API multas en Merlo por patente
 
-Consultá tus multas de tránsito en Merlo por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Merlo, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-merlo`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-merlo`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Merlo por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en Merlo: Secretaría Contravencional, descargo y rutas en InfraccionesBA. Sitio oficial: merlo.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Merlo por patente. Información oficial, pago, 
 | Pagina publica | [patente.ar/multas-en-merlo](https://patente.ar/multas-en-merlo) |
 | Slug publico | multas-en-merlo |
 | Referencia de integracion | infracciones-merlo |
-| Ultima actualizacion | 2026-07-01 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Merlo |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Secretaría Contravencional |
 | Host oficial | merlo.gob.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Merlo y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,21 +64,21 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Merlo
+- Organismo o fuente informativa: Secretaría Contravencional
 - Direccion publicada: Bartolomé Mitre 150
-- Horario publicado: Lunes a viernes de 8:00 a 14:00 hs
+- Horario publicado: 8:00 a 14:00
 - Telefono o canal publicado: 0220 485-8444
 - Sitio oficial: [merlo.gob.ar](https://www.merlo.gob.ar/)
 
 
 ## Contexto del organismo
 
-InfraccionesBA publica la Secretaría Contravencional de Merlo como referencia municipal para actas locales. Si una multa fue emitida por el Municipio de Merlo, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor.
+InfraccionesBA, el listado provincial de juzgados de tránsito, publica la Secretaría Contravencional de Merlo para actas locales y el Juzgado Provincial de Merlo, con asiento en Moreno, para infracciones provinciales. Si una multa fue emitida por el Municipio de Merlo, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Dirección, horario y teléfono verificados el 25/11/2026 en InfraccionesBA.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Merlo. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de Merlo, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de Merlo. Si existe liquidación digital, usá únicamente el enlace publicado por la Municipalidad de Merlo, InfraccionesBA o el organismo emisor del acta.
 
 
 ## Pago presencial
@@ -93,14 +93,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Merlo fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Merlo o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Merlo fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de la Secretaría Contravencional de Merlo o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de Merlo o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de Merlo o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Merlo d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Merlo, puede no tramitarse por el canal local de Merlo. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de Merlo, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +131,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Merlo, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Merlo, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +143,10 @@ Si estás por comprar o vender un vehículo vinculado a Merlo, consultá multas 
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Merlo y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de Merlo.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Ingresá la patente para revisar las infracciones que informe Provincia de Buenos Aires. La cobertura depende de qué actas publique.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de Merlo.
 
 
 ## Flujo recomendado
@@ -181,15 +181,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en Merlo por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Merlo, vas a ver las infracciones disponibles y el organismo que interviene.
+Buscá por patente las actas que publique Provincia de Buenos Aires. Para confirmar las demás infracciones de Merlo, consultá al organismo emisor.
 
 ### ¿Qué organismo gestiona las multas en Merlo?
 
-Las actas se gestionan por el organismo emisor. Para Merlo, esta landing usa como fuente oficial Municipalidad de Merlo; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona la Municipalidad de Merlo; las infracciones en rutas provinciales o nacionales las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32) y se consultan en InfraccionesBA.
 
 ### ¿Puedo pagar multas de Merlo online?
 
-Usá solo canales oficiales publicados por Municipalidad de Merlo, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Municipalidad de Merlo, InfraccionesBA o el organismo que figure en el acta.
 
 ## Probar Merlo en Playground
 

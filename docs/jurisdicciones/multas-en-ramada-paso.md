@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Ramada Paso por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Multas de tránsito en Ramada Paso: Código de Faltas Municipal (Ordenanza 005/2025), radares en la RN 12 y consulta desde ramadapaso.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en Ramada Paso por patente. Datos de organismo loc
 | Pagina publica | [patente.ar/multas-en-ramada-paso](https://patente.ar/multas-en-ramada-paso) |
 | Slug publico | multas-en-ramada-paso |
 | Referencia de integracion | infracciones-ramada-paso |
-| Ultima actualizacion | 2026-07-01 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Municipio de Ramada Paso |
-| Host oficial | munired.mcypcorrientes.gob.ar/municipios-de-corrientes/ramada-paso |
+| Host oficial | ramadapaso.gob.ar |
 
 ## Endpoint API
 
@@ -65,20 +65,17 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Municipio de Ramada Paso
-- Direccion publicada: No publicada en la fuente oficial consultada
-- Horario publicado: No publicado en la fuente oficial consultada
-- Telefono o canal publicado: No publicado en la fuente oficial consultada
-- Sitio oficial: [munired.mcypcorrientes.gob.ar/municipios-de-corrientes/ramada-paso](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/ramada-paso)
+- Sitio oficial: [ramadapaso.gob.ar](https://ramadapaso.gob.ar/)
 
 
 ## Contexto del organismo
 
-Para actas municipales labradas en Ramada Paso, la gestión corresponde al municipio o al área local indicada en la notificación. La fuente oficial disponible no publica un portal específico de juzgado de faltas o pago online.
+El Concejo Deliberante de Ramada Paso sancionó el 10/03/2025 el Código de Faltas Municipal (Ordenanza 005/2025), publicado en el sitio oficial ramadapaso.gob.ar, que fija las multas en unidades fijas (U.F.); el municipio no publica el valor de la U.F. ni un juzgado de faltas en texto legible. La Disposición 9/2023 de la Agencia Nacional de Seguridad Vial (ANSV), publicada en el Boletín Oficial el 10/01/2023, homologó y autorizó al municipio a usar dos cinemómetros en la Ruta Nacional 12, km 1082,1 y 1082,2. Si una multa fue emitida por el Municipio de Ramada Paso, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de Ramada Paso o el indicado en la notificación.
 
 
 ## Pago online
 
-No hay un portal municipal oficial de pago online publicado para Ramada Paso en la fuente oficial consultada.
+El sitio oficial de la Municipalidad de Ramada Paso (ramadapaso.gob.ar) tiene un botón «Consulta infracciones» que lleva a un portal externo de consulta de infracciones. Entrá desde el sitio municipal; para un acta de otro organismo, usá el canal del emisor o SINAI.
 
 
 ## Pago presencial
@@ -93,14 +90,14 @@ Las condiciones de pago voluntario deben surgir del acta o liquidación oficial;
 
 ## Descargo
 
-Si considerás que una multa en Ramada Paso fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Municipio de Ramada Paso. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Ramada Paso fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de Ramada Paso. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Municipio de Ramada Paso o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Municipio de Ramada Paso o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Municipio de Ramada Paso, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de Ramada Paso, puede no tramitarse por el canal local de Ramada Paso. La Agencia Nacional de Seguridad Vial autorizó al municipio a usar cinemómetros en la Ruta Nacional 12 (Disposición 9/2023, Boletín Oficial del 10/01/2023), así que una fotomulta en esa ruta puede ser municipal. Ante la duda, mirá el organismo emisor que figura en el acta o consultá SINAI. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Ramada Paso, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Ramada Paso, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a Ramada Paso, consultá m
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Ramada Paso y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Municipio de Ramada Paso.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Municipio de Ramada Paso.
 
 
 ## Flujo recomendado
@@ -192,7 +179,7 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Ramad
 
 ### ¿Qué organismo gestiona las multas en Ramada Paso?
 
-Las actas municipales se canalizan por Municipio de Ramada Paso. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Municipio de Ramada Paso. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Ramada Paso online?
 

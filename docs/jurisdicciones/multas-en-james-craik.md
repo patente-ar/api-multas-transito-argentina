@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-james-craik/
 
 # API multas en James Craik por patente
 
-Consultá tus multas de tránsito en James Craik por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en James Craik, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-james-craik`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-james-craik`.
 
 ## Resumen local
 
-Consultá multas de tránsito en James Craik por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en James Craik: la Municipalidad no publica juzgado de faltas; cómo pagar y hacer el descargo. Sitio oficial: cba.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en James Craik por patente. Información oficial, 
 | Pagina publica | [patente.ar/multas-en-james-craik](https://patente.ar/multas-en-james-craik) |
 | Slug publico | multas-en-james-craik |
 | Referencia de integracion | infracciones-james-craik |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de James Craik |
-| Host oficial | jamescraik.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipalidad de James Craik |
+| Host oficial | cba.gov.ar |
 
 ## Endpoint API
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para James Craik y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de James Craik
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de James Craik antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de James Craik antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de James Craik antes de gestionar un acta.
-- Sitio oficial: [jamescraik.gob.ar](https://jamescraik.gob.ar/)
+- Organismo o fuente informativa: Municipalidad de James Craik
+- Sitio oficial: [cba.gov.ar](https://www.cba.gov.ar/municipios-y-comunas/)
 
 
 ## Contexto del organismo
 
-Municipalidad de James Craik es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de James Craik, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+No se encontró un sitio oficial de la Municipalidad de James Craik ni otra fuente oficial que nombre un juzgado de faltas. Si una multa fue emitida por el Municipio de James Craik, el trámite de pago, liquidación o descargo debe seguir el canal oficial de la Municipalidad de James Craik o el indicado en la notificación.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de James Craik. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de James Craik, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de James Craik. Si existe liquidación digital, usá únicamente el enlace publicado por la Municipalidad de James Craik, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de James Craik. Presentate solo ante el canal indicado por Municipalidad de James Craik o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de James Craik. Presentate solo ante el canal indicado por la Municipalidad de James Craik o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en James Craik fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de James Craik o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en James Craik fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de la Municipalidad de James Craik o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de James Craik o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de James Craik o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en James C
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de James Craik, puede no tramitarse por el canal local de James Craik. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a la Municipalidad de James Craik, puede no tramitarse por el canal local de James Craik. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a James Craik, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a James Craik, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a James Craik, consultá m
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de James Craik y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de James Craik.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de James Craik.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en James Craik por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para James Craik, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en James Craik.
 
 ### ¿Qué organismo gestiona las multas en James Craik?
 
-Las actas se gestionan por el organismo emisor. Para James Craik, esta landing usa como fuente oficial Municipalidad de James Craik; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona el municipio de James Craik; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de James Craik online?
 
-Usá solo canales oficiales publicados por Municipalidad de James Craik, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Municipalidad de James Craik, SINAI o el organismo que figure en el acta.
 
 ## Probar James Craik en Playground
 

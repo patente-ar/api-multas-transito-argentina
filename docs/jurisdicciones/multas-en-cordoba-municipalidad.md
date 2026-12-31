@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-cordoba-municipalidad/
 
 # API multas en Córdoba Capital por patente
 
-Consultá gratis tus multas de tránsito en Córdoba Capital en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Qué organismo resuelve las multas de tránsito en Córdoba Capital, cómo pagarlas, dónde presentar un descargo, cómo funciona el estacionamiento medido y qué plazos rigen.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-cordoba-municipalidad`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-cordoba-municipalidad`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Córdoba Capital por patente. Tribunal Administrativo de Faltas, descargo online, pago voluntario 40%.
+Cómo consultar y pagar multas de tránsito en Córdoba Capital. Tribunal Administrativo de Faltas, descargo online, pago voluntario 40%.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá gratis multas de tránsito en Córdoba Capital por patente. Tribunal A
 | Pagina publica | [patente.ar/multas-en-cordoba-municipalidad](https://patente.ar/multas-en-cordoba-municipalidad) |
 | Slug publico | multas-en-cordoba-municipalidad |
 | Referencia de integracion | infracciones-cordoba-municipalidad |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Tribunal Administrativo Municipal de Faltas de la Ciudad de Córdoba |
 | Host oficial | tribunaldefaltas.cordoba.gov.ar |
 
@@ -65,15 +65,15 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Tribunal Administrativo Municipal de Faltas de la Ciudad de Córdoba
-- Direccion publicada: Avellaneda 439, B° Centro, Córdoba
-- Horario publicado: Lunes a viernes de 7:30 a 19:30 hs
-- Telefono o canal publicado: (0351) 428-5600 int. 3119 / WhatsApp (0351) 6100527 / 6100528
+- Direccion publicada: Avellaneda 439, B° Alberdi, Córdoba
+- Horario publicado: Turno mañana de 8:00 a 14:00 y turno tarde de 14:00 a 20:00
+- Telefono o canal publicado: (0351) 428-5600, con el interno de cada juzgado (en la sede: 3002, 3005, 3107 o 3114)
 - Sitio oficial: [tribunaldefaltas.cordoba.gov.ar](https://tribunaldefaltas.cordoba.gov.ar)
 
 
 ## Contexto del organismo
 
-El Tribunal Administrativo Municipal de Faltas de la Ciudad de Córdoba es el organismo encargado de juzgar las infracciones al Código de Convivencia Ciudadana, incluidas las faltas de tránsito en el ejido urbano. Cuenta con Portal Ciudadano de Descargos online, Centro de Monitoreo Urbano y Cámara de Apelaciones de Faltas. Si preferís evitar la fila, consultá gratis tus multas en Córdoba Capital online desde Patente.ar antes de acercarte.
+El Tribunal Administrativo Municipal de Faltas de la Ciudad de Córdoba de Córdoba Capital es el organismo encargado de juzgar las infracciones al Código de Convivencia Ciudadana, incluidas las faltas de tránsito en el ejido urbano. Cuenta con Portal Ciudadano de Descargos online, Centro de Monitoreo Urbano y Cámara de Apelaciones de Faltas. Si preferís evitar la fila, consultá tus multas en Córdoba Capital online desde Patente.ar antes de acercarte. Dirección, horario y teléfono verificados el 25/11/2026 en tribunaldefaltas.cordoba.gov.ar.
 
 
 ## Pago online
@@ -93,12 +93,12 @@ La Ciudad de Córdoba aplica un descuento del 40% sobre el monto de la multa por
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada, podés presentar un descargo a través del Portal Ciudadano de Descargos en tribunaldefaltas.cordoba.gov.ar o presencialmente en Avellaneda 439. Antes de iniciar, consultá gratis tus multas en Córdoba Capital desde Patente.ar.
+Si considerás que una multa fue mal labrada, podés presentar un descargo a través del Portal Ciudadano de Descargos en tribunaldefaltas.cordoba.gov.ar o presencialmente en Avellaneda 439. Antes de iniciar, consultá tus multas en Córdoba Capital desde Patente.ar.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** 5 días hábiles desde la notificación del acta para presentar el descargo.
+- **Presentarte dentro del plazo:** Si la notificación no fija otro plazo, tenés 3 días hábiles para comparecer ante el Tribunal y hacer el descargo. Podés presentarlo de forma digital en el portal del Tribunal.
 - **Reunir la documentación:** DNI, cédula del vehículo, licencia de conducir y toda documentación que respalde tu defensa.
 - **Presentar el descargo:** Online en el Portal Ciudadano de Descargos (firma digital) o presencial en Avellaneda 439, mesa de entradas del Tribunal.
 - **Resolución y apelación:** El Juez de Faltas evaluará el descargo. En caso de rechazo, podés apelar ante la Cámara de Apelaciones de Faltas y, en última instancia, ante el Poder Judicial provincial.
@@ -111,14 +111,13 @@ Las multas de tránsito en la Ciudad de Córdoba siguen los plazos establecidos 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta.
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
+- **Plazo para presentar descargo:** 3 días hábiles, si la notificación no fija otro plazo.
+- **Prescripción:** La prescripción depende del tipo de falta y de la normativa nacional, provincial o municipal aplicable.
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la ciudad de Córdoba (como la Autopista Córdoba - Carlos Paz, la Avenida de Circunvalación o las rutas que ingresan a la ciudad), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en el Tribunal Administrativo de Faltas. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+El portal del Tribunal muestra las actas de la Justicia Administrativa de Faltas de la Ciudad de Córdoba. En las rutas provinciales y nacionales controla la Policía Caminera con la Ley provincial de tránsito 8560, y esas multas se pagan en Rentas Córdoba. Si el acta la labró otra autoridad, el organismo emisor figura en el acta; si esa jurisdicción está adherida al sistema nacional, podés consultarla en SINAI. Referencia: [www.rentascordoba.gob.ar](https://www.rentascordoba.gob.ar/emisiontributaria/ver-y-pagar/caminera).
 
 
 ## Controles frecuentes
@@ -128,26 +127,16 @@ Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Córdoba Capital, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Si estás por comprar o vender un vehículo en Córdoba Capital, es fundamental verificar que no tenga multas de tránsito pendientes. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
 
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
+- Las multas en situación regular no frenan la transferencia en el Registro
+- En la consulta por patente pueden aparecer multas que el vendedor no declaró
 - Verificar multas antes de la compra evita sorpresas y gastos no previstos
 
 
@@ -204,7 +193,7 @@ Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto e
 
 ### ¿Cómo consultar multas en Córdoba Capital por DNI?
 
-Actualmente, la consulta de multas en Córdoba Capital se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Tribunal Administrativo Municipal de Faltas con tu DNI.
+No en el portal de la Municipalidad de Córdoba, que busca sólo por dominio. Las multas de la Policía Caminera, que son provinciales, sí se buscan por DNI o CUIT en Rentas Córdoba (rentascordoba.gob.ar). En Patente.ar la búsqueda es por patente.
 
 ## Probar Córdoba Capital en Playground
 

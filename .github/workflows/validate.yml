@@ -7,7 +7,7 @@ on:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,4 +18,10 @@ jobs:
           python-version: "3.12"
       - run: node --check examples/node/consulta.mjs
       - run: node --check webhooks/node/verify-signature.mjs
-      - run: python -m py_compile examples/python/consulta.py webhooks/python/verify_signature.py
+      - run: node --check webhooks/node/verify-signature.test.mjs
+      - run: node webhooks/node/verify-signature.test.mjs
+      - run: python -m py_compile examples/python/consulta.py webhooks/python/verify_signature.py webhooks/python/test_verify_signature.py
+      - run: python webhooks/python/test_verify_signature.py
+      - run: php -l webhooks/php/verify_signature.php
+      - run: php -l webhooks/php/test_verify_signature.php
+      - run: php webhooks/php/test_verify_signature.php

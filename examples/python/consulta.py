@@ -13,7 +13,7 @@ if not api_key:
 
 payload = {
   "patente": [
-    "AB123CD"
+    "LNM632"
   ]
 }
 

@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-catamarca/
 
 # API multas en Catamarca por patente
 
-Consultá tus multas de tránsito en Catamarca por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Catamarca, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-catamarca`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-catamarca`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Catamarca por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Catamarca: ninguna fuente oficial nombra quién juzga las actas provinciales; cómo ubicar al emisor, pagar y hacer el descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Catamarca por patente. Información oficial, pa
 | Pagina publica | [patente.ar/multas-en-catamarca](https://patente.ar/multas-en-catamarca) |
 | Slug publico | multas-en-catamarca |
 | Referencia de integracion | infracciones-catamarca |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de Catamarca |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Gobierno de la Provincia de Catamarca |
 | Host oficial | catamarca.gob.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Catamarca y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de Catamarca
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Catamarca antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Catamarca antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Catamarca antes de gestionar un acta.
+- Organismo o fuente informativa: Gobierno de la Provincia de Catamarca
 - Sitio oficial: [catamarca.gob.ar](https://www.catamarca.gob.ar/)
 
 
 ## Contexto del organismo
 
-Gobierno de Catamarca es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de Catamarca, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+Ninguna fuente oficial consultada nombra el organismo que juzga las infracciones de tránsito provinciales en Catamarca. La provincia adhirió a la Ley Nacional de Tránsito 24.449 por la Ley Provincial 4909, según la Disposición 29/2026 de la Agencia Nacional de Seguridad Vial (Boletín Oficial del 02/02/2026). El organismo emisor figura en el acta: el pago, la liquidación o el descargo siguen el canal que indique la notificación.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Catamarca. Si existe liquidación digital, usá únicamente el enlace publicado por Gobierno de Catamarca, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de Catamarca. Si existe liquidación digital, usá únicamente el enlace publicado por el Gobierno de la Provincia de Catamarca, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Catamarca. Presentate solo ante el canal indicado por Gobierno de Catamarca o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Catamarca. Presentate solo ante el canal indicado por el Gobierno de la Provincia de Catamarca o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Catamarca fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de Catamarca o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Catamarca fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del organismo emisor o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Gobierno de Catamarca o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por el Gobierno de la Provincia de Catamarca o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Catamar
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de Catamarca, puede no tramitarse por el canal local de Catamarca. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a la Provincia de Catamarca, puede no tramitarse por el canal local de Catamarca. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Catamarca, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Catamarca, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Catamarca, consultá mul
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de Catamarca y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de Catamarca.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por el Gobierno de la Provincia de Catamarca.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones informadas por organismos de alcance provinc
 
 ### ¿Cómo consultar multas en Catamarca por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Catamarca, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Catamarca.
 
 ### ¿Qué organismo gestiona las multas en Catamarca?
 
-Las actas se gestionan por el organismo emisor. Para Catamarca, esta landing usa como fuente oficial Gobierno de Catamarca; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Ninguna fuente oficial consultada nombra el organismo provincial que juzga las infracciones de tránsito en Catamarca. El organismo emisor figura en el acta: las infracciones de un municipio o de controles nacionales pueden corresponder a otra autoridad o a SINAI.
 
 ### ¿Puedo pagar multas de Catamarca online?
 
-Usá solo canales oficiales publicados por Gobierno de Catamarca, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por el Gobierno de la Provincia de Catamarca, SINAI o el organismo que figure en el acta.
 
 ## Probar Catamarca en Playground
 

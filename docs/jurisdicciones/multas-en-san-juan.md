@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-san-juan/
 
 # API multas en San Juan por patente
 
-Consultá tus multas de tránsito en San Juan por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en San Juan, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-san-juan`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-san-juan`.
 
 ## Resumen local
 
-Consultá multas de tránsito en San Juan por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en San Juan: Juzgados de Faltas Provinciales, sede, horarios, consulta por acta y pago en Ciudadano Digital.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en San Juan por patente. Información oficial, pag
 | Pagina publica | [patente.ar/multas-en-san-juan](https://patente.ar/multas-en-san-juan) |
 | Slug publico | multas-en-san-juan |
 | Referencia de integracion | infracciones-san-juan |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de San Juan |
-| Host oficial | sanjuan.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgados de Faltas Provinciales |
+| Host oficial | serviciosmingobierno.sanjuan.gov.ar |
 
 ## Endpoint API
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para San Juan y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,26 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de San Juan
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de San Juan antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de San Juan antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de San Juan antes de gestionar un acta.
-- Sitio oficial: [sanjuan.gob.ar](https://sj.sanjuan.gob.ar/)
+- Organismo o fuente informativa: Juzgados de Faltas Provinciales
+- Direccion publicada: Av. Libertador General San Martín Oeste 750, Centro Cívico, 3.er piso, núcleos 5 y 6, San Juan
+- Horario publicado: 1.º: lunes a viernes de 8:00 a 12:30. 2.º: lunes a viernes de 8:00 a 12:00 y de 14:30 a 18:00. 3.º: de 8:00 a 12:30 y de 14:00 a 18:00
+- Telefono o canal publicado: 1.º: 430-6746. 2.º: 430-5650 y 430-5651. 3.º: 430-5640
+- Sitio oficial: [serviciosmingobierno.sanjuan.gov.ar](https://serviciosmingobierno.sanjuan.gov.ar/Transito_4/view_5/)
 
 
 ## Contexto del organismo
 
-Gobierno de San Juan es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de San Juan, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+Los Juzgados de Faltas Provinciales 1.º, 2.º y 3.º, del Ministerio de Gobierno, juzgan las actas que labra la Policía de San Juan dentro de su jurisdicción. Las actas se consultan por número en su sistema online y se pagan en Ciudadano Digital. Dirección y teléfonos verificados el 25/11/2026 en sisanjuan.gob.ar (nota del 08/06/2026); horarios, en la nota del 13/09/2025.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de San Juan. Si existe liquidación digital, usá únicamente el enlace publicado por Gobierno de San Juan, SINAI o el organismo emisor del acta.
+Las actas de la Policía de San Juan se consultan por número en el sistema online de los Juzgados de Faltas Provinciales (serviciosmingobierno.sanjuan.gov.ar) y se pagan en Ciudadano Digital, en «Mis Deudas», opción «Actas de Infracción a la Ley de Tránsito».
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de San Juan. Presentate solo ante el canal indicado por Gobierno de San Juan o por la notificación recibida, con dominio, DNI y número de acta.
+Los Juzgados de Faltas Provinciales atienden en Av. Libertador General San Martín Oeste 750, Centro Cívico, 3.er piso, núcleos 5 y 6. Llevá dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +93,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en San Juan fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de San Juan o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Juan fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de los Juzgados de Faltas Provinciales de San Juan o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Gobierno de San Juan o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por los Juzgados de Faltas Provinciales de San Juan o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en San Jua
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de San Juan, puede no tramitarse por el canal local de San Juan. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a los Juzgados de Faltas Provinciales de San Juan, puede no tramitarse por el canal local de San Juan. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +131,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Juan, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Juan, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +143,10 @@ Si estás por comprar o vender un vehículo vinculado a San Juan, consultá mult
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de San Juan y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de San Juan.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por los Juzgados de Faltas Provinciales de San Juan.
 
 
 ## Flujo recomendado
@@ -181,15 +181,15 @@ Esta guía aplica para infracciones informadas por organismos de alcance provinc
 
 ### ¿Cómo consultar multas en San Juan por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San Juan, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en San Juan.
 
 ### ¿Qué organismo gestiona las multas en San Juan?
 
-Las actas se gestionan por el organismo emisor. Para San Juan, esta landing usa como fuente oficial Gobierno de San Juan; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Los Juzgados de Faltas Provinciales 1.º, 2.º y 3.º, del Ministerio de Gobierno, juzgan las actas que labra la Policía de San Juan dentro de su jurisdicción. El organismo emisor figura en el acta: las infracciones de un municipio o de controles nacionales pueden corresponder a otra autoridad o a SINAI.
 
 ### ¿Puedo pagar multas de San Juan online?
 
-Usá solo canales oficiales publicados por Gobierno de San Juan, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por los Juzgados de Faltas Provinciales de San Juan, SINAI o el organismo que figure en el acta.
 
 ## Probar San Juan en Playground
 

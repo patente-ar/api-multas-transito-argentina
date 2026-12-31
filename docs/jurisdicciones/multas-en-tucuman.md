@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-tucuman/
 
 # API multas en Tucumán por patente
 
-Consultá tus multas de tránsito en Tucumán por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Tucumán, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-tucuman`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-tucuman`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Tucumán por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Tucumán: el acta dice si la labró la Provincia o un municipio y ante quién pagar o hacer el descargo. Sitio oficial: tucuman.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Tucumán por patente. Información oficial, pag
 | Pagina publica | [patente.ar/multas-en-tucuman](https://patente.ar/multas-en-tucuman) |
 | Slug publico | multas-en-tucuman |
 | Referencia de integracion | infracciones-tucuman |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de Tucumán |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Organismo emisor del acta (Provincia de Tucumán o municipio) |
 | Host oficial | tucuman.gob.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Tucumán y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,16 +64,13 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de Tucumán
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Tucumán antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Tucumán antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Tucumán antes de gestionar un acta.
+- Organismo o fuente informativa: Organismo emisor del acta (Provincia de Tucumán o municipio)
 - Sitio oficial: [tucuman.gob.ar](https://www.tucuman.gob.ar/)
 
 
 ## Contexto del organismo
 
-Gobierno de Tucumán es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de Tucumán, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+En Tucumán, las actas las puede labrar la Provincia o cada municipio. El trámite de pago o descargo se hace ante el organismo que figura en el acta. Patente.ar no publica un organismo provincial único porque no lo encontró en una fuente oficial.
 
 
 ## Pago online
@@ -93,7 +90,7 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Tucumán fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de Tucumán o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Tucumán fue mal labrada o tenés documentación para impugnarla, presentá el descargo ante el organismo que figura en el acta o por el medio que indique la notificación. Antes, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Tucumá
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de Tucumán, puede no tramitarse por el canal local de Tucumán. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en una ruta nacional o por una autoridad distinta del organismo que figura en tu consulta, puede tramitarse por otro canal. En ese caso consultá SINAI o al organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Tucumán, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Tucumán, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,9 +140,9 @@ Si estás por comprar o vender un vehículo vinculado a Tucumán, consultá mult
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de Tucumán y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
 - **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de Tucumán.
 
 
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones informadas por organismos de alcance provinc
 
 ### ¿Cómo consultar multas en Tucumán por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Tucumán, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Tucumán.
 
 ### ¿Qué organismo gestiona las multas en Tucumán?
 
-Las actas se gestionan por el organismo emisor. Para Tucumán, esta landing usa como fuente oficial Gobierno de Tucumán; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las provinciales las gestiona el Gobierno de Tucumán; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de Tucumán online?
 
-Usá solo canales oficiales publicados por Gobierno de Tucumán, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por Gobierno de Tucumán, SINAI o el organismo que figure en el acta.
 
 ## Probar Tucumán en Playground
 

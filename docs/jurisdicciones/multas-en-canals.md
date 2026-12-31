@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-canals/
 
 # API multas en Canals por patente
 
-Consultá tus multas de tránsito en Canals por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Canals, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-canals`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-canals`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Canals por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Canals: la Municipalidad no publica juzgado de faltas; cómo pagar y hacer el descargo. Sitio oficial: canals.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en Canals por patente. Información oficial, pago,
 | Pagina publica | [patente.ar/multas-en-canals](https://patente.ar/multas-en-canals) |
 | Slug publico | multas-en-canals |
 | Referencia de integracion | infracciones-canals |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Canals |
-| Host oficial | municipalidadcanals.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipalidad de Canals |
+| Host oficial | canals.gob.ar |
 
 ## Endpoint API
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Canals y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Canals
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Canals antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Canals antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Canals antes de gestionar un acta.
-- Sitio oficial: [municipalidadcanals.gob.ar](https://municipalidadcanals.gob.ar/)
+- Organismo o fuente informativa: Municipalidad de Canals
+- Sitio oficial: [canals.gob.ar](https://canals.gob.ar/)
 
 
 ## Contexto del organismo
 
-Municipalidad de Canals es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de Canals, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+El boletín de decretos de la Municipalidad de Canals (abril de 2026) nombra el cargo de Juez de Faltas, pero no publica un juzgado con nombre propio; por eso esta ficha nombra a la Municipalidad. Si una multa fue emitida por el Municipio de Canals, el trámite de pago, liquidación o descargo debe seguir el canal oficial de la Municipalidad de Canals o el indicado en la notificación.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Canals. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de Canals, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de Canals. Si existe liquidación digital, usá únicamente el enlace publicado por la Municipalidad de Canals, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Canals. Presentate solo ante el canal indicado por Municipalidad de Canals o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Canals. Presentate solo ante el canal indicado por la Municipalidad de Canals o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Canals fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Canals o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Canals fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de la Municipalidad de Canals o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de Canals o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de Canals o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Canals 
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Canals, puede no tramitarse por el canal local de Canals. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a la Municipalidad de Canals, puede no tramitarse por el canal local de Canals. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Canals, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Canals, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Canals, consultá multas
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Canals y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de Canals.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de Canals.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en Canals por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Canals, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Canals.
 
 ### ¿Qué organismo gestiona las multas en Canals?
 
-Las actas se gestionan por el organismo emisor. Para Canals, esta landing usa como fuente oficial Municipalidad de Canals; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona la Municipalidad de Canals; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de Canals online?
 
-Usá solo canales oficiales publicados por Municipalidad de Canals, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Municipalidad de Canals, SINAI o el organismo que figure en el acta.
 
 ## Probar Canals en Playground
 

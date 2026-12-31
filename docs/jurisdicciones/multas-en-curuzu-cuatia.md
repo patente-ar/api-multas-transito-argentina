@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-curuzu-cuatia/
 
 # API multas en Curuzú Cuatiá por patente
 
-Consultá tus multas de tránsito en Curuzú Cuatiá por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Curuzú Cuatiá, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-curuzu-cuatia`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-curuzu-cuatia`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Curuzú Cuatiá por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Curuzú Cuatiá: Dirección de Tránsito, radares municipales en las RN 14 y 119 y consulta desde curuzu.gob.ar. Pago y descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en Curuzú Cuatiá por patente. Información ofici
 | Pagina publica | [patente.ar/multas-en-curuzu-cuatia](https://patente.ar/multas-en-curuzu-cuatia) |
 | Slug publico | multas-en-curuzu-cuatia |
 | Referencia de integracion | infracciones-curuzu-cuatia |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Curuzú Cuatiá |
-| Host oficial | munired.mcypcorrientes.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipio de Curuzú Cuatiá |
+| Host oficial | curuzu.gob.ar |
 
 ## Endpoint API
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Curuzú Cuatiá y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Curuzú Cuatiá
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - Curuzú Cuatiá antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - Curuzú Cuatiá antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - Curuzú Cuatiá antes de gestionar un acta.
-- Sitio oficial: [munired.mcypcorrientes.gob.ar](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/curuzu-cuatia)
+- Organismo o fuente informativa: Municipio de Curuzú Cuatiá
+- Sitio oficial: [curuzu.gob.ar](https://curuzu.gob.ar/)
 
 
 ## Contexto del organismo
 
-Munired Corrientes - Curuzú Cuatiá es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de Curuzú Cuatiá, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+El sitio oficial de la Municipalidad de Curuzú Cuatiá (curuzu.gob.ar) incluye una Dirección de Tránsito y Seguridad Vial en su organigrama y no nombra un juzgado de faltas. El municipio adhirió a las Leyes Nacionales de Tránsito 24.449 y 26.363 por las Ordenanzas 1373/96 y 2750/11, según la Disposición 619/2012 de la Agencia Nacional de Seguridad Vial (ANSV). La Disposición ANSV 271/2026, publicada en el Boletín Oficial el 07/09/2026, homologó y autorizó al municipio a usar cinemómetros en la Ruta Nacional 14, km 437,6 y 438,2, y en la Ruta Nacional 119, km 31,7. Si una multa fue emitida por el Municipio de Curuzú Cuatiá, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de Curuzú Cuatiá o el indicado en la notificación.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Curuzú Cuatiá. Si existe liquidación digital, usá únicamente el enlace publicado por Munired Corrientes - Curuzú Cuatiá, SINAI o el organismo emisor del acta.
+El sitio oficial de la Municipalidad de Curuzú Cuatiá (curuzu.gob.ar) tiene un botón «Infracciones» que lleva a un portal externo de consulta de infracciones. Entrá desde el sitio municipal; para un acta de otro organismo, usá el canal del emisor o SINAI.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Curuzú Cuatiá. Presentate solo ante el canal indicado por Munired Corrientes - Curuzú Cuatiá o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Curuzú Cuatiá. Presentate solo ante el canal indicado por el Municipio de Curuzú Cuatiá o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Curuzú Cuatiá fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Curuzú Cuatiá o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Curuzú Cuatiá fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de Curuzú Cuatiá o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Munired Corrientes - Curuzú Cuatiá o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por el Municipio de Curuzú Cuatiá o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Curuzú
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Curuzú Cuatiá, puede no tramitarse por el canal local de Curuzú Cuatiá. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de Curuzú Cuatiá, puede no tramitarse por el canal local de Curuzú Cuatiá. La Agencia Nacional de Seguridad Vial autorizó al municipio a usar cinemómetros en la Ruta Nacional 14 y en la Ruta Nacional 119 (Disposición 271/2026, Boletín Oficial del 07/09/2026), así que una fotomulta en esas rutas puede ser municipal. Ante la duda, mirá el organismo emisor que figura en el acta o consultá SINAI. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Curuzú Cuatiá, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Curuzú Cuatiá, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Curuzú Cuatiá, consult
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Curuzú Cuatiá y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Munired Corrientes - Curuzú Cuatiá.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Ingresá la patente para revisar las infracciones que informe SINAI. La cobertura depende de qué actas publique.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por el Municipio de Curuzú Cuatiá.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en Curuzú Cuatiá por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Curuzú Cuatiá, vas a ver las infracciones disponibles y el organismo que interviene.
+Buscá por patente las actas que publique SINAI. Para confirmar las demás infracciones de Curuzú Cuatiá, consultá al organismo emisor.
 
 ### ¿Qué organismo gestiona las multas en Curuzú Cuatiá?
 
-Las actas se gestionan por el organismo emisor. Para Curuzú Cuatiá, esta landing usa como fuente oficial Munired Corrientes - Curuzú Cuatiá; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona el Municipio de Curuzú Cuatiá; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de Curuzú Cuatiá online?
 
-Usá solo canales oficiales publicados por Munired Corrientes - Curuzú Cuatiá, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por el Municipio de Curuzú Cuatiá, SINAI o el organismo que figure en el acta.
 
 ## Probar Curuzú Cuatiá en Playground
 

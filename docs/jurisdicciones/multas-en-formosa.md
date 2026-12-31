@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-formosa/
 
 # API multas en Formosa por patente
 
-Consultá tus multas de tránsito en Formosa por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Formosa, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-formosa`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-formosa`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Formosa por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en Formosa: los Juzgados de Paz juzgan las actas; en la capital se turnan el N.º 1 y el N.º 2.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en Formosa por patente. Información oficial, pago
 | Pagina publica | [patente.ar/multas-en-formosa](https://patente.ar/multas-en-formosa) |
 | Slug publico | multas-en-formosa |
 | Referencia de integracion | infracciones-formosa |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de Formosa |
-| Host oficial | formosa.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgados de Paz |
+| Host oficial | Poder Judicial de Formosa (SIAC) |
 
 ## Endpoint API
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Formosa y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de Formosa
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Formosa antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Formosa antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Formosa antes de gestionar un acta.
-- Sitio oficial: [formosa.gob.ar](https://www.formosa.gob.ar/)
+- Organismo o fuente informativa: Juzgados de Paz
+- Sitio oficial: [Poder Judicial de Formosa (SIAC)](https://www.jusformosa.gob.ar/fx/oficinasjudiciales/siac/seguridadtransito.pdf)
 
 
 ## Contexto del organismo
 
-Gobierno de Formosa es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de Formosa, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+Según el Servicio de Información y Atención al Ciudadano (SIAC) del Poder Judicial de Formosa, los Juzgados de Paz de cada jurisdicción son competentes en las infracciones a la Ley de Tránsito, por la Acordada 2489 del Superior Tribunal de Justicia (punto 8, 28/03/2007) y el Decreto Provincial 1503/98. En la ciudad de Formosa se turnan el Juzgado de Paz N.º 1, en los meses impares, y el N.º 2, en los pares. El documento no tiene fecha y no publica la sede ni el teléfono de los juzgados.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Formosa. Si existe liquidación digital, usá únicamente el enlace publicado por Gobierno de Formosa, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de Formosa. Si existe liquidación digital, usá únicamente el enlace publicado por los Juzgados de Paz de Formosa, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Formosa. Presentate solo ante el canal indicado por Gobierno de Formosa o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Formosa. Presentate solo ante el canal indicado por los Juzgados de Paz de Formosa o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Formosa fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de Formosa o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Formosa fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de los Juzgados de Paz de Formosa o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Gobierno de Formosa o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por los Juzgados de Paz de Formosa o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Formosa
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de Formosa, puede no tramitarse por el canal local de Formosa. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a los Juzgados de Paz de Formosa, puede no tramitarse por el canal local de Formosa. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Formosa, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Formosa, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Formosa, consultá multa
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de Formosa y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de Formosa.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Ingresá la patente para revisar las infracciones que informe SINAI. La cobertura depende de qué actas publique.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por los Juzgados de Paz de Formosa.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones informadas por organismos de alcance provinc
 
 ### ¿Cómo consultar multas en Formosa por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Formosa, vas a ver las infracciones disponibles y el organismo que interviene.
+Buscá por patente las actas que publique SINAI. Para confirmar las demás infracciones de Formosa, consultá al organismo emisor.
 
 ### ¿Qué organismo gestiona las multas en Formosa?
 
-Las actas se gestionan por el organismo emisor. Para Formosa, esta landing usa como fuente oficial Gobierno de Formosa; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Según el Servicio de Información y Atención al Ciudadano (SIAC) del Poder Judicial de Formosa, los Juzgados de Paz de cada jurisdicción son competentes en las infracciones a la Ley de Tránsito, por la Acordada 2489 del Superior Tribunal de Justicia (punto 8, 28/03/2007) y el Decreto Provincial 1503/98. El organismo emisor figura en el acta: las infracciones de un municipio o de controles nacionales pueden corresponder a otra autoridad o a SINAI.
 
 ### ¿Puedo pagar multas de Formosa online?
 
-Usá solo canales oficiales publicados por Gobierno de Formosa, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por los Juzgados de Paz de Formosa, SINAI o el organismo que figure en el acta.
 
 ## Probar Formosa en Playground
 

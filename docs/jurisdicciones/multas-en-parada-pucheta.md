@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Parada Pucheta por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Multas de tránsito en Parada Pucheta: radares municipales autorizados por la ANSV en la RN 14, km 454,3, y cómo pagar o hacer el descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en Parada Pucheta por patente. Datos de organismo 
 | Pagina publica | [patente.ar/multas-en-parada-pucheta](https://patente.ar/multas-en-parada-pucheta) |
 | Slug publico | multas-en-parada-pucheta |
 | Referencia de integracion | infracciones-parada-pucheta |
-| Ultima actualizacion | 2026-07-01 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Municipio de Parada Pucheta |
 | Host oficial | munired.mcypcorrientes.gob.ar/municipios-de-corrientes/parada-pucheta |
 
@@ -65,15 +65,12 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Municipio de Parada Pucheta
-- Direccion publicada: No publicada en la fuente oficial consultada
-- Horario publicado: No publicado en la fuente oficial consultada
-- Telefono o canal publicado: No publicado en la fuente oficial consultada
 - Sitio oficial: [munired.mcypcorrientes.gob.ar/municipios-de-corrientes/parada-pucheta](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/parada-pucheta)
 
 
 ## Contexto del organismo
 
-Parada Pucheta debe consultarse por canales municipales para actas locales. La fuente oficial disponible no publica un portal específico de juzgado de faltas o pago online de infracciones municipales.
+La ficha del Municipio de Parada Pucheta en Munired, el portal de municipios de la Provincia de Corrientes, no nombra un juzgado ni un tribunal de faltas. La Disposición 331/2022 de la Agencia Nacional de Seguridad Vial (ANSV), publicada en el Boletín Oficial el 10/05/2022, homologó y autorizó al municipio a usar dos cinemómetros fijos en la Ruta Nacional 14, km 454,3. Si una multa fue emitida por el Municipio de Parada Pucheta, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de Parada Pucheta o el indicado en la notificación.
 
 
 ## Pago online
@@ -93,14 +90,14 @@ Las condiciones de pago voluntario deben surgir del acta o liquidación oficial;
 
 ## Descargo
 
-Si considerás que una multa en Parada Pucheta fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Municipio de Parada Pucheta. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Parada Pucheta fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de Parada Pucheta. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Municipio de Parada Pucheta o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Municipio de Parada Pucheta o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Municipio de Parada Pucheta, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de Parada Pucheta, puede no tramitarse por el canal local de Parada Pucheta. La Agencia Nacional de Seguridad Vial autorizó al municipio a usar cinemómetros en la Ruta Nacional 14 (Disposición 331/2022, Boletín Oficial del 10/05/2022), así que una fotomulta en esa ruta puede ser municipal. Ante la duda, mirá el organismo emisor que figura en el acta o consultá SINAI. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Parada Pucheta, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Parada Pucheta, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a Parada Pucheta, consult�
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Parada Pucheta y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Municipio de Parada Pucheta.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Municipio de Parada Pucheta.
 
 
 ## Flujo recomendado
@@ -192,7 +179,7 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Parad
 
 ### ¿Qué organismo gestiona las multas en Parada Pucheta?
 
-Las actas municipales se canalizan por Municipio de Parada Pucheta. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Municipio de Parada Pucheta. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Parada Pucheta online?
 

@@ -1,0 +1,9 @@
+{
+  "timestamp": "1767225600",
+  "nowSeconds": 1767225600,
+  "toleranceSeconds": 300,
+  "secret": "whsec_test_0123456789abcdefghijklmnopqrstuvwxyz",
+  "rawBody": "{\"api\":\"infracciones\",\"requestId\":\"req_test\",\"timestamp\":\"2026-01-01T00:00:00.000Z\",\"status\":\"completed\",\"results\":{\"csv\":null,\"xlsx\":null,\"error\":null,\"zips\":[],\"jurisdictions\":\"caba\",\"credits_used\":1,\"credits_left\":9}}",
+  "digest": "0d7beda378a816310200370b0d9bff6dd07efbc9d7d971f4e49eaba599928862",
+  "signatureHeader": "v2=0d7beda378a816310200370b0d9bff6dd07efbc9d7d971f4e49eaba599928862"
+}

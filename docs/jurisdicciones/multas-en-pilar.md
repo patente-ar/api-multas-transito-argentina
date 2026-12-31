@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-pilar/
 
 # API multas en Pilar por patente
 
-Consultá tus multas de tránsito en Pilar por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Pilar, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-pilar`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-pilar`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Pilar por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en Pilar: Juzgados de Faltas Municipales 1 y 2, descargo y rutas en InfraccionesBA. Sitio oficial: pilar.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Pilar por patente. Información oficial, pago, 
 | Pagina publica | [patente.ar/multas-en-pilar](https://patente.ar/multas-en-pilar) |
 | Slug publico | multas-en-pilar |
 | Referencia de integracion | infracciones-pilar |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Pilar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgados de Faltas Municipales 1 y 2 |
 | Host oficial | pilar.gov.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Pilar y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Pilar
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Pilar antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Pilar antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Pilar antes de gestionar un acta.
+- Organismo o fuente informativa: Juzgados de Faltas Municipales 1 y 2
 - Sitio oficial: [pilar.gov.ar](https://pilar.gov.ar/)
 
 
 ## Contexto del organismo
 
-Municipalidad de Pilar es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de Pilar, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+El Municipio de Pilar publica los Juzgados de Faltas Municipales 1 y 2 en su trámite de libre deuda de multas. Si una multa fue emitida por el Municipio de Pilar, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Pilar. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de Pilar, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de Pilar. Si existe liquidación digital, usá únicamente el enlace publicado por la Municipalidad de Pilar, InfraccionesBA o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Pilar. Presentate solo ante el canal indicado por Municipalidad de Pilar o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Pilar. Presentate solo ante el canal indicado por la Municipalidad de Pilar o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Pilar fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Pilar o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Pilar fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de los Juzgados de Faltas Municipales 1 y 2 de Pilar o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de Pilar o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de Pilar o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Pilar d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Pilar, puede no tramitarse por el canal local de Pilar. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de Pilar, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Pilar, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Pilar, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Pilar, consultá multas 
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Pilar y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de Pilar.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de Pilar.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en Pilar por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Pilar, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Pilar.
 
 ### ¿Qué organismo gestiona las multas en Pilar?
 
-Las actas se gestionan por el organismo emisor. Para Pilar, esta landing usa como fuente oficial Municipalidad de Pilar; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona la Municipalidad de Pilar; las infracciones en rutas provinciales o nacionales las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32) y se consultan en InfraccionesBA.
 
 ### ¿Puedo pagar multas de Pilar online?
 
-Usá solo canales oficiales publicados por Municipalidad de Pilar, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Municipalidad de Pilar, InfraccionesBA o el organismo que figure en el acta.
 
 ## Probar Pilar en Playground
 

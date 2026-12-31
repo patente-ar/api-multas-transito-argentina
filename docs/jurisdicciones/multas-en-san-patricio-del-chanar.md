@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en San Patricio del Chañar por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en San Patricio del Chañar: la Municipalidad no publica juzgado de faltas; cómo pagar y hacer el descargo. Sitio oficial: neuquen.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en San Patricio del Chañar por patente. Informaci
 | Pagina publica | [patente.ar/multas-en-san-patricio-del-chanar](https://patente.ar/multas-en-san-patricio-del-chanar) |
 | Slug publico | multas-en-san-patricio-del-chanar |
 | Referencia de integracion | infracciones-san-patricio-del-chanar |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de San Patricio del Chañar |
-| Host oficial | sanpatriciodelchanar.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipalidad de San Patricio del Chañar |
+| Host oficial | neuquen.gob.ar |
 
 ## Endpoint API
 
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de San Patricio del Chañar
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de San Patricio del Chañar antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de San Patricio del Chañar antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de San Patricio del Chañar antes de gestionar un acta.
-- Sitio oficial: [sanpatriciodelchanar.gob.ar](https://sanpatriciodelchanar.gob.ar/)
+- Organismo o fuente informativa: Municipalidad de San Patricio del Chañar
+- Sitio oficial: [neuquen.gob.ar](https://www.neuquen.gob.ar/municipios/)
 
 
 ## Contexto del organismo
 
-Municipalidad de San Patricio del Chañar es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de San Patricio del Chañar, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+El directorio de municipios del Gobierno del Neuquén lista la Municipalidad de San Patricio del Chañar, pero ninguna fuente oficial consultada nombra un juzgado de faltas. Si una multa fue emitida por el Municipio de San Patricio del Chañar, el trámite de pago, liquidación o descargo debe seguir el canal oficial de la Municipalidad de San Patricio del Chañar o el indicado en la notificación.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de San Patricio del Chañar. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de San Patricio del Chañar, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de San Patricio del Chañar. Si existe liquidación digital, usá únicamente el enlace publicado por la Municipalidad de San Patricio del Chañar, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de San Patricio del Chañar. Presentate solo ante el canal indicado por Municipalidad de San Patricio del Chañar o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de San Patricio del Chañar. Presentate solo ante el canal indicado por la Municipalidad de San Patricio del Chañar o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en San Patricio del Chañar fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de San Patricio del Chañar o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Patricio del Chañar fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de la Municipalidad de San Patricio del Chañar o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de San Patricio del Chañar o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de San Patricio del Chañar o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en San Pat
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de San Patricio del Chañar, puede no tramitarse por el canal local de San Patricio del Chañar. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a la Municipalidad de San Patricio del Chañar, puede no tramitarse por el canal local de San Patricio del Chañar. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Patricio del Chañar, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Patricio del Chañar, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -146,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a San Patricio del Chañar
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de San Patricio del Chañar y cruza el dominio con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de San Patricio del Chañar.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de San Patricio del Chañar.
 
 
 ## Flujo recomendado
@@ -185,11 +182,11 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San P
 
 ### ¿Qué organismo gestiona las multas en San Patricio del Chañar?
 
-Las actas se gestionan por el organismo emisor. Para San Patricio del Chañar, esta landing usa como fuente oficial Municipalidad de San Patricio del Chañar; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona el municipio de San Patricio del Chañar; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de San Patricio del Chañar online?
 
-Usá solo canales oficiales publicados por Municipalidad de San Patricio del Chañar, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Municipalidad de San Patricio del Chañar, SINAI o el organismo que figure en el acta.
 
 ## Probar San Patricio del Chañar en Playground
 

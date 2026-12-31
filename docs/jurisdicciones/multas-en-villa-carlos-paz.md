@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Villa Carlos Paz por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en Villa Carlos Paz: Tribunal Administrativo de Faltas y descargo. Sitio oficial: villacarlospaz.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Villa Carlos Paz por patente. Información ofic
 | Pagina publica | [patente.ar/multas-en-villa-carlos-paz](https://patente.ar/multas-en-villa-carlos-paz) |
 | Slug publico | multas-en-villa-carlos-paz |
 | Referencia de integracion | infracciones-villa-carlos-paz |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Villa Carlos Paz |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Tribunal Administrativo de Faltas |
 | Host oficial | villacarlospaz.gov.ar |
 
 ## Endpoint API
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Villa Carlos Paz
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Villa Carlos Paz antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Villa Carlos Paz antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de Villa Carlos Paz antes de gestionar un acta.
+- Organismo o fuente informativa: Tribunal Administrativo de Faltas
 - Sitio oficial: [villacarlospaz.gov.ar](https://www.villacarlospaz.gov.ar/)
 
 
 ## Contexto del organismo
 
-Municipalidad de Villa Carlos Paz es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de Villa Carlos Paz, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La Carta Orgánica Municipal de Villa Carlos Paz organiza la Justicia Administrativa de Faltas y nombra el Tribunal Administrativo de Faltas. Si una multa fue emitida por el Municipio de Villa Carlos Paz, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Villa Carlos Paz. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de Villa Carlos Paz, SINAI o el organismo emisor del acta.
+La Municipalidad de Villa Carlos Paz publica la consulta y el pago de deudas en municipalidad.com/cpaz/deuda. Ahí está el rubro «Multas», con búsqueda por número de acta. Para controles en rutas provinciales o nacionales, seguí lo que indique el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Villa Carlos Paz. Presentate solo ante el canal indicado por Municipalidad de Villa Carlos Paz o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Villa Carlos Paz. Presentate solo ante el canal indicado por la Municipalidad de Villa Carlos Paz o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Villa Carlos Paz fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Villa Carlos Paz o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Villa Carlos Paz fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Tribunal Administrativo de Faltas de Villa Carlos Paz o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de Villa Carlos Paz o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de Villa Carlos Paz o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Villa C
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Villa Carlos Paz, puede no tramitarse por el canal local de Villa Carlos Paz. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Tribunal Administrativo de Faltas de Villa Carlos Paz, puede no tramitarse por el canal local de Villa Carlos Paz. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Villa Carlos Paz, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Villa Carlos Paz, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -146,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a Villa Carlos Paz, consul
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Villa Carlos Paz y cruza el dominio con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de Villa Carlos Paz.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de Villa Carlos Paz.
 
 
 ## Flujo recomendado
@@ -185,11 +182,11 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Villa
 
 ### ¿Qué organismo gestiona las multas en Villa Carlos Paz?
 
-Las actas se gestionan por el organismo emisor. Para Villa Carlos Paz, esta landing usa como fuente oficial Municipalidad de Villa Carlos Paz; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona la Municipalidad de Villa Carlos Paz; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de Villa Carlos Paz online?
 
-Usá solo canales oficiales publicados por Municipalidad de Villa Carlos Paz, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Sí. La Municipalidad publica la consulta y el pago de multas en municipalidad.com/cpaz/deuda, rubro «Multas», con el número de acta. Si el acta la labró otra autoridad, pagala por el canal que indique ese organismo.
 
 ## Probar Villa Carlos Paz en Playground
 

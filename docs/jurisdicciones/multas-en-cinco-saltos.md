@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Cinco Saltos por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Multas de tránsito en Cinco Saltos: la Municipalidad no publica juzgado de faltas; cómo pagar y hacer el descargo. Sitio oficial: cincosaltos.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en Cinco Saltos por patente. Datos de organismo lo
 | Pagina publica | [patente.ar/multas-en-cinco-saltos](https://patente.ar/multas-en-cinco-saltos) |
 | Slug publico | multas-en-cinco-saltos |
 | Referencia de integracion | infracciones-cinco-saltos |
-| Ultima actualizacion | 2026-05-20 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Municipalidad de Cinco Saltos |
 | Host oficial | cincosaltos.gob.ar |
 
@@ -65,20 +65,17 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Municipalidad de Cinco Saltos
-- Direccion publicada: No publicada en la fuente oficial consultada
-- Horario publicado: No publicado en la fuente oficial consultada
-- Telefono o canal publicado: No publicado en la fuente oficial consultada
 - Sitio oficial: [cincosaltos.gob.ar](https://cincosaltos.gob.ar/)
 
 
 ## Contexto del organismo
 
-Las infracciones municipales de tránsito en Cinco Saltos se gestionan por los canales locales de la Municipalidad. La fuente oficial consultada no publica un portal específico de juzgado de faltas o pago online de multas municipales.
+Las infracciones municipales de tránsito en Cinco Saltos las gestiona la Municipalidad. Su sitio oficial enlaza una consulta de infracciones en línea, en consultainfracciones.com.ar.
 
 
 ## Pago online
 
-La fuente oficial municipal consultada no publica un portal único de pago online de multas de tránsito. Patente.ar consulta por patente y muestra los datos disponibles cuando la jurisdicción devuelve información.
+El sitio oficial de la Municipalidad de Cinco Saltos enlaza una «Consulta de Infracciones» en consultainfracciones.com.ar, donde podés ver tus actas. Si esa consulta no te ofrece pagar tu acta, seguí lo que indique la notificación o consultá en la Municipalidad.
 
 
 ## Pago presencial
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Cinco Saltos, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Cinco Saltos, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -198,7 +185,7 @@ Las actas municipales se canalizan por Municipalidad de Cinco Saltos. Las infrac
 
 ### ¿Puedo pagar multas de Cinco Saltos online?
 
-La fuente oficial municipal consultada no publica un portal único de pago online de multas de tránsito. Patente.ar consulta por patente y muestra los datos disponibles cuando la jurisdicción devuelve información.
+El sitio oficial de la Municipalidad de Cinco Saltos enlaza una «Consulta de Infracciones» en consultainfracciones.com.ar, donde podés ver tus actas. Si esa consulta no te ofrece pagar tu acta, seguí lo que indique la notificación o consultá en la Municipalidad.
 
 ## Probar Cinco Saltos en Playground
 

@@ -1,27 +1,27 @@
 ---
-title: "API multas en Buenos Aires por patente"
-description: "Documentacion para integrar consulta de multas de transito en Buenos Aires por patente con la API de patente.ar."
+title: "API multas en Provincia de Buenos Aires por patente"
+description: "Documentacion para integrar consulta de multas de transito en Provincia de Buenos Aires por patente con la API de patente.ar."
 permalink: /jurisdicciones/multas-en-buenos-aires/
 ---
 
-# API multas en Buenos Aires por patente
+# API multas en Provincia de Buenos Aires por patente
 
-Consultá gratis tus multas de tránsito en Buenos Aires en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Las multas de rutas y autopistas se consultan en InfraccionesBA, el sitio oficial de la Provincia, con la patente o el documento. Las de calles y avenidas las tiene cada municipio.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-buenos-aires`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-buenos-aires`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Buenos Aires por patente. Justicia Administrativa Provincial, SINAI, Ley 13.927, descargo en 5 días.
+Dónde consultar las multas de la Provincia de Buenos Aires por patente o DNI, cómo pagarlas con 50% de descuento y ante qué juzgado hacer el descargo.
 
 | Dato | Valor |
 | --- | --- |
-| Jurisdiccion | Buenos Aires |
+| Jurisdiccion | Provincia de Buenos Aires |
 | Pagina publica | [patente.ar/multas-en-buenos-aires](https://patente.ar/multas-en-buenos-aires) |
 | Slug publico | multas-en-buenos-aires |
 | Referencia de integracion | infracciones-buenos-aires |
-| Ultima actualizacion | 2026-04-29 |
-| Organismo o fuente | Justicia Administrativa de Infracciones de Tránsito Provincial |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Justicia Administrativa de Infracciones de Tránsito de la Provincia de Buenos Aires |
 | Host oficial | infraccionesba.gba.gob.ar |
 
 ## Endpoint API
@@ -53,110 +53,86 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Justicia Administrativa de Infracciones de Tránsito Provincial
-- Direccion publicada: Sede central: calle 6 N°928, La Plata (Dirección Provincial de Política y Seguridad Vial)
-- Horario publicado: Lunes a viernes de 8:30 a 13:30 hs (verificar por sede)
-- Telefono o canal publicado: (0221) 427-0034 (internos 2304/2307)
+- Organismo o fuente informativa: Justicia Administrativa de Infracciones de Tránsito de la Provincia de Buenos Aires
+- Direccion publicada: Juzgado Provincial La Plata: Av. 7 N.º 540, entre 42 y 43. Las otras ocho sedes están arriba.
+- Horario publicado: De 8:00 a 14:00 en La Plata, Mar del Plata, Bahía Blanca, Azul, Dolores y Moreno. De 8:30 a 14:30 en Chivilcoy, General Pacheco (con turno previo) y la Ciudad de Buenos Aires.
+- Telefono o canal publicado: 0800-222-0024 (mesa de ayuda de InfraccionesBA)
 - Sitio oficial: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar)
 
 
 ## Contexto del organismo
 
-La Justicia Administrativa de Infracciones de Tránsito Provincial es el organismo creado por la Ley 13.927 para juzgar las infracciones cometidas en rutas, caminos, autopistas y semiautopistas provinciales o nacionales en el territorio de la Provincia de Buenos Aires. Funciona con varios Juzgados Administrativos distribuidos por la provincia (La Plata, Mar del Plata, Bahía Blanca, Azul, Don Torcuato y otros). Las infracciones cometidas dentro del ejido urbano de cada partido se gestionan en su Juzgado de Faltas Municipal. Si preferís evitar la fila, consultá gratis tus multas desde Patente.ar antes de acercarte.
+La creó la Ley 13.927 para juzgar las infracciones de rutas y autopistas de la Provincia. Tiene nueve juzgados: La Plata (Av. 7 N.º 540), Mar del Plata (Av. Independencia 2846, primer piso), Bahía Blanca (O’Higgins 247), Azul (España 581), Dolores (Castelli 265), Junín (atiende en Chivilcoy, Av. Avellaneda 23), Merlo (en Moreno, Av. Victorica 1128), San Isidro (en General Pacheco, Av. Boulogne Sur Mer 1275) y Lomas de Zamora (en la Ciudad de Buenos Aires, Av. Callao 237). Sedes y horarios verificados el 31/12/2026 en InfraccionesBA.
 
 
 ## Pago online
 
-La Provincia de Buenos Aires habilita la consulta y pago online de multas a través del portal infraccionesba.gba.gob.ar, donde podés consultar por patente y abonar con tarjeta o generar boleta. También se acepta el pago en Registros Seccionales del Automotor por convenio con DNRPA.
+En InfraccionesBA, con débito, crédito, Debin o home banking (Red Link o Pago Mis Cuentas). El pago tarda unas 72 horas en acreditarse. Las cuotas las otorga el juez recién cuando vence el pago voluntario, y pedirlas implica reconocer la deuda y renunciar al descargo.
 
 
 ## Pago presencial
 
-El pago presencial se realiza en cualquier Juzgado Administrativo de Infracciones de Tránsito Provincial habilitado, en las cajas municipales habilitadas o en Registros Seccionales del Automotor de la provincia.
+Con el cupón que genera InfraccionesBA, en Banco Provincia, Provincia Net, Rapipago, Pago Fácil o cajeros de la red Link. También se aceptan pagos en los Registros Seccionales del Automotor, por convenio con la DNRPA.
 
 
 ## Pago voluntario o descuento
 
-La adhesión a un plan de pago voluntario en infraccionesba.gba.gob.ar implica el reconocimiento de la deuda. Las condiciones de descuento por pronto pago varían según el tipo de falta y deben verificarse al momento del trámite.
+El pago voluntario cuesta la mitad del monto mínimo de la infracción (Decreto 532/09, Anexo I, art. 33 b, texto del Decreto 1350/2018). En las fotomultas el vencimiento viene impreso; en las actas hechas a mano son 30 días hábiles. Pagar equivale a aceptar la falta. Vencido el plazo, el cupón sale actualizado y sin descuento. Si la notificación no llegó o llegó vencida, revisá en Mi Web si podés activar la prórroga, que conserva el 50 %.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante la Justicia Administrativa de Infracciones de Tránsito Provincial. Antes de ir, consultá gratis tus multas en la Provincia de Buenos Aires desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+El descargo de una multa provincial va al juzgado que figura en el acta, no al municipio. Para una municipal, buscá el juzgado de faltas de ese partido.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo.
-- **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
-- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de la Justicia Administrativa de Infracciones de Tránsito Provincial.
-- **Resolución:** la Justicia Administrativa de Infracciones de Tránsito Provincial evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
+- **Mirá hasta cuándo tenés:** Cuando vence el pago voluntario empiezan a correr 15 días para presentarlo (Decreto 532/09, Anexo I, art. 35). La fecha exacta está en tu notificación.
+- **Juntá los datos:** Número de causa, nombre del titular, DNI y patente, más las pruebas que tengas. Si ya habías vendido el auto, sumá la denuncia de venta.
+- **Presentalo:** En persona o por escrito en el juzgado, o con el descargo web de InfraccionesBA. Si vivís a más de 60 km, podés mandarlo por correo postal.
+- **Esperá la resolución:** Si el juez te condena, tenés 5 días desde la notificación para pedir revocatoria o apelar, y hay que fundarlo en el mismo pedido (Ley 13.927, art. 40).
 
 
 ## Plazos
 
-Las multas de tránsito en la Provincia de Buenos Aires siguen los plazos establecidos por la normativa provincial (Ley 13.927 de la Provincia de Buenos Aires) y la ordenanza municipal vigente.
+Rigen la Ley 13.927 de la Provincia y la Ley nacional 24.449.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (Ley 13.927).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves desde la fecha del acta (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449, art. 89).
+- **Plazo para presentar descargo:** 15 días desde que vence el pago voluntario (Decreto 532/09, Anexo I, art. 35).
+- **Licencia retenida:** 30 días corridos para presentarte en el juzgado. A los 90 días, la licencia se destruye.
+- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley nacional 24.449, art. 89).
+- **Prescripción de la multa firme:** 5 años para la sanción, sea la falta leve o grave (Ley nacional 24.449, art. 89).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan el territorio de la Provincia de Buenos Aires (como la Ruta Nacional 9 (Panamericana), la Autopista Buenos Aires - La Plata, la Ruta Nacional 3, la Ruta Nacional 226 y otras), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en la Justicia Administrativa de Infracciones de Tránsito Provincial. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Lo que define dónde se juzga una multa es la vía, no el partido que figura en el acta: si fue en una ruta o autopista, es provincial (Ley 13.927, art. 32). Si la ruta es nacional y vivís en una provincia adherida al sistema de cooperación, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
+- Fotomultas en rutas y autopistas
+- Exceso de velocidad
 - Controles provinciales
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Buenos Aires, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Justicia Administrativa de Infracciones de Tránsito Provincial de la Provincia de Buenos Aires.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Buenos Aires y otros municipios.
 
 
 ## Flujo recomendado
@@ -167,48 +143,33 @@ Si estás por comprar o vender un vehículo en Buenos Aires, es fundamental veri
 4. Validar la firma HMAC SHA-256 del webhook.
 5. Relacionar el resultado con la orden, cliente, vehiculo o legajo interno.
 
-## Partidos y departamentos de la Provincia de Buenos Aires
-
-Esta guía aplica para infracciones de tránsito en toda la Provincia de Buenos Aires
-
-- La Plata
-- Mar del Plata
-- Bahía Blanca
-- Tandil
-- Quilmes
-- La Matanza
-- Lomas de Zamora
-- Tigre
-- Pilar
-- Junín
-
 
 ## Jurisdicciones cercanas o relacionadas
 
 - [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
 - [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
+- [Consultar multas en Bahía Blanca por patente](https://patente.ar/multas-en-bahia-blanca)
+- [Consultar multas en Berisso por patente](https://patente.ar/multas-en-berisso)
 - [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
-- [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
 
 
 ## Preguntas frecuentes para integradores
 
-### ¿Cómo puedo saber si tengo multas en Buenos Aires?
+### ¿Cómo consultar multas en PBA (provincia de Buenos Aires) por patente?
 
-Podés consultar si tu vehículo tiene multas de tránsito en Buenos Aires ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las infracciones registradas en Justicia Administrativa de Infracciones de Tránsito Provincial y te muestra el detalle de cada acta pendiente.
+Entrá a InfraccionesBA, elegí la búsqueda por dominio y escribí la patente. Vas a ver las actas de rutas y autopistas. Las de calles y avenidas están en el sistema de cada municipio. Si no sabés dónde fue, el informe de Patente.ar busca la patente en la Provincia y en los municipios que tiene integrados.
 
-### ¿Qué necesito para consultar multas en Buenos Aires?
+### ¿Cómo consultar multas en la provincia de Buenos Aires por DNI?
 
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+InfraccionesBA también busca por documento. Por patente ves lo que pesa sobre el vehículo; por documento, lo que está a tu nombre. En Patente.ar la búsqueda es por patente.
 
-### ¿Cómo consultar multas en Buenos Aires por DNI?
+### ¿Las multas de la provincia de Buenos Aires se consultan en InfraccionesBA o en SINAI?
 
-Actualmente, la consulta de multas en Buenos Aires se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Justicia Administrativa de Infracciones de Tránsito Provincial con tu DNI.
+En InfraccionesBA, si fueron en una ruta o autopista de la Provincia. SINAI es la consulta nacional y sólo muestra lo que carga cada jurisdicción adherida.
 
-## Probar Buenos Aires en Playground
+## Probar Provincia de Buenos Aires en Playground
 
-Para validar una consulta de multas en Buenos Aires, crea una cuenta, pedi habilitar la API `infracciones` y abri el Playground con una patente de prueba o un caso propio de integracion.
+Para validar una consulta de multas en Provincia de Buenos Aires, crea una cuenta, pedi habilitar la API `infracciones` y abri el Playground con una patente de prueba o un caso propio de integracion.
 
 - [Crear cuenta en patente.ar](https://patente.ar/registro)
 - [Pedir habilitacion de la API de multas](https://patente.ar/contacto?asunto=Habilitar%20API%20infracciones)
@@ -219,7 +180,7 @@ El Playground muestra API keys, payloads, idempotencia, estado de procesamiento,
 
 ## Links
 
-- [Consulta web de multas en Buenos Aires](https://patente.ar/multas-en-buenos-aires)
+- [Consulta web de multas en Provincia de Buenos Aires](https://patente.ar/multas-en-buenos-aires)
 - [API multas en patente.ar](https://patente.ar/api-multas)
 - [Crear cuenta](https://patente.ar/registro)
 - [Pedir habilitacion de API](https://patente.ar/contacto?asunto=Habilitar%20API%20infracciones)

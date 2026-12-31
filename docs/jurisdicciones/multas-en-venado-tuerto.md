@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-venado-tuerto/
 
 # API multas en Venado Tuerto por patente
 
-Consultá gratis tus multas de tránsito en Venado Tuerto en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Qué organismo resuelve las multas de tránsito en Venado Tuerto, cómo pagarlas, dónde presentar un descargo y qué plazos rigen.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-venado-tuerto`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-venado-tuerto`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Venado Tuerto por patente. Juzgado Municipal de Faltas, descargo 5 días, SINAI provincial.
+Cómo consultar y pagar multas de tránsito en Venado Tuerto. Tribunal de Faltas con consulta oficial online, descargo y rutas provinciales.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá gratis multas de tránsito en Venado Tuerto por patente. Juzgado Munic
 | Pagina publica | [patente.ar/multas-en-venado-tuerto](https://patente.ar/multas-en-venado-tuerto) |
 | Slug publico | multas-en-venado-tuerto |
 | Referencia de integracion | infracciones-venado-tuerto |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Juzgado Municipal de Faltas de Venado Tuerto |
-| Host oficial | venadotuerto.gov.ar |
+| Host oficial | venadotuerto.gob.ar |
 
 ## Endpoint API
 
@@ -65,20 +65,20 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Juzgado Municipal de Faltas de Venado Tuerto
-- Direccion publicada: verificar
-- Horario publicado: verificar
-- Telefono o canal publicado: verificar
-- Sitio oficial: [venadotuerto.gov.ar](https://www.venadotuerto.gov.ar)
+- Direccion publicada: Sarmiento 479, Venado Tuerto
+- Horario publicado: Lunes a viernes de 7 a 13 h
+- Telefono o canal publicado: (03462) 408701
+- Sitio oficial: [venadotuerto.gob.ar](https://venadotuerto.gob.ar)
 
 
 ## Contexto del organismo
 
-El Juzgado Municipal de Faltas de Venado Tuerto gestiona las infracciones de tránsito cometidas en el ejido urbano de la ciudad santafesina. Si preferís evitar la fila, consultá gratis tus multas en Venado Tuerto online desde Patente.ar antes de acercarte.
+El Juzgado Municipal de Faltas de Venado Tuerto gestiona las infracciones de tránsito cometidas en el ejido urbano de la ciudad santafesina. Si preferís evitar la fila, consultá tus multas en Venado Tuerto online desde Patente.ar antes de acercarte.
 
 
 ## Pago online
 
-La existencia de portal online de pago debe verificarse en venadotuerto.gov.ar.
+Venado Tuerto publica una consulta online de infracciones de tránsito y de estacionamiento medido por patente, y otra por DNI. Si el dominio no tiene infracciones pendientes, podés sacar el Libre Multa online y gratis. Para pagar, usá el canal que indique tu acta o la notificación.
 
 
 ## Pago presencial
@@ -88,17 +88,17 @@ El pago presencial se realiza en el Juzgado Municipal de Faltas en el horario de
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuento por pronto pago deben verificarse directamente en el Juzgado Municipal de Faltas.
+No encontramos una norma publicada que fije un descuento por pronto pago en Venado Tuerto. Si tu acta lo ofrece, el porcentaje y el vencimiento figuran en la notificación.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado Municipal de Faltas. Antes de ir, consultá gratis tus multas en Venado Tuerto desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado Municipal de Faltas. Antes de ir, consultá tus multas en Venado Tuerto desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo (verificar plazo vigente).
+- **Presentarte dentro del plazo:** Presentá el descargo dentro del plazo que indique la notificación del acta.
 - **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
 - **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de Juzgado Municipal de Faltas.
 - **Resolución:** Juzgado Municipal de Faltas evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
@@ -111,14 +111,14 @@ Las multas de tránsito en Venado Tuerto siguen los plazos establecidos por la n
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (verificar plazo municipal vigente).
+- **Plazo para presentar descargo:** El que indique la notificación del acta.
 - **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
 - **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan Venado Tuerto (como la Ruta Nacional 8 o la Ruta Nacional 33), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en Juzgado Municipal de Faltas. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones en rutas provinciales y nacionales de Santa Fe, incluidos los tramos urbanos, las juzgan los jueces administrativos de faltas de tránsito provincial (Ley 13.169, art. 139), y la Provincia puede delegar ese juzgamiento en juzgados municipales (art. 141). El juzgado de faltas de Venado Tuerto figura en el listado provincial de Juzgados de Faltas Habilitados. El organismo emisor figura en el acta; si esa jurisdicción está adherida al sistema nacional, podés consultarla en SINAI. Referencia: [www.santafe.gob.ar](https://www.santafe.gob.ar/index.php/web/content/view/full/204363/(subtema)/93816).
 
 
 ## Controles frecuentes
@@ -128,26 +128,16 @@ Para infracciones cometidas en rutas provinciales o nacionales que atraviesan Ve
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Venado Tuerto, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Si estás por comprar o vender un vehículo en Venado Tuerto, es fundamental verificar que no tenga multas de tránsito pendientes. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
 
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
+- Las multas en situación regular no frenan la transferencia en el Registro
+- En la consulta por patente pueden aparecer multas que el vendedor no declaró
 - Verificar multas antes de la compra evita sorpresas y gastos no previstos
 
 
@@ -179,11 +169,9 @@ Esta guía aplica para infracciones de tránsito en toda la ciudad
 
 ## Jurisdicciones cercanas o relacionadas
 
-- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
-- [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
-- [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
-- [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
+- [Consultar multas en Santa Fe por patente](https://patente.ar/multas-en-santa-fe)
+- [Consultar multas en Rosario por patente](https://patente.ar/multas-en-rosario)
+- [Consultar multas nacionales en SINAI](https://patente.ar/multas-en-sinai)
 
 
 ## Preguntas frecuentes para integradores
@@ -198,7 +186,7 @@ Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto e
 
 ### ¿Cómo consultar multas en Venado Tuerto por DNI?
 
-Actualmente, la consulta de multas en Venado Tuerto se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Juzgado Municipal de Faltas con tu DNI.
+Sí. La consulta de infracciones del Tribunal de Faltas de Venado Tuerto (venadotuerto.gob.ar) busca por dominio o por documento. En Patente.ar la búsqueda es por patente.
 
 ## Probar Venado Tuerto en Playground
 

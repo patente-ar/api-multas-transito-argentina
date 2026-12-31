@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-rosario/
 
 # API multas en Rosario por patente
 
-Consultá gratis tus multas de tránsito en Rosario en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Las multas de Rosario se consultan en rosario.gob.ar con la patente, el DNI o el CUIT. Las de rutas que cruzan la provincia van aparte, en el Juzgado Virtual de Santa Fe.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-rosario`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-rosario`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Rosario por patente. Tribunal Municipal de Faltas, pago voluntario 50%, descargo virtual con Perfil Digital.
+Dónde consultar las multas de Rosario por patente, DNI o CUIT, cómo pagarlas con hasta 50% de quita, sacar el libre multa y hacer el descargo virtual.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá gratis multas de tránsito en Rosario por patente. Tribunal Municipal 
 | Pagina publica | [patente.ar/multas-en-rosario](https://patente.ar/multas-en-rosario) |
 | Slug publico | multas-en-rosario |
 | Referencia de integracion | infracciones-rosario |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Tribunal Municipal de Faltas de Rosario |
 | Host oficial | rosario.gob.ar |
 
@@ -53,11 +53,9 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
@@ -73,90 +71,68 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Contexto del organismo
 
-El Tribunal Municipal de Faltas de Rosario opera en oficinas distribuidas en los Centros Municipales de Distrito (CMD) de la ciudad. Gestiona las infracciones al Código de Convivencia Ciudadana de Rosario. Cuenta con Perfil Digital para descargos online y pasarela de pagos integrada con el Banco Municipal. Si preferís evitar la fila, consultá gratis tus multas en Rosario online desde Patente.ar antes de acercarte.
+Atiende con turno en los seis Centros Municipales de Distrito (CMD) y juzga las infracciones de la ciudad. Con Perfil Digital, la cuenta de la Municipalidad, el descargo se hace online y sin costo.
 
 
 ## Pago online
 
-Rosario habilita pago voluntario online con cualquier tarjeta a través de la pasarela de pagos de rosario.gob.ar (acreditación automática). También podés hacer un descargo virtual con un Juez de Faltas a través de Perfil Digital, sin asistir presencialmente.
+Con cualquier tarjeta en la pasarela de rosario.gob.ar, con acreditación automática. Las multas ya juzgadas se pueden pagar en un pago o con un convenio de hasta 24 cuotas; hasta 10 no tienen interés.
 
 
 ## Pago presencial
 
-Podés acercarte a la Oficina del Tribunal de Faltas del CMD que te corresponda en el horario de atención. Para retirar vehículos del corralón, oficinas específicas en Moreno 2480 y J.D. Perón 8070.
+En Munipagos, Santa Fe Servicios y Pago Fácil, o en la Oficina del Tribunal de Faltas de tu CMD. Los vehículos del corralón se retiran en Moreno 2480 y J. D. Perón 8070.
 
 
 ## Pago voluntario o descuento
 
-Rosario aplica una quita de hasta 50% sobre el valor mínimo de la multa por Pago Voluntario (sólo para faltas leves), en un único pago. Si presentás descargo, perdés el beneficio.
+En las faltas leves, pagás hasta un 50 % menos del valor mínimo si lo hacés en un solo pago antes del vencimiento. Si presentás un descargo, perdés la quita. Las multas están en UF, y cada UF vale lo que cuesta un litro de nafta súper.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada, podés presentar un descargo virtual a través de tu Perfil Digital en rosario.gob.ar o presencial sacando turno y asistiendo al CMD correspondiente. Antes de iniciar, consultá gratis tus multas en Rosario desde Patente.ar.
+Podés hacerlo online, con Perfil Digital, o en persona con turno en un CMD. No tiene costo, pero perdés el 50 % del pago voluntario.
 
 
 ## Pasos de descargo
 
-- **Acceder a tu Perfil Digital:** Registrate en rosario.gob.ar/perfil-digital para gestionar tus multas online y poder presentar descargo virtual.
-- **Reunir la documentación:** DNI, cédula del vehículo y todas las pruebas que respalden tu defensa (fotos, comprobantes, etc.).
-- **Presentar el descargo:** Online a través de Perfil Digital o presencial con turno previo en el CMD correspondiente. Tené en cuenta que perdés el 50% de pago voluntario.
-- **Resolución:** El Juez de Faltas evaluará el descargo y emitirá una resolución, que podrás consultar en tu Perfil Digital.
+- **Verificá tu identidad:** El descargo virtual pide un Perfil Digital con identidad verificada en rosario.gob.ar/perfil-digital.
+- **Juntá las pruebas:** DNI, cédula del vehículo y todo lo que respalde tu versión: fotos, comprobantes o la denuncia de venta.
+- **Presentalo:** Online desde rosario.gob.ar, o en la Oficina del Tribunal de Faltas del CMD, con turno. Las multas de transporte público se atienden en Montevideo 2849.
+- **Esperá la resolución:** El juez de faltas resuelve y la respuesta queda en tu Perfil Digital.
 
 
 ## Plazos
 
-Las multas de tránsito en Rosario siguen los plazos establecidos por la normativa municipal vigente y la Ley Nacional 24.449.
+Rosario aplica su Código de Convivencia Ciudadana y la Ley nacional 24.449.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (verificar plazo municipal vigente).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
+- **Plazo para presentar descargo:** El que indique la notificación del acta. Si tiene pago voluntario, también podés presentarlo cuando vence el plazo con descuento.
+- **Vigencia del libre multa:** 10 días hábiles administrativos.
+- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley nacional 24.449, art. 89).
+- **Prescripción de la multa firme:** 5 años para la sanción (Ley nacional 24.449, art. 89).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan Rosario (como la Autopista Rosario - Buenos Aires, la Ruta Nacional 33 o la Ruta Nacional 9), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en Tribunal Municipal de Faltas. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las actas de rutas nacionales y provinciales las juzga la Provincia (Ley 13.169, art. 139) y se consultan en su Juzgado Virtual. Para un trámite presencial, la Municipalidad indica pedir turno en el Juzgado de multas provinciales. Referencia: [www.santafe.gob.ar](https://www.santafe.gob.ar/index.php/web/content/view/full/204363/(subtema)/93816).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
+- Fotomultas en rutas
+- Exceso de velocidad
 - Controles provinciales
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Rosario, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Tribunal Municipal de Faltas de Rosario, Santa Fe.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Rosario y otros municipios.
 
 
 ## Flujo recomendado
@@ -185,26 +161,24 @@ Esta guía aplica para infracciones de tránsito en toda la ciudad de Rosario
 
 ## Jurisdicciones cercanas o relacionadas
 
-- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
-- [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
-- [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
-- [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
+- [Consultar multas en Santa Fe por patente](https://patente.ar/multas-en-santa-fe)
+- [Consultar multas en Venado Tuerto por patente](https://patente.ar/multas-en-venado-tuerto)
+- [Consultar multas nacionales en SINAI](https://patente.ar/multas-en-sinai)
 
 
 ## Preguntas frecuentes para integradores
 
-### ¿Cómo puedo saber si tengo multas en Rosario?
+### ¿Cómo consultar multas en Rosario por patente?
 
-Podés consultar si tu vehículo tiene multas de tránsito en Rosario ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las infracciones registradas en Tribunal Municipal de Faltas y te muestra el detalle de cada acta pendiente.
-
-### ¿Qué necesito para consultar multas en Rosario?
-
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+En rosario.gob.ar, «Consultar multas de tránsito», elegí la búsqueda por patente. Muestra las infracciones de la ciudad asociadas a ese vehículo. Las de rutas se buscan aparte, en el Juzgado Virtual de la Provincia.
 
 ### ¿Cómo consultar multas en Rosario por DNI?
 
-Actualmente, la consulta de multas en Rosario se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Tribunal Municipal de Faltas con tu DNI.
+La misma consulta busca por DNI o CUIT. Trae las multas de esa persona con cualquier vehículo y las que cometieron terceros no identificados con un auto suyo.
+
+### ¿Cómo saco el libre multa por patente en Rosario?
+
+Desde la misma consulta: si no queda ninguna infracción pendiente, el sistema emite la constancia. Para comprar o vender un auto pedila por patente; para la licencia cuenta la de la persona. Dura 10 días hábiles administrativos.
 
 ## Probar Rosario en Playground
 

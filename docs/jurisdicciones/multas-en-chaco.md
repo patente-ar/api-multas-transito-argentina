@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-chaco/
 
 # API multas en Chaco por patente
 
-Consultá gratis tus multas de tránsito en Chaco en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Qué organismo resuelve las multas de tránsito en Chaco, cómo pagarlas, dónde presentar un descargo y qué plazos rigen.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-chaco`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-chaco`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Chaco por patente. Dirección Provincial de Tránsito y juzgados municipales, SINAI.
+Cómo consultar y pagar multas de tránsito en Chaco: Policía Caminera, Dirección Provincial de Tránsito, juzgados municipales, 50% por pago voluntario y SINAI.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá gratis multas de tránsito en Chaco por patente. Dirección Provincial
 | Pagina publica | [patente.ar/multas-en-chaco](https://patente.ar/multas-en-chaco) |
 | Slug publico | multas-en-chaco |
 | Referencia de integracion | infracciones-chaco |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Dirección Provincial de Tránsito del Chaco |
 | Host oficial | chaco.gob.ar |
 
@@ -65,20 +65,18 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Dirección Provincial de Tránsito del Chaco
-- Direccion publicada: verificar (Resistencia)
-- Horario publicado: verificar
-- Telefono o canal publicado: verificar
+- Telefono o canal publicado: 4453829 (Dirección de Juzgamiento Administrativo e Infracciones de Tránsito)
 - Sitio oficial: [chaco.gob.ar](https://chaco.gob.ar)
 
 
 ## Contexto del organismo
 
-La Dirección Provincial de Tránsito de la Provincia del Chaco junto con los Juzgados de Faltas Municipales de cada localidad gestionan las infracciones de tránsito en el territorio chaqueño. Las infracciones en rutas y autopistas son competencia provincial. Si preferís evitar la fila, consultá gratis tus multas en Chaco online desde Patente.ar antes de acercarte.
+La Dirección Provincial de Tránsito de la Provincia del Chaco junto con los Juzgados de Faltas Municipales de cada localidad gestionan las infracciones de tránsito en el territorio chaqueño. Las infracciones en rutas, caminos, autopistas y autovías provinciales o nacionales las resuelve la Dirección de Juzgamiento Administrativo e Infracciones de Tránsito de la Provincia. Si preferís evitar la fila, consultá tus multas en Chaco online desde Patente.ar antes de acercarte.
 
 
 ## Pago online
 
-La existencia de un portal único de pago online de multas en la Provincia del Chaco debe verificarse en chaco.gob.ar y en los sitios de cada municipio (resistencia.gob.ar, saenzpenia.gob.ar).
+La Policía Caminera del Chaco publica la consulta y el pago de multas de tránsito en policiacaminera.chaco.gov.ar/consultas. Si el acta es de un juzgado municipal, pagá donde indique la notificación.
 
 
 ## Pago presencial
@@ -88,19 +86,19 @@ El pago presencial se realiza en la sede de la Dirección Provincial de Tránsit
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuentos en Chaco varían por municipio y deben verificarse en cada Juzgado de Faltas Municipal.
+La Ley provincial 949-T adopta la Ley Nacional de Tránsito 24.449. Si la infracción es a una norma de circulación y la reconocés en forma voluntaria, podés pagar la multa con una reducción del 50 %, y ese pago tiene los efectos de una sanción firme (art. 85, inc. a). En las actas municipales, el porcentaje y el vencimiento figuran en la notificación.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante el organismo competente. Antes de ir, consultá gratis tus multas en la Provincia del Chaco desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante el organismo competente. Antes de ir, consultá tus multas en la Provincia del Chaco desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo (verificar plazo vigente).
+- **Presentarte dentro del plazo:** Presentá el descargo en el lugar y el plazo que indique el acta. Según la ley provincial de tránsito, ese plazo no puede ser menor de cinco días hábiles (Ley 949-T, art. 69, inc. i).
 - **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
-- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de el organismo competente.
+- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas del organismo competente.
 - **Resolución:** el organismo competente evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
 
 
@@ -111,14 +109,14 @@ Las multas de tránsito en la Provincia del Chaco siguen los plazos establecidos
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (verificar plazo provincial vigente).
+- **Plazo para presentar descargo:** El que indique el acta; nunca menos de cinco días hábiles (Ley 949-T, art. 69, inc. i).
 - **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
 - **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la Provincia del Chaco (como la Ruta Nacional 11, la Ruta Nacional 16 o la Ruta Nacional 95), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en los organismos de tránsito provinciales y municipales. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+En Chaco, las infracciones en rutas, caminos, autopistas y autovías provinciales o nacionales las resuelve la Dirección de Juzgamiento Administrativo e Infracciones de Tránsito del Ministerio de Seguridad. Esas actas pueden no figurar en los juzgados municipales. El organismo emisor figura en el acta; si es de otra jurisdicción adherida al sistema nacional, podés consultarla en SINAI. Referencia: [policiacaminera.chaco.gov.ar](https://policiacaminera.chaco.gov.ar/consultas).
 
 
 ## Controles frecuentes
@@ -128,26 +126,16 @@ Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Chaco, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Si estás por comprar o vender un vehículo en Chaco, es fundamental verificar que no tenga multas de tránsito pendientes. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
 
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
+- Las multas en situación regular no frenan la transferencia en el Registro
+- En la consulta por patente pueden aparecer multas que el vendedor no declaró
 - Verificar multas antes de la compra evita sorpresas y gastos no previstos
 
 
@@ -204,7 +192,7 @@ Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto e
 
 ### ¿Cómo consultar multas en Chaco por DNI?
 
-Actualmente, la consulta de multas en Chaco se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Dirección Provincial de Tránsito con tu DNI.
+Sí, las de rutas. El portal de la Policía Caminera (policiacaminera.chaco.gov.ar/consultas) busca por dominio o por DNI. Las que labra cada ciudad se consultan en su municipio. En Patente.ar la búsqueda es por patente.
 
 ## Probar Chaco en Playground
 

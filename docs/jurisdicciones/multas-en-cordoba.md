@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-cordoba/
 
 # API multas en Córdoba por patente
 
-Consultá gratis tus multas de tránsito en Córdoba en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Qué organismo resuelve las multas de tránsito en Córdoba, cómo pagarlas, dónde presentar un descargo y qué plazos rigen.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-cordoba`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-cordoba`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Córdoba por patente. Policía Caminera y Juzgados Policiales de Faltas, SINAI, pago online.
+Cómo consultar y pagar multas de tránsito en Córdoba. Policía Caminera, Ley 8560, descuento por pago voluntario y pago online en Rentas.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá gratis multas de tránsito en Córdoba por patente. Policía Caminera 
 | Pagina publica | [patente.ar/multas-en-cordoba](https://patente.ar/multas-en-cordoba) |
 | Slug publico | multas-en-cordoba |
 | Referencia de integracion | infracciones-cordoba |
-| Ultima actualizacion | 2026-04-29 |
-| Organismo o fuente | Policía Caminera y Juzgado Policial de Faltas de Tránsito |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Policía Caminera de Córdoba |
 | Host oficial | transito.cba.gov.ar |
 
 ## Endpoint API
@@ -64,21 +64,18 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Policía Caminera y Juzgado Policial de Faltas de Tránsito
-- Direccion publicada: Castro Barros 146, B° Centro, Ciudad de Córdoba
-- Horario publicado: Lunes a viernes de 8:00 a 20:00 hs
-- Telefono o canal publicado: (0351) 433-5144
+- Organismo o fuente informativa: Policía Caminera de Córdoba
 - Sitio oficial: [transito.cba.gov.ar](https://transito.cba.gov.ar)
 
 
 ## Contexto del organismo
 
-La Policía Caminera de la Provincia de Córdoba labra las actas en rutas, autopistas y caminos provinciales. Las infracciones se juzgan en el Juzgado Policial de Faltas de Tránsito de Córdoba. Las multas cometidas dentro del ejido urbano de cada municipio se gestionan en su Tribunal o Juzgado de Faltas Municipal. Si preferís evitar la fila, consultá gratis tus multas en Córdoba online desde Patente.ar antes de acercarte.
+La Policía Caminera de la Provincia de Córdoba labra las actas en rutas, autopistas y caminos provinciales con la Ley provincial de tránsito 8560. El juzgado que interviene en tu caso figura en el acta. Las multas cometidas dentro del ejido urbano de cada municipio se gestionan en su Tribunal o Juzgado de Faltas Municipal. Si preferís evitar la fila, consultá tus multas en Córdoba online desde Patente.ar antes de acercarte.
 
 
 ## Pago online
 
-La Provincia de Córdoba habilita la consulta y pago online de multas a través de transito.cba.gov.ar, donde podés ingresar el dominio y generar la boleta o pagar con tarjeta. Disponible 24 hs.
+La página oficial de la Policía Caminera enlaza el pago online de sus multas a Rentas Córdoba (rentascordoba.gob.ar). Si tu acta es de otra autoridad, usá el canal que indique la notificación.
 
 
 ## Pago presencial
@@ -88,37 +85,37 @@ El pago presencial puede hacerse en las oficinas de la Policía Caminera o en ba
 
 ## Pago voluntario o descuento
 
-Córdoba ofrece descuento por pronto pago si abonás dentro del plazo establecido tras la notificación; el porcentaje varía por gravedad y debe verificarse en transito.cba.gov.ar al momento del pago.
+Si tu acta admite pago voluntario y pagás dentro del plazo que fija la notificación, tenés una reducción del 50% del monto mínimo del Codificador de Infracciones (Ley provincial 8560, art. 5, según la Ley 9688 de 2009). No rige para las faltas que pueden llevar a la suspensión de la licencia ni para las de transporte escolar o de mercancías peligrosas.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante el Juzgado Policial de Faltas de Tránsito de Córdoba. Antes de ir, consultá gratis tus multas en la Provincia de Córdoba desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante el juzgado que indique el acta. Antes de ir, consultá tus multas en la Provincia de Córdoba desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo.
+- **Presentarte dentro del plazo:** Presentá el descargo dentro del plazo que indique la notificación del acta.
 - **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
-- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de el Juzgado Policial de Faltas de Tránsito de Córdoba.
-- **Resolución:** el Juzgado Policial de Faltas de Tránsito de Córdoba evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
+- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en la mesa de entradas del juzgado que indique el acta.
+- **Resolución:** El juzgado evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
 
 
 ## Plazos
 
-Las multas de tránsito en la Provincia de Córdoba siguen los plazos establecidos por la normativa provincial vigente y la Ley Nacional 24.449.
+Las multas de tránsito en la Provincia de Córdoba siguen los plazos de la Ley Provincial de Tránsito 8560.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta.
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
+- **Plazo para presentar descargo:** El que indique la notificación del acta.
+- **Prescripción de la infracción:** 3 años desde el día siguiente al hecho, sea la falta leve, grave o muy grave (Ley provincial 8560, art. 123).
+- **Prescripción de la multa firme:** 2 años para iniciar el cobro judicial desde que la resolución queda firme (Ley provincial 8560, art. 123 bis).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la Provincia de Córdoba (como la Ruta Nacional 9, la Ruta Nacional 36 o la Autopista Córdoba - Carlos Paz), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en la Policía Caminera de Córdoba. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+En las rutas provinciales y nacionales que cruzan Córdoba rige la Ley provincial de tránsito 8560, y es la que aplica la Policía Caminera en sus controles. Sus multas se pagan online en Rentas Córdoba. Si el acta la labró otra autoridad, el organismo emisor figura en el acta; si esa jurisdicción está adherida al sistema nacional, podés consultarla en SINAI. Referencia: [www.rentascordoba.gob.ar](https://www.rentascordoba.gob.ar/emisiontributaria/ver-y-pagar/caminera).
 
 
 ## Controles frecuentes
@@ -128,26 +125,16 @@ Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Córdoba, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Si estás por comprar o vender un vehículo en Córdoba, es fundamental verificar que no tenga multas de tránsito pendientes. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
 
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
+- Las multas en situación regular no frenan la transferencia en el Registro
+- En la consulta por patente pueden aparecer multas que el vendedor no declaró
 - Verificar multas antes de la compra evita sorpresas y gastos no previstos
 
 
@@ -204,7 +191,7 @@ Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto e
 
 ### ¿Cómo consultar multas en Córdoba por DNI?
 
-Actualmente, la consulta de multas en Córdoba se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Policía Caminera de Córdoba con tu DNI.
+Sí, las de la Policía Caminera. Rentas Córdoba (rentascordoba.gob.ar) las busca por patente, DNI, CUIT o número de acta. Cada municipio cobra las suyas y tiene su propia consulta. En Patente.ar la búsqueda es por patente.
 
 ## Probar Córdoba en Playground
 

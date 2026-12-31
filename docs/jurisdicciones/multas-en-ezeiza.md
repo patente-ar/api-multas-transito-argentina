@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-ezeiza/
 
 # API multas en Ezeiza por patente
 
-Consultá gratis tus multas de tránsito en Ezeiza en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Las fotomultas y actas de las calles de Ezeiza se consultan en el sistema del municipio con la patente o el documento, sin crear un usuario. Las de la Riccheri y otras autopistas están en InfraccionesBA.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-ezeiza`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-ezeiza`.
 
 ## Resumen local
 
-Consultá gratis multas, infracciones y fotomultas en Ezeiza por patente. Juzgado de Faltas, descargo, pago y SINAI.
+Dónde consultar multas y fotomultas de Ezeiza por patente o DNI, cuáles son de la Provincia, cómo pagarlas con 50% de descuento y cómo hacer el descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá gratis multas, infracciones y fotomultas en Ezeiza por patente. Juzgad
 | Pagina publica | [patente.ar/multas-en-ezeiza](https://patente.ar/multas-en-ezeiza) |
 | Slug publico | multas-en-ezeiza |
 | Referencia de integracion | infracciones-ezeiza |
-| Ultima actualizacion | 2026-06-09 |
-| Organismo o fuente | Juzgado de Faltas Municipal de Ezeiza |
-| Host oficial | ezeiza.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado de Faltas N.º 2 de Ezeiza |
+| Host oficial | ezeiza.gob.ar/juzgados.php |
 
 ## Endpoint API
 
@@ -53,110 +53,85 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado de Faltas Municipal de Ezeiza
-- Direccion publicada: P. Grousac 220, piso 1, Ezeiza
-- Horario publicado: Lunes a viernes de 8:00 a 14:00 hs
-- Telefono o canal publicado: (011) 4480-0262
-- Sitio oficial: [ezeiza.gob.ar](https://www.ezeiza.gob.ar)
+- Organismo o fuente informativa: Juzgado de Faltas N.º 2 de Ezeiza
+- Direccion publicada: Avellaneda 27, edificio Amigo Néstor, Ezeiza
+- Telefono o canal publicado: (11) 6196-9352 y (11) 2309-4486
+- Sitio oficial: [ezeiza.gob.ar/juzgados.php](https://www.ezeiza.gob.ar/juzgados.php)
 
 
 ## Contexto del organismo
 
-El Juzgado de Faltas Municipal de Ezeiza es el organismo encargado de gestionar las infracciones de tránsito cometidas dentro del partido. Allí se pueden realizar descargos, consultar el estado de actas y gestionar el pago de multas de forma presencial. Si preferís evitar la fila, consultá gratis tus multas en Ezeiza online desde Patente.ar antes de acercarte.
+Juzga las infracciones de las calles del partido. Ahí podés pagar una multa municipal y pedir una audiencia con el juez para hacer el descargo. También atiende por correo en tfaltas2@ezeiza.gob.ar. Datos verificados el 31/12/2026 en ezeiza.gob.ar.
 
 
 ## Pago online
 
-La existencia de pago online de multas en Ezeiza debe verificarse en el sitio oficial ezeiza.gob.ar. En muchos partidos bonaerenses el trámite se realiza de forma presencial en el Juzgado de Faltas o en el portal infraccionesba.gba.gob.ar.
+Las municipales se pagan desde la misma consulta del municipio, que cobra con ePagos. Antes de pagar, la pantalla muestra el total, el descuento si todavía corre y el vencimiento de cada acta. Las de autopistas se pagan en InfraccionesBA, con débito, crédito, Debin o home banking (Red Link o Pago Mis Cuentas).
 
 
 ## Pago presencial
 
-Podés acercarte al Juzgado de Faltas Municipal de Ezeiza en el horario de atención. Se aceptan pagos en efectivo y con tarjeta según las modalidades habilitadas por la Tesorería Municipal.
+Las municipales, en el Juzgado de Faltas N.º 2 (Avellaneda 27). Las de autopistas, con el cupón de InfraccionesBA, en Banco Provincia, Provincia Net, Rapipago, Pago Fácil o cajeros de la red Link.
 
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuentos en Ezeiza deben verificarse directamente en el Juzgado de Faltas Municipal.
+Si reconocés la infracción, pagás la mitad del monto mínimo de esa falta (Ley nacional 24.449, art. 85, y Decreto 532/09, Anexo III, art. 40). En las provinciales tenés 30 días desde la notificación; en las municipales, la fecha figura en la notificación y en la consulta.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado de Faltas Municipal. Antes de ir, consultá gratis tus multas en Ezeiza desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Primero fijate de quién es el acta: una municipal se discute en Ezeiza y una de autopista, ante la Provincia.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo.
-- **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
-- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de Juzgado de Faltas Municipal.
-- **Resolución:** Juzgado de Faltas Municipal evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
+- **Si el acta es municipal:** Pedí una audiencia con el juez en el Juzgado de Faltas N.º 2, en persona, por teléfono o por correo.
+- **Si el acta es de una autopista:** Tenés 15 días desde que vence el pago voluntario (Decreto 532/09, Anexo I, art. 35). InfraccionesBA tiene un formulario para presentar en el juzgado y también un descargo web.
+- **Qué llevar:** Copia del acta, DNI, licencia y pruebas: fotos del lugar si el cartel no se veía o la patente está mal leída, o la denuncia de venta si ya habías vendido el auto.
+- **Si vivís lejos:** A más de 60 km del lugar de la infracción podés defenderte por escrito y mandarlo por correo postal (Ley 13.927, art. 35, inc. g).
 
 
 ## Plazos
 
-Las multas de tránsito en Ezeiza siguen los plazos establecidos por la normativa provincial (Ley 13.927 de la Provincia de Buenos Aires) y la ordenanza municipal vigente.
+En Ezeiza rigen la Ley 13.927 de la Provincia y la Ley nacional 24.449.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (Ley 13.927).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves desde la fecha del acta (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449, art. 89).
+- **Plazo para notificarte:** 60 días hábiles desde la infracción para despachar la notificación (Ley 13.927, art. 35, inc. g).
+- **Plazo para presentar descargo:** 15 días desde que vencen los 30 días de pago voluntario (Decreto 532/09, Anexo I, art. 35).
+- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley nacional 24.449, art. 89).
+- **Prescripción de la multa firme:** 5 años para la sanción, sea la falta leve o grave (Ley nacional 24.449, art. 89).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan el Partido de Ezeiza (como la Autopista Ricchieri o la Ruta Provincial 205), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en Juzgado de Faltas Municipal. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+La Riccheri, la Newbery y la Ezeiza–Cañuelas son autopistas: sus infracciones las juzga la Provincia aunque el acta diga Ezeiza (Ley 13.927, art. 32). Se consultan y se pagan en InfraccionesBA. Si venías de otra provincia por una ruta nacional, podés pedir que juzgue el juez de tu domicilio, siempre que esa provincia esté adherida al sistema de cooperación. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
+- Fotomultas en autopistas
+- Exceso de velocidad
 - Controles provinciales
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Ezeiza, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Juzgado de Faltas Municipal de Ezeiza, Buenos Aires.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Ezeiza y otros municipios.
 
 
 ## Flujo recomendado
@@ -178,26 +153,26 @@ Si estás por comprar o vender un vehículo en Ezeiza, es fundamental verificar 
 
 ## Jurisdicciones cercanas o relacionadas
 
+- [Consultar multas en Cañuelas por patente](https://patente.ar/multas-en-canuelas)
 - [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
-- [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
-- [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
 - [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
+- [Consultar multas en La Matanza por patente](https://patente.ar/multas-en-la-matanza)
+- [Consultar multas en Buenos Aires (Provincia) por patente](https://patente.ar/multas-en-buenos-aires)
 
 
 ## Preguntas frecuentes para integradores
 
-### ¿Cómo puedo saber si tengo multas en Ezeiza?
+### ¿Cómo consultar fotomultas en Ezeiza por patente?
 
-Podés consultar si tu vehículo tiene multas de tránsito en Ezeiza ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las infracciones registradas en Juzgado de Faltas Municipal y te muestra el detalle de cada acta pendiente.
-
-### ¿Qué necesito para consultar multas en Ezeiza?
-
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+Entrá a «Fotomultas» en ezeiza.gob.ar, elegí «Por Dominio» y escribí la patente. No hace falta crear un usuario. El sistema avisa que puede haber actas todavía sin cargar: si no aparece nada, repetí la búsqueda en unas semanas.
 
 ### ¿Cómo consultar multas en Ezeiza por DNI?
 
-Actualmente, la consulta de multas en Ezeiza se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Juzgado de Faltas Municipal con tu DNI.
+En la misma consulta, con la opción «Por Documento». El municipio avisa que por patente y por DNI los resultados pueden no coincidir, así que conviene hacer las dos búsquedas. InfraccionesBA también busca por documento.
+
+### ¿Una multa en la autopista Riccheri es de Ezeiza?
+
+No. Las autopistas las juzga la Provincia, aunque la foto se haya sacado dentro del partido. Buscala en InfraccionesBA; en la consulta municipal no va a aparecer.
 
 ## Probar Ezeiza en Playground
 

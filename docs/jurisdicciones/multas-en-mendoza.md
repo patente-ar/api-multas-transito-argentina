@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-mendoza/
 
 # API multas en Mendoza por patente
 
-Consultá gratis tus multas de tránsito en Mendoza en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Las multas de la Policía de Mendoza se consultan en el sistema provincial con la patente, el documento o el número de acta. Las municipales van aparte, y cada departamento pide un dato distinto.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-mendoza`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-mendoza`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Mendoza por patente. Ley 9024, ATM, descargo en 5 días, pago online con descuento.
+Dónde consultar las multas de Mendoza: las de la Policía por patente o DNI y las de cada municipio con su propio enlace. 40% de descuento en 3 días.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá gratis multas de tránsito en Mendoza por patente. Ley 9024, ATM, desc
 | Pagina publica | [patente.ar/multas-en-mendoza](https://patente.ar/multas-en-mendoza) |
 | Slug publico | multas-en-mendoza |
 | Referencia de integracion | infracciones-mendoza |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Juzgados Administrativos Municipales de Tránsito y Dirección de Seguridad Vial |
-| Host oficial | atm.mendoza.gov.ar |
+| Host oficial | sistemas.seguridad.mendoza.gov.ar |
 
 ## Endpoint API
 
@@ -53,11 +53,9 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
@@ -65,98 +63,72 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Juzgados Administrativos Municipales de Tránsito y Dirección de Seguridad Vial
-- Direccion publicada: ATM Casa Central: Peltier 351, Mendoza Capital
-- Horario publicado: Lunes a viernes según sede (verificar)
-- Telefono o canal publicado: verificar
-- Sitio oficial: [atm.mendoza.gov.ar](https://www.atm.mendoza.gov.ar)
+- Telefono o canal publicado: 0800-800-84256 (VIALM)
+- Sitio oficial: [sistemas.seguridad.mendoza.gov.ar](https://sistemas.seguridad.mendoza.gov.ar/webvialcaminera/servlet/com.pagosdeuda.wpdeudaonline)
 
 
 ## Contexto del organismo
 
-En la Provincia de Mendoza, la Ley 9024 estableció Juzgados Administrativos Municipales de Tránsito en cada departamento. La Dirección de Seguridad Vial, dependiente del Ministerio de Seguridad, controla rutas y caminos provinciales. El cobro y consulta se centraliza en la Administración Tributaria Mendoza (ATM). Si preferís evitar la fila, consultá gratis tus multas en Mendoza online desde Patente.ar antes de acercarte.
+La Ley 9024 reparte el trabajo: los juzgados viales de cada municipio juzgan las faltas de su territorio (art. 71) y las actas de la Policía las resuelven las Unidades de Resoluciones Viales de la Dirección de Seguridad Vial (art. 73). El juzgado que interviene figura en el acta. Los datos de abajo son los de la Provincia, verificados el 31/12/2026 en su portal de multas; el correo es gestionmulta-seg@mendoza.gov.ar.
 
 
 ## Pago online
 
-Mendoza ofrece pago online de multas a través de atm.mendoza.gov.ar y sistemas.seguridad.mendoza.gov.ar. Permite consultar por dominio, generar planes de pago y abonar con tarjeta o débito.
+En el sistema provincial, con tarjeta de crédito o débito, o por Link Pagos. El plan de pago se pide por correo a la Unidad de Resoluciones Viales, con una nota y la foto de la resolución. La Ciudad de Mendoza y los demás municipios cobran en su propio sistema.
 
 
 ## Pago presencial
 
-El pago presencial se realiza en cualquier banco habilitado (Banco Nación, Banco Supervielle, HSBC, Patagonia, Credicoop, Macro, San Juan), Provincia Net, Rapipago, Pago Fácil o Cobro Express, con la boleta generada en ATM.
+Las provinciales se pagan en efectivo en Rapipago, Pago Fácil, Cobro Express o Provincia NET, con el boleto que sacás del sistema provincial. Las municipales, donde indique cada municipio.
 
 
 ## Pago voluntario o descuento
 
-La Provincia de Mendoza ofrece un descuento del 10% por Pago Voluntario si abonás dentro de los 3 días hábiles desde la emisión del acta de infracción.
+Pagás un 40 % menos si abonás dentro de los 3 días de hecha el acta (Ley 9024, art. 89). Pagar cierra la causa, pero no evita que la infracción quede en el registro de antecedentes (art. 115).
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada, podés presentar un descargo ante el Juez Administrativo de Tránsito correspondiente al lugar de la infracción. La Ley 9024 establece el procedimiento. Antes de iniciar, consultá gratis tus multas en Mendoza desde Patente.ar.
+Va ante el juez municipal o la Unidad de Resoluciones Viales que figura en el acta.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** 5 días hábiles desde la notificación del acta (3 días hábiles para algunos casos en la Ciudad de Mendoza). Verificar plazo según sede.
-- **Reunir la documentación:** DNI, cédula del vehículo, licencia de conducir, copia del acta y pruebas que respalden tu descargo.
-- **Presentar el descargo:** Vía mail al juzgado correspondiente (uresvialnor@mendoza.gov.ar y otros según URV) o presencialmente en el Juzgado Administrativo Municipal.
-- **Resolución:** El Juez admite o rechaza la prueba en 3 días y resuelve en hasta 5 días desde la presentación (Ley 9024, art. 116).
+- **Tenés 5 días hábiles:** Para presentar el descargo y ofrecer pruebas, si no pagaste en forma voluntaria (Ley 9024, art. 114, inc. 18).
+- **Juntá la documentación:** DNI, cédula del vehículo, licencia, copia del acta y las pruebas. Si no manejabas vos, podés denunciar al responsable o demostrar que habías vendido el auto (art. 91).
+- **Presentalo:** En persona en el juzgado vial del municipio, o por correo a la Unidad de Resoluciones Viales si el acta es de la Policía (Gran Mendoza Norte: uresvialnor@mendoza.gov.ar).
+- **Resolución:** El juez decide sobre la prueba en 3 días y resuelve en hasta 5 días desde la presentación (Ley 9024, art. 116).
 
 
 ## Plazos
 
-Las multas de tránsito en la Provincia de Mendoza siguen los plazos establecidos por la Ley Provincial de Tránsito 9024 y la Ley Nacional 24.449.
+Mendoza tiene su propia ley de tránsito, la 9024, con plazos distintos de los nacionales.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (3 días en Ciudad de Mendoza, según el caso).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves.
+- **Plazo para pagar con descuento:** 3 días desde que se hizo el acta (Ley 9024, art. 89).
+- **Plazo para presentar descargo:** 5 días hábiles, si no optaste por el pago voluntario (Ley 9024, art. 114, inc. 18).
+- **Prescripción de la infracción:** 2 años para faltas leves, 3 para graves y 4 para gravísimas (Ley 9024, art. 94).
+- **Prescripción de la multa firme:** 4 años para la sanción (Ley 9024, art. 94).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la Provincia de Mendoza (como la Ruta Nacional 7, la Ruta Nacional 40, la Ruta Nacional 143 o la Ruta Provincial 82), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en los Juzgados Administrativos Municipales. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+En Mendoza la Ley 9024 rige también en las rutas nacionales (art. 2), así que las actas de la Policía están en el sistema provincial. SINAI sirve para los departamentos adheridos, como Santa Rosa, Tunuyán y Tupungato, y para otras provincias. La Capital, Godoy Cruz, Guaymallén y Las Heras no están adheridas. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
-- Controles provinciales
+- Actas de jurisdicciones adheridas al sistema nacional
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Mendoza, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Juzgados Administrativos Municipales de Tránsito de la Provincia de Mendoza.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Mendoza y otros municipios.
 
 
 ## Flujo recomendado
@@ -185,26 +157,26 @@ Esta guía aplica para infracciones de tránsito en toda la Provincia de Mendoza
 
 ## Jurisdicciones cercanas o relacionadas
 
-- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
-- [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
-- [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
-- [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
+- [Consultar multas en la Ciudad de Mendoza por patente](https://patente.ar/multas-en-mendoza-ciudad)
+- [Consultar multas en Las Heras (Mendoza) por patente](https://patente.ar/multas-en-las-heras)
+- [Consultar multas en San Juan por patente](https://patente.ar/multas-en-san-juan)
+- [Consultar multas en San Luis por patente](https://patente.ar/multas-en-san-luis)
+- [Consultar multas nacionales en SINAI](https://patente.ar/multas-en-sinai)
 
 
 ## Preguntas frecuentes para integradores
 
-### ¿Cómo puedo saber si tengo multas en Mendoza?
+### ¿Cómo consultar multas en Mendoza por patente?
 
-Podés consultar si tu vehículo tiene multas de tránsito en Mendoza ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las infracciones registradas en Juzgados Administrativos Municipales de Tránsito y te muestra el detalle de cada acta pendiente.
-
-### ¿Qué necesito para consultar multas en Mendoza?
-
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+Empezá por el sistema provincial, que muestra las actas de la Policía. Después buscá en el departamento donde manejaste: la Ciudad, Guaymallén, Las Heras, Maipú, San Martín, General Alvear y Malargüe aceptan la patente. Godoy Cruz, Lavalle y Luján de Cuyo, no.
 
 ### ¿Cómo consultar multas en Mendoza por DNI?
 
-Actualmente, la consulta de multas en Mendoza se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Juzgados Administrativos Municipales de Tránsito con tu DNI.
+El sistema provincial busca por número de documento. También aceptan DNI o CUIT la Ciudad de Mendoza, Las Heras, Lavalle, Luján de Cuyo, Maipú, San Martín, General Alvear y Malargüe. En Godoy Cruz se busca con el CUIT y en Guaymallén no se puede buscar por persona.
+
+### ¿Las multas de Mendoza se consultan en ATM?
+
+No. ATM es el organismo de impuestos de la Provincia y entre sus trámites online emite boletos de pago, incluidos los de multas del Ministerio de Seguridad. Las actas se ven en el sistema provincial o en el de cada municipio. ATM atiende en Peltier 793, Capital, de lunes a viernes de 8:15 a 13:30 con turno, y en el 148, interno 1.
 
 ## Probar Mendoza en Playground
 

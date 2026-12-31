@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Villa María por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas de tránsito en Villa María. Pago, descargo y estacionamiento medido. Sitio oficial: villamaria.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Villa María por patente. Datos de organismo lo
 | Pagina publica | [patente.ar/multas-en-villa-maria](https://patente.ar/multas-en-villa-maria) |
 | Slug publico | multas-en-villa-maria |
 | Referencia de integracion | infracciones-villa-maria |
-| Ultima actualizacion | 2026-05-20 |
-| Organismo o fuente | Tribunal Administrativo Municipal de Faltas de Villa María |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado de Faltas de Villa María |
 | Host oficial | villamaria.gob.ar |
 
 ## Endpoint API
@@ -64,16 +64,13 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Tribunal Administrativo Municipal de Faltas de Villa María
-- Direccion publicada: Mendoza y Sobral, Villa María, Córdoba
-- Horario publicado: Atención municipal en días hábiles; consultar canales vigentes en villamaria.gob.ar
-- Telefono o canal publicado: 353 453-6500
+- Organismo o fuente informativa: Juzgado de Faltas de Villa María
 - Sitio oficial: [villamaria.gob.ar](https://www.villamaria.gob.ar/)
 
 
 ## Contexto del organismo
 
-Villa María publica canales oficiales para infracciones, estacionamiento medido y trámites municipales. Las actas de tránsito locales se gestionan ante el Tribunal Administrativo Municipal de Faltas.
+Villa María publica canales oficiales para infracciones, estacionamiento medido y trámites municipales. Las actas de tránsito locales se gestionan ante el Juzgado de Faltas de Villa María.
 
 
 ## Pago online
@@ -83,7 +80,7 @@ Villa María publica canales digitales municipales; para infracciones provincial
 
 ## Pago presencial
 
-Podés gestionar actas municipales ante el Tribunal Administrativo Municipal de Faltas o los canales oficiales de Villa María. Llevá dominio, DNI y número de acta.
+Podés gestionar actas municipales ante el Juzgado de Faltas o los canales oficiales de Villa María. Llevá dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario depende de la liquidación oficial de la infracción y del es
 
 ## Descargo
 
-Si considerás que una multa en Villa María fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Tribunal Administrativo Municipal de Faltas de Villa María. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Villa María fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado de Faltas de Villa María. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Tribunal Administrativo Municipal de Faltas de Villa María o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Juzgado de Faltas de Villa María o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Tribunal Administrativo Municipal de Faltas de Villa María, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Juzgado de Faltas de Villa María, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Villa María, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Villa María, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a Villa María, consultá 
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Villa María y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Tribunal Administrativo Municipal de Faltas de Villa María.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Juzgado de Faltas de Villa María.
 
 
 ## Flujo recomendado
@@ -196,7 +183,7 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Villa
 
 ### ¿Qué organismo gestiona las multas en Villa María?
 
-Las actas municipales se canalizan por Tribunal Administrativo Municipal de Faltas de Villa María. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Juzgado de Faltas de Villa María. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Villa María online?
 

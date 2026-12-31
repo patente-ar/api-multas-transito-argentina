@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en San Lorenzo por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en San Lorenzo (Corrientes): el Municipio no publica juzgado de faltas; cómo pagar y hacer el descargo. Ficha en Munired.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en San Lorenzo por patente. Información oficial, 
 | Pagina publica | [patente.ar/multas-en-san-lorenzo](https://patente.ar/multas-en-san-lorenzo) |
 | Slug publico | multas-en-san-lorenzo |
 | Referencia de integracion | infracciones-san-lorenzo |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de San Lorenzo |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipio de San Lorenzo |
 | Host oficial | munired.mcypcorrientes.gob.ar |
 
 ## Endpoint API
@@ -64,16 +64,13 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de San Lorenzo
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - San Lorenzo antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - San Lorenzo antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - San Lorenzo antes de gestionar un acta.
+- Organismo o fuente informativa: Municipio de San Lorenzo
 - Sitio oficial: [munired.mcypcorrientes.gob.ar](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/san-lorenzo)
 
 
 ## Contexto del organismo
 
-Munired Corrientes - San Lorenzo es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de San Lorenzo, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La ficha del Municipio de San Lorenzo en Munired, el portal de municipios de la Provincia de Corrientes, no nombra un juzgado ni un tribunal de faltas. Si una multa fue emitida por el Municipio de San Lorenzo, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de San Lorenzo o el indicado en la notificación.
 
 
 ## Pago online
@@ -93,7 +90,7 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en San Lorenzo fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de San Lorenzo o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Lorenzo fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de San Lorenzo o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en San Lor
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de San Lorenzo, puede no tramitarse por el canal local de San Lorenzo. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de San Lorenzo, puede no tramitarse por el canal local de San Lorenzo. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Lorenzo, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Lorenzo, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -185,11 +182,11 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San L
 
 ### ¿Qué organismo gestiona las multas en San Lorenzo?
 
-Las actas se gestionan por el organismo emisor. Para San Lorenzo, esta landing usa como fuente oficial Munired Corrientes - San Lorenzo; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona el municipio de San Lorenzo; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de San Lorenzo online?
 
-Usá solo canales oficiales publicados por Munired Corrientes - San Lorenzo, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por Munired Corrientes - San Lorenzo, SINAI o el organismo que figure en el acta.
 
 ## Probar San Lorenzo en Playground
 

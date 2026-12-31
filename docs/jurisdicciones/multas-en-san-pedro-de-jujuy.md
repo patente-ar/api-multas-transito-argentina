@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-san-pedro-de-jujuy/
 
 # API multas en San Pedro de Jujuy por patente
 
-Consultá tus multas de tránsito en San Pedro de Jujuy por patente y revisá qué organismo interviene, cómo pagar y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en San Pedro de Jujuy, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-san-pedro-de-jujuy`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-san-pedro-jujuy`.
 
 ## Resumen local
 
-Consultá multas de tránsito en San Pedro de Jujuy por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas de tránsito en San Pedro de Jujuy: Juzgado de Faltas, sede, horario y descargo. Sitio oficial: sanpedrodejujuy.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en San Pedro de Jujuy por patente. Datos de organi
 | Pagina publica | [patente.ar/multas-en-san-pedro-de-jujuy](https://patente.ar/multas-en-san-pedro-de-jujuy) |
 | Slug publico | multas-en-san-pedro-de-jujuy |
 | Referencia de integracion | infracciones-san-pedro-jujuy |
-| Ultima actualizacion | 2026-05-20 |
-| Organismo o fuente | Tribunal de Faltas de San Pedro de Jujuy |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado de Faltas de San Pedro de Jujuy |
 | Host oficial | sanpedrodejujuy.gob.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Organismo o autoridad que interviene en la infracción
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
 - Canales oficiales de pago o atención publicados por la jurisdicción
@@ -64,26 +64,25 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Tribunal de Faltas de San Pedro de Jujuy
-- Direccion publicada: No publicada en la fuente oficial consultada
-- Horario publicado: Atención municipal en días hábiles; consultar canales vigentes en sanpedrodejujuy.gob.ar
-- Telefono o canal publicado: 3888 42-0000
+- Organismo o fuente informativa: Juzgado de Faltas de San Pedro de Jujuy
+- Direccion publicada: Calle Buenos Aires 286, barrio 23 de Agosto, San Pedro de Jujuy
+- Horario publicado: 8:00 a 13:00 y 15:00 a 19:00
 - Sitio oficial: [sanpedrodejujuy.gob.ar](https://sanpedrodejujuy.gob.ar/)
 
 
 ## Contexto del organismo
 
-San Pedro de Jujuy publica canales municipales de atención y trámites. Las actas de tránsito locales se gestionan por el Tribunal de Faltas o el área municipal indicada en la notificación.
+San Pedro de Jujuy publica canales municipales de atención y trámites. Las actas de tránsito locales se gestionan por el Juzgado de Faltas o el área municipal indicada en la notificación. Dirección y horario verificados el 25/11/2026 en sanpedrodejujuy.gob.ar (nota municipal del 07/05/2026).
 
 
 ## Pago online
 
-La fuente oficial municipal consultada no centraliza un portal único de pago online para todas las multas de tránsito. Para controles provinciales o nacionales, seguí el organismo emisor.
+La Municipalidad de San Pedro de Jujuy no publica un portal de pago en línea para todas las multas de tránsito. Las infracciones de estacionamiento medido se pagan desde la App SEM San Pedro de Jujuy o en efectivo en los puntos de venta adheridos. Para las demás actas, seguí lo que indique la notificación o consultá en el Juzgado de Faltas. Para controles provinciales o nacionales, seguí al organismo emisor.
 
 
 ## Pago presencial
 
-Para actas municipales, consultá al Tribunal de Faltas o a la Municipalidad de San Pedro de Jujuy con dominio, DNI y número de acta.
+Para actas municipales, consultá al Juzgado de Faltas o a la Municipalidad de San Pedro de Jujuy con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +92,14 @@ El pago voluntario depende de lo que indique el acta o la liquidación oficial.
 
 ## Descargo
 
-Si considerás que una multa en San Pedro de Jujuy fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Tribunal de Faltas de San Pedro de Jujuy. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Pedro de Jujuy fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado de Faltas de San Pedro de Jujuy.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Tribunal de Faltas de San Pedro de Jujuy o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Juzgado de Faltas de San Pedro de Jujuy o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +117,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Tribunal de Faltas de San Pedro de Jujuy, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Juzgado de Faltas de San Pedro de Jujuy, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +127,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Pedro de Jujuy, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Pedro de Jujuy, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -153,10 +142,10 @@ Si estás por comprar o vender un vehículo vinculado a San Pedro de Jujuy, cons
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para San Pedro de Jujuy y las cruza con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Tribunal de Faltas de San Pedro de Jujuy.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Ingresá la patente para revisar las infracciones que informe SINAI. La cobertura depende de qué actas publique.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Juzgado de Faltas de San Pedro de Jujuy.
 
 
 ## Flujo recomendado
@@ -190,15 +179,15 @@ Esta guía aplica para infracciones de tránsito en toda la ciudad
 
 ### ¿Cómo consultar multas en San Pedro de Jujuy por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San Pedro de Jujuy, vas a ver las infracciones disponibles y el organismo que interviene.
+Buscá por patente las actas que publique SINAI. Para confirmar las demás infracciones de San Pedro de Jujuy, consultá al organismo emisor.
 
 ### ¿Qué organismo gestiona las multas en San Pedro de Jujuy?
 
-Las actas municipales se canalizan por Tribunal de Faltas de San Pedro de Jujuy. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Juzgado de Faltas de San Pedro de Jujuy. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de San Pedro de Jujuy online?
 
-La fuente oficial municipal consultada no centraliza un portal único de pago online para todas las multas de tránsito. Para controles provinciales o nacionales, seguí el organismo emisor.
+La Municipalidad de San Pedro de Jujuy no publica un portal de pago en línea para todas las multas de tránsito. Las infracciones de estacionamiento medido se pagan desde la App SEM San Pedro de Jujuy o en efectivo en los puntos de venta adheridos. Para las demás actas, seguí lo que indique la notificación o consultá en el Juzgado de Faltas. Para controles provinciales o nacionales, seguí al organismo emisor.
 
 ## Probar San Pedro de Jujuy en Playground
 

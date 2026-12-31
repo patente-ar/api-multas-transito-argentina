@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-entre-rios/
 
 # API multas en Entre Ríos por patente
 
-Consultá gratis tus multas de tránsito en Entre Ríos en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Las multas de rutas de Entre Ríos se consultan en Monitoreo Vial, el portal de la Provincia, con la patente o el número de acta. Las de ciudades como Paraná o Concordia están en el sistema de cada municipio.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-entre-rios`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-entre-rios`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Entre Ríos por patente. Dirección de Prevención y Seguridad Vial y juzgados municipales, SINAI.
+Dónde consultar las multas de Entre Ríos: Monitoreo Vial para las de ruta, y Paraná y Concordia aparte. Pago online, 50% en 30 días y descargo en 5.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá gratis multas de tránsito en Entre Ríos por patente. Dirección de P
 | Pagina publica | [patente.ar/multas-en-entre-rios](https://patente.ar/multas-en-entre-rios) |
 | Slug publico | multas-en-entre-rios |
 | Referencia de integracion | infracciones-entre-rios |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Dirección de Prevención y Seguridad Vial de Entre Ríos |
-| Host oficial | entrerios.gov.ar |
+| Host oficial | monitoreovialentrerios.info |
 
 ## Endpoint API
 
@@ -53,11 +53,9 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
@@ -65,98 +63,72 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Dirección de Prevención y Seguridad Vial de Entre Ríos
-- Direccion publicada: verificar (Paraná)
-- Horario publicado: verificar
-- Telefono o canal publicado: verificar
-- Sitio oficial: [entrerios.gov.ar](https://www.entrerios.gov.ar)
+- Telefono o canal publicado: 0800-199-0006
+- Sitio oficial: [monitoreovialentrerios.info](https://monitoreovialentrerios.info/)
 
 
 ## Contexto del organismo
 
-La Dirección de Prevención y Seguridad Vial de la Provincia de Entre Ríos y los Juzgados de Faltas Municipales gestionan las infracciones de tránsito en el territorio entrerriano. Si preferís evitar la fila, consultá gratis tus multas en Entre Ríos online desde Patente.ar antes de acercarte.
+Es parte de la Policía de la Provincia. Labra las actas en rutas nacionales y provinciales, y su director las juzga en todo el territorio que no es ejido municipal (Decreto 863/24). Dentro de cada ciudad juzga la autoridad que fije el municipio.
 
 
 ## Pago online
 
-La existencia de portal de pago online debe verificarse en entrerios.gov.ar y en los sitios de cada municipio (parana.gob.ar, concordia.gob.ar, etc.).
+En Monitoreo Vial cada acta aparece con su vencimiento, el monto y un botón para pagarla. También podés simular un convenio de pago. Con tarjeta se puede pagar hasta en seis cuotas, si el medio lo permite (Decreto 863/24). Las de Paraná se pagan en Mi Paraná.
 
 
 ## Pago presencial
 
-El pago presencial se realiza en la sede provincial o en el Juzgado de Faltas Municipal de cada localidad.
+Las multas municipales se pagan donde indique cada municipio. En Concordia, en el Juzgado de Faltas.
 
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuentos en Entre Ríos varían por municipio y deben verificarse en cada Juzgado de Faltas Municipal.
+En las actas de ruta, si reconocés la infracción pagás un 50 % menos dentro de los 30 días de constatada la falta (Decreto 863/24, Anexo, art. 2, inc. F, punto 1). En las municipales, el porcentaje y el vencimiento figuran en la notificación.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante el organismo competente. Antes de ir, consultá gratis tus multas en la Provincia de Entre Ríos desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Para las actas de ruta el descargo se puede hacer online en Monitoreo Vial. Una multa municipal se discute ante el juzgado de esa ciudad.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo (verificar plazo vigente).
-- **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
-- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de el organismo competente.
-- **Resolución:** el organismo competente evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
+- **Tenés 5 días hábiles:** Corren desde la notificación, para presentar el descargo y ofrecer pruebas (Decreto 863/24, Anexo, art. 2, inc. E, puntos 3 y 6). Si no lo hacés a tiempo, perdés ese derecho.
+- **Creá un usuario en Monitoreo Vial:** Desde ahí cargás el descargo y la prueba: fotos, documentos o testigos. Si lo rechazan, se pierde el descuento del pago voluntario.
+- **Si ya habías vendido el auto:** En el mismo plazo podés oponerte demostrando que lo transferiste antes de la infracción e informando quién lo tiene y su domicilio.
+- **Resolución y apelación:** La resolución sale dentro de los 30 días. Contra ella podés apelar en 5 días: el recurso se presenta ante la misma autoridad y lo resuelve la Cámara Contencioso Administrativa.
 
 
 ## Plazos
 
-Las multas de tránsito en la Provincia de Entre Ríos siguen los plazos establecidos por la normativa provincial vigente y la Ley Nacional 24.449.
+Las actas de ruta siguen el Decreto 863/24, que reglamenta la Ley provincial 10.025.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (verificar plazo provincial vigente).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
+- **Plazo para pagar con descuento:** 30 días desde que se constató la falta (Decreto 863/24).
+- **Plazo para presentar descargo:** 5 días hábiles desde la notificación (Decreto 863/24). En las municipales, el que indique la notificación.
+- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley nacional 24.449, art. 89, por adhesión de la Ley 10.025).
+- **Prescripción de la multa firme:** 5 años para la sanción (Ley nacional 24.449, art. 89).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la Provincia de Entre Ríos (como la Ruta Nacional 12, la Ruta Nacional 14, la Autovía Mesopotámica o la Ruta Provincial 11), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en los organismos de tránsito provinciales y municipales. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las actas de rutas entrerrianas están en Monitoreo Vial. SINAI sirve para otra cosa: buscar por documento o patente las actas de las jurisdicciones adheridas al sistema nacional, dentro y fuera de Entre Ríos. El organismo que te multó figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
-- Controles provinciales
+- Actas de jurisdicciones adheridas al sistema nacional
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Entre Ríos, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Dirección de Prevención y Seguridad Vial de la Provincia de Entre Ríos.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Entre Ríos y otros municipios.
 
 
 ## Flujo recomendado
@@ -185,26 +157,26 @@ Esta guía aplica para infracciones de tránsito en toda la Provincia de Entre R
 
 ## Jurisdicciones cercanas o relacionadas
 
-- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
-- [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
+- [Consultar multas en Santa Fe por patente](https://patente.ar/multas-en-santa-fe)
+- [Consultar multas en Buenos Aires (Provincia) por patente](https://patente.ar/multas-en-buenos-aires)
+- [Consultar multas en Corrientes por patente](https://patente.ar/multas-en-corrientes)
 - [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
-- [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
+- [Consultar multas nacionales en SINAI](https://patente.ar/multas-en-sinai)
 
 
 ## Preguntas frecuentes para integradores
 
-### ¿Cómo puedo saber si tengo multas en Entre Ríos?
+### ¿Cómo consultar multas en Entre Ríos por patente?
 
-Podés consultar si tu vehículo tiene multas de tránsito en Entre Ríos ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las infracciones registradas en Dirección de Prevención y Seguridad Vial y te muestra el detalle de cada acta pendiente.
-
-### ¿Qué necesito para consultar multas en Entre Ríos?
-
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+En Monitoreo Vial, elegí la búsqueda por dominio y escribí la patente. Ahí están las actas de rutas nacionales y provinciales, con su monto y vencimiento. Las multas de una ciudad no aparecen: hay que buscarlas en ese municipio.
 
 ### ¿Cómo consultar multas en Entre Ríos por DNI?
 
-Actualmente, la consulta de multas en Entre Ríos se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Dirección de Prevención y Seguridad Vial con tu DNI.
+Monitoreo Vial no busca por DNI: pide la patente, o el número de acta con la fecha. Por documento podés buscar en Concordia y en SINAI, la consulta nacional.
+
+### ¿Cómo sé si la multa es de la Policía o de una ciudad?
+
+Mirá el lugar y el organismo en el acta. Si fue en una ruta, es de la Dirección de Prevención y Seguridad Vial; si fue dentro de una ciudad, del municipio. Cada uno cobra y resuelve lo suyo.
 
 ## Probar Entre Ríos en Playground
 

@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-san-vicente/
 
 # API multas en San Vicente por patente
 
-Consultá gratis tus multas de tránsito en San Vicente en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Qué organismo resuelve las multas de tránsito en San Vicente, cómo pagarlas, dónde presentar un descargo y qué plazos rigen.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-san-vicente`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-san-vicente`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en San Vicente por patente. Juzgado de Faltas Municipal, descargo en 5 días hábiles, SINAI.
+Cómo consultar y pagar multas de tránsito en San Vicente. Juzgado de Faltas Municipal y plazos de descargo y prescripción.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá gratis multas de tránsito en San Vicente por patente. Juzgado de Falt
 | Pagina publica | [patente.ar/multas-en-san-vicente](https://patente.ar/multas-en-san-vicente) |
 | Slug publico | multas-en-san-vicente |
 | Referencia de integracion | infracciones-san-vicente |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Juzgado de Faltas Municipal de San Vicente |
 | Host oficial | sanvicente.gob.ar |
 
@@ -65,20 +65,19 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Juzgado de Faltas Municipal de San Vicente
-- Direccion publicada: Rivadavia 256, San Vicente
+- Direccion publicada: Castelli 70, San Vicente
 - Horario publicado: Lunes a viernes de 8:00 a 14:00 hs
-- Telefono o canal publicado: (02225) 48-4651
 - Sitio oficial: [sanvicente.gob.ar](https://www.sanvicente.gob.ar)
 
 
 ## Contexto del organismo
 
-El Juzgado de Faltas Municipal de San Vicente es el organismo encargado de gestionar las infracciones de tránsito cometidas dentro del partido. Allí se pueden realizar descargos, consultar el estado de actas y gestionar el pago de multas de forma presencial. Si preferís evitar la fila, consultá gratis tus multas en San Vicente online desde Patente.ar antes de acercarte.
+El Juzgado de Faltas Municipal de San Vicente es el organismo encargado de gestionar las infracciones de tránsito cometidas dentro del partido. Allí se pueden realizar descargos, consultar el estado de actas y gestionar el pago de multas de forma presencial. Si preferís evitar la fila, consultá tus multas en San Vicente online desde Patente.ar antes de acercarte.
 
 
 ## Pago online
 
-La existencia de pago online de multas en San Vicente debe verificarse en el sitio oficial sanvicente.gob.ar. En muchos partidos bonaerenses el trámite se realiza de forma presencial en el Juzgado de Faltas o en el portal infraccionesba.gba.gob.ar.
+No encontramos un medio oficial de pago en línea para las multas de San Vicente. Si tu acta indica uno, usá solo ese canal; si no, pagá donde indique la notificación.
 
 
 ## Pago presencial
@@ -88,17 +87,17 @@ Podés acercarte al Juzgado de Faltas Municipal de San Vicente en el horario de 
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuentos en San Vicente deben verificarse directamente en el Juzgado de Faltas Municipal.
+Si reconocés la infracción y la pagás de forma voluntaria, la multa se reduce un 50% sobre el monto mínimo previsto para esa falta. Rige para las faltas a las normas de circulación en la vía pública (Ley nacional 24.449, art. 85, a la que adhiere la Ley provincial 13.927, y Decreto 532/09, Anexo III, art. 40). Si tu acta admite el pago voluntario, la notificación tiene que informártelo junto con los medios de pago (Ley 13.927, art. 35); el plazo figura ahí.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado de Faltas Municipal. Antes de ir, consultá gratis tus multas en San Vicente desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado de Faltas Municipal. Antes de ir, consultá tus multas en San Vicente desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo.
+- **Presentarte dentro del plazo:** Según la reglamentación de la Ley 13.927 (Decreto 532/09, Anexo I, art. 35), tenés 30 días desde la notificación para el pago voluntario y, vencidos, 15 días para presentar el descargo. Revisá el plazo que figura en tu notificación.
 - **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
 - **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de Juzgado de Faltas Municipal.
 - **Resolución:** Juzgado de Faltas Municipal evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
@@ -111,14 +110,14 @@ Las multas de tránsito en San Vicente siguen los plazos establecidos por la nor
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (Ley 13.927).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves desde la fecha del acta (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449, art. 89).
+- **Plazo para presentar descargo:** 15 días desde el vencimiento de los 30 días de pago voluntario (Decreto 532/09, Anexo I, art. 35).
+- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley nacional 24.449, art. 89).
+- **Prescripción de la multa firme:** 5 años para la sanción, sea la falta leve o grave (Ley nacional 24.449, art. 89).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan el Partido de San Vicente (como la Ruta Provincial 6 o la Ruta Provincial 58), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en Juzgado de Faltas Municipal. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de San Vicente, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,26 +127,16 @@ Para infracciones cometidas en rutas provinciales o nacionales que atraviesan el
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en San Vicente, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Si estás por comprar o vender un vehículo en San Vicente, es fundamental verificar que no tenga multas de tránsito pendientes. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
 
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
+- Las multas en situación regular no frenan la transferencia en el Registro
+- En la consulta por patente pueden aparecer multas que el vendedor no declaró
 - Verificar multas antes de la compra evita sorpresas y gastos no previstos
 
 
@@ -195,7 +184,7 @@ Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto e
 
 ### ¿Cómo consultar multas en San Vicente por DNI?
 
-Actualmente, la consulta de multas en San Vicente se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Juzgado de Faltas Municipal con tu DNI.
+Sí. El portal de infracciones de San Vicente (sistema SIGEIN) busca las fotomultas del municipio por patente o por documento. Las actas de rutas y autopistas se buscan en InfraccionesBA (infraccionesba.gba.gob.ar), también por dominio o documento. En Patente.ar la búsqueda es por patente.
 
 ## Probar San Vicente en Playground
 

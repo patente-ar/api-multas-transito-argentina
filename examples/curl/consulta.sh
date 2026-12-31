@@ -11,4 +11,4 @@ curl -sS -X POST "$api_base" \
   -H "Content-Type: application/json" \
   -H "Idempotency-Key: $idempotency_key" \
   -H "x-token: $x_token" \
-  --data '{"patente":["AB123CD"]}'
+  --data '{"patente":["LNM632"]}'

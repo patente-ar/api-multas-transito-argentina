@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-san-juan-capital/
 
 # API multas en San Juan Capital por patente
 
-Consultá tus multas de tránsito en San Juan Capital por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en San Juan Capital, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-san-juan-capital`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-san-juan-capital`.
 
 ## Resumen local
 
-Consultá multas de tránsito en San Juan Capital por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en San Juan Capital: Juzgado de Faltas Municipal, sede y descargo. Sitio oficial: municipiosanjuan.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en San Juan Capital por patente. Información ofic
 | Pagina publica | [patente.ar/multas-en-san-juan-capital](https://patente.ar/multas-en-san-juan-capital) |
 | Slug publico | multas-en-san-juan-capital |
 | Referencia de integracion | infracciones-san-juan-capital |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de San Juan Capital |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado de Faltas Municipal |
 | Host oficial | municipiosanjuan.gob.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para San Juan Capital y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,24 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de San Juan Capital
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de la Ciudad de San Juan antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de la Ciudad de San Juan antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Municipalidad de la Ciudad de San Juan antes de gestionar un acta.
+- Organismo o fuente informativa: Juzgado de Faltas Municipal
+- Direccion publicada: 25 de Mayo 563 Este, San Juan
 - Sitio oficial: [municipiosanjuan.gob.ar](https://municipiosanjuan.gob.ar/)
 
 
 ## Contexto del organismo
 
-Municipalidad de la Ciudad de San Juan es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de San Juan Capital, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La Municipalidad de la Ciudad de San Juan publica el Juzgado de Faltas Municipal para las infracciones de tránsito municipales. Su sitio da dos horarios distintos, por eso esta ficha no muestra uno. Si una multa fue emitida por el Municipio de San Juan Capital, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Dirección verificada el 25/11/2026 en municipiosanjuan.gob.ar.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de San Juan Capital. Si existe liquidación digital, usá únicamente el enlace publicado por Municipalidad de la Ciudad de San Juan, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de San Juan Capital. Si existe liquidación digital, usá únicamente el enlace publicado por la Municipalidad de la Ciudad de San Juan, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de San Juan Capital. Presentate solo ante el canal indicado por Municipalidad de la Ciudad de San Juan o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de San Juan Capital. Presentate solo ante el canal indicado por la Municipalidad de la Ciudad de San Juan o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +91,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en San Juan Capital fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de San Juan Capital o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Juan Capital fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado de Faltas Municipal de San Juan Capital o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Municipalidad de la Ciudad de San Juan o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Municipalidad de la Ciudad de San Juan o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +116,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en San Jua
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de San Juan Capital, puede no tramitarse por el canal local de San Juan Capital. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Juzgado de Faltas Municipal de San Juan Capital, puede no tramitarse por el canal local de San Juan Capital. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +129,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Juan Capital, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Juan Capital, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +141,10 @@ Si estás por comprar o vender un vehículo vinculado a San Juan Capital, consul
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de San Juan Capital y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Municipalidad de la Ciudad de San Juan.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Municipalidad de la Ciudad de San Juan.
 
 
 ## Flujo recomendado
@@ -181,15 +179,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en San Juan Capital por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San Juan Capital, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en San Juan Capital.
 
 ### ¿Qué organismo gestiona las multas en San Juan Capital?
 
-Las actas se gestionan por el organismo emisor. Para San Juan Capital, esta landing usa como fuente oficial Municipalidad de la Ciudad de San Juan; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona la Municipalidad de la Ciudad de San Juan; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de San Juan Capital online?
 
-Usá solo canales oficiales publicados por Municipalidad de la Ciudad de San Juan, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Municipalidad de la Ciudad de San Juan, SINAI o el organismo que figure en el acta.
 
 ## Probar San Juan Capital en Playground
 

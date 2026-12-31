@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Villa Olivari por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Multas de tránsito en Villa Olivari: radares municipales en la RN 12 autorizados por la ANSV; el Municipio no publica juzgado. Pago y descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en Villa Olivari por patente. Datos de organismo l
 | Pagina publica | [patente.ar/multas-en-villa-olivari](https://patente.ar/multas-en-villa-olivari) |
 | Slug publico | multas-en-villa-olivari |
 | Referencia de integracion | infracciones-villa-olivari |
-| Ultima actualizacion | 2026-07-01 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Municipio de Villa Olivari |
 | Host oficial | munired.mcypcorrientes.gob.ar/municipios-de-corrientes/villa-olivare |
 
@@ -65,15 +65,12 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Municipio de Villa Olivari
-- Direccion publicada: No publicada en la fuente oficial consultada
-- Horario publicado: No publicado en la fuente oficial consultada
-- Telefono o canal publicado: No publicado en la fuente oficial consultada
 - Sitio oficial: [munired.mcypcorrientes.gob.ar/municipios-de-corrientes/villa-olivare](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/villa-olivare)
 
 
 ## Contexto del organismo
 
-Para infracciones municipales labradas en Villa Olivari, la gestión corresponde al municipio o al área local indicada en la notificación. La fuente oficial disponible no publica un portal específico de juzgado de faltas o pago online.
+La ficha del Municipio de Villa Olivari en Munired, el portal de municipios de la Provincia de Corrientes, no nombra un juzgado ni un tribunal de faltas. La Disposición 178/2023 de la Agencia Nacional de Seguridad Vial (ANSV), publicada en el Boletín Oficial el 27/02/2023, homologó y autorizó al municipio a usar dos radares en la Ruta Nacional 12, km 1231,6 y 1232,9. Si una multa fue emitida por el Municipio de Villa Olivari, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de Villa Olivari o el indicado en la notificación.
 
 
 ## Pago online
@@ -93,14 +90,14 @@ Las condiciones de pago voluntario deben surgir del acta o liquidación oficial;
 
 ## Descargo
 
-Si considerás que una multa en Villa Olivari fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Municipio de Villa Olivari. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Villa Olivari fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de Villa Olivari. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Municipio de Villa Olivari o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Municipio de Villa Olivari o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Municipio de Villa Olivari, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de Villa Olivari, puede no tramitarse por el canal local de Villa Olivari. La Agencia Nacional de Seguridad Vial autorizó al municipio a usar cinemómetros en la Ruta Nacional 12 (Disposición 178/2023, Boletín Oficial del 27/02/2023), así que una fotomulta en esa ruta puede ser municipal. Ante la duda, mirá el organismo emisor que figura en el acta o consultá SINAI. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Villa Olivari, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Villa Olivari, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a Villa Olivari, consultá
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Villa Olivari y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Municipio de Villa Olivari.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Municipio de Villa Olivari.
 
 
 ## Flujo recomendado
@@ -192,7 +179,7 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Villa
 
 ### ¿Qué organismo gestiona las multas en Villa Olivari?
 
-Las actas municipales se canalizan por Municipio de Villa Olivari. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Municipio de Villa Olivari. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Villa Olivari online?
 

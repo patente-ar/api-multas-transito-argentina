@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en San Cosme por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en San Cosme: Ordenanza 28/23 de adhesión a la Ley 24.449 y radares municipales en la RN 12. Cómo pagar y hacer el descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en San Cosme por patente. Información oficial, pa
 | Pagina publica | [patente.ar/multas-en-san-cosme](https://patente.ar/multas-en-san-cosme) |
 | Slug publico | multas-en-san-cosme |
 | Referencia de integracion | infracciones-san-cosme |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de San Cosme |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipio de San Cosme |
 | Host oficial | munired.mcypcorrientes.gob.ar |
 
 ## Endpoint API
@@ -64,16 +64,13 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de San Cosme
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - San Cosme antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - San Cosme antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - San Cosme antes de gestionar un acta.
+- Organismo o fuente informativa: Municipio de San Cosme
 - Sitio oficial: [munired.mcypcorrientes.gob.ar](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/san-cosme)
 
 
 ## Contexto del organismo
 
-Munired Corrientes - San Cosme es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de San Cosme, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La ficha del Municipio de San Cosme en Munired, el portal de municipios de la Provincia de Corrientes, no nombra un juzgado ni un tribunal de faltas. El municipio adhirió a las Leyes Nacionales de Tránsito 24.449 y 26.363 por la Ordenanza 28/23, según la Disposición 86/2025 de la Agencia Nacional de Seguridad Vial (ANSV), publicada en el Boletín Oficial el 11/04/2025. Esa disposición homologó y autorizó al municipio a usar cinemómetros y detectores de luces y de adelantamiento indebido en la Ruta Nacional 12, km 1061,2 y 1071,3, con control de velocidad máxima de 60 km/h. Si una multa fue emitida por el Municipio de San Cosme, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de San Cosme o el indicado en la notificación.
 
 
 ## Pago online
@@ -93,7 +90,7 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en San Cosme fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de San Cosme o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Cosme fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de San Cosme o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en San Cos
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de San Cosme, puede no tramitarse por el canal local de San Cosme. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de San Cosme, puede no tramitarse por el canal local de San Cosme. La Agencia Nacional de Seguridad Vial autorizó al municipio a usar cinemómetros en la Ruta Nacional 12 (Disposición 86/2025, Boletín Oficial del 11/04/2025), así que una fotomulta en esa ruta puede ser municipal. Ante la duda, mirá el organismo emisor que figura en el acta o consultá SINAI. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Cosme, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Cosme, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -185,11 +182,11 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San C
 
 ### ¿Qué organismo gestiona las multas en San Cosme?
 
-Las actas se gestionan por el organismo emisor. Para San Cosme, esta landing usa como fuente oficial Munired Corrientes - San Cosme; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona el municipio de San Cosme; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de San Cosme online?
 
-Usá solo canales oficiales publicados por Munired Corrientes - San Cosme, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por Munired Corrientes - San Cosme, SINAI o el organismo que figure en el acta.
 
 ## Probar San Cosme en Playground
 

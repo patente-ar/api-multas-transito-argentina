@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-saenz-pena/
 
 # API multas en Sáenz Peña por patente
 
-Consultá gratis tus multas de tránsito en Sáenz Peña en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Qué organismo resuelve las multas de tránsito en Sáenz Peña, cómo pagarlas, dónde presentar un descargo y qué plazos rigen.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-saenz-pena`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-saenz-pena`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Sáenz Peña por patente. Juzgado de Faltas Municipal, descargo según ordenanza, SINAI provincial.
+Cómo consultar y pagar multas de tránsito en Sáenz Peña. Juzgado de Faltas Municipal, descargo según ordenanza, SINAI provincial.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá gratis multas de tránsito en Sáenz Peña por patente. Juzgado de Fal
 | Pagina publica | [patente.ar/multas-en-saenz-pena](https://patente.ar/multas-en-saenz-pena) |
 | Slug publico | multas-en-saenz-pena |
 | Referencia de integracion | infracciones-saenz-pena |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Juzgado de Faltas Municipal de Presidencia Roque Sáenz Peña |
-| Host oficial | saenzpenia.gob.ar |
+| Host oficial | saenzpena.gob.ar |
 
 ## Endpoint API
 
@@ -65,20 +65,19 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Juzgado de Faltas Municipal de Presidencia Roque Sáenz Peña
-- Direccion publicada: verificar
-- Horario publicado: verificar
-- Telefono o canal publicado: verificar
-- Sitio oficial: [saenzpenia.gob.ar](https://www.saenzpenia.gob.ar)
+- Direccion publicada: Belgrano 702, Presidencia Roque Sáenz Peña, Chaco
+- Horario publicado: 06:30 a 11:30 hs
+- Sitio oficial: [saenzpena.gob.ar](https://saenzpena.gob.ar)
 
 
 ## Contexto del organismo
 
-El Juzgado de Faltas Municipal de Presidencia Roque Sáenz Peña gestiona las infracciones de tránsito en el ejido urbano de la ciudad. Las infracciones en rutas son competencia de la autoridad provincial. Si preferís evitar la fila, consultá gratis tus multas en Sáenz Peña online desde Patente.ar antes de acercarte.
+El Juzgado de Faltas Municipal de Presidencia Roque Sáenz Peña gestiona las infracciones de tránsito en el ejido urbano de la ciudad. Las infracciones en rutas son competencia de la autoridad provincial. Si preferís evitar la fila, consultá tus multas en Sáenz Peña online desde Patente.ar antes de acercarte.
 
 
 ## Pago online
 
-La existencia de portal online de pago de multas en Sáenz Peña debe verificarse en saenzpenia.gob.ar.
+El sitio oficial saenzpena.gob.ar enlaza la «Consulta de Infracciones» del Juzgado de Faltas Municipal en rsp.sigein.net, que también recibe descargos en línea.
 
 
 ## Pago presencial
@@ -88,17 +87,17 @@ El pago presencial se realiza en el Juzgado de Faltas Municipal en el horario de
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuento por pronto pago en Sáenz Peña deben verificarse directamente en el Juzgado de Faltas Municipal.
+No encontramos una norma publicada que fije un descuento por pronto pago en Sáenz Peña. Si tu acta lo ofrece, el porcentaje y el vencimiento figuran en la notificación.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado de Faltas Municipal. Antes de ir, consultá gratis tus multas en Sáenz Peña desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado de Faltas Municipal. Antes de ir, consultá tus multas en Sáenz Peña desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo (verificar plazo vigente).
+- **Presentarte dentro del plazo:** Presentá el descargo dentro del plazo que indique la notificación del acta. Podés hacerlo en línea en rsp.sigein.net o en el Juzgado de Faltas Municipal, Belgrano 702.
 - **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
 - **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de Juzgado de Faltas Municipal.
 - **Resolución:** Juzgado de Faltas Municipal evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
@@ -111,14 +110,14 @@ Las multas de tránsito en Presidencia Roque Sáenz Peña siguen los plazos esta
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (verificar plazo municipal vigente).
+- **Plazo para presentar descargo:** El que indique la notificación del acta.
 - **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
 - **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan Presidencia Roque Sáenz Peña (como la Ruta Nacional 16 o la Ruta Provincial 13), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en Juzgado de Faltas Municipal. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones en rutas provinciales o nacionales del Chaco las resuelve la Dirección de Juzgamiento Administrativo e Infracciones de Tránsito del Ministerio de Seguridad provincial. Si te labraron el acta en una ruta que pasa por Sáenz Peña, puede no figurar en el Juzgado de Faltas Municipal. El organismo emisor figura en el acta; si es de otra jurisdicción adherida al sistema nacional, podés consultarla en SINAI. Referencia: [policiacaminera.chaco.gov.ar](https://policiacaminera.chaco.gov.ar/consultas).
 
 
 ## Controles frecuentes
@@ -128,26 +127,16 @@ Para infracciones cometidas en rutas provinciales o nacionales que atraviesan Pr
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Sáenz Peña, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Si estás por comprar o vender un vehículo en Sáenz Peña, es fundamental verificar que no tenga multas de tránsito pendientes. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
 
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
+- Las multas en situación regular no frenan la transferencia en el Registro
+- En la consulta por patente pueden aparecer multas que el vendedor no declaró
 - Verificar multas antes de la compra evita sorpresas y gastos no previstos
 
 
@@ -198,7 +187,7 @@ Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto e
 
 ### ¿Cómo consultar multas en Sáenz Peña por DNI?
 
-Actualmente, la consulta de multas en Sáenz Peña se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Juzgado de Faltas Municipal con tu DNI.
+Sí, las fotomultas. El portal del juzgado municipal (rsp.sigein.net) busca por patente o por documento. Las de rutas están en la Policía Caminera del Chaco, por dominio o DNI. En Patente.ar la búsqueda es por patente.
 
 ## Probar Sáenz Peña en Playground
 

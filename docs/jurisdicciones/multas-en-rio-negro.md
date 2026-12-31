@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Río Negro por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Río Negro: el Juzgado Administrativo de Faltas de Tránsito Provincial publica consulta y pago en infracciones.rionegro.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en Río Negro por patente. Información oficial, p
 | Pagina publica | [patente.ar/multas-en-rio-negro](https://patente.ar/multas-en-rio-negro) |
 | Slug publico | multas-en-rio-negro |
 | Referencia de integracion | infracciones-rio-negro |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de Río Negro |
-| Host oficial | rionegro.gov.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado Administrativo de Faltas de Tránsito Provincial |
+| Host oficial | infracciones.rionegro.gov.ar |
 
 ## Endpoint API
 
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de Río Negro
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Río Negro antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Río Negro antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Río Negro antes de gestionar un acta.
-- Sitio oficial: [rionegro.gov.ar](https://rionegro.gov.ar/)
+- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Tránsito Provincial
+- Sitio oficial: [infracciones.rionegro.gov.ar](https://infracciones.rionegro.gov.ar/)
 
 
 ## Contexto del organismo
 
-Gobierno de Río Negro es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de Río Negro, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+El Juzgado Administrativo de Faltas de Tránsito Provincial, del Ministerio de Seguridad y Justicia, juzga y cobra las infracciones a la Ley Provincial de Tránsito 5263 y al Decreto 718/18 que constatan la Agencia Provincial de Seguridad Vial y los Cuerpos de Seguridad Vial de la Policía de Río Negro. Publica la consulta y el pago de esas actas en infracciones.rionegro.gov.ar. Las páginas oficiales dan domicilios distintos para el juzgado en Viedma, por eso esta ficha no muestra uno.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Río Negro. Si existe liquidación digital, usá únicamente el enlace publicado por Gobierno de Río Negro, SINAI o el organismo emisor del acta.
+El Juzgado Administrativo de Faltas de Tránsito Provincial publica la consulta y el pago de sus actas en infracciones.rionegro.gov.ar. Para un acta de otro organismo, usá el enlace que publique el emisor o SINAI.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Río Negro. Presentate solo ante el canal indicado por Gobierno de Río Negro o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Río Negro. Presentate solo ante el canal indicado por el Juzgado Administrativo de Faltas de Tránsito Provincial de Río Negro o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Río Negro fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de Río Negro o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Río Negro fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado Administrativo de Faltas de Tránsito Provincial de Río Negro o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Gobierno de Río Negro o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por el Juzgado Administrativo de Faltas de Tránsito Provincial de Río Negro o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Río Ne
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de Río Negro, puede no tramitarse por el canal local de Río Negro. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Juzgado Administrativo de Faltas de Tránsito Provincial de Río Negro, puede no tramitarse por el canal local de Río Negro. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Río Negro, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Río Negro, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -146,7 +143,7 @@ Si estás por comprar o vender un vehículo vinculado a Río Negro, consultá mu
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de Río Negro y cruza el dominio con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de Río Negro.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por el Juzgado Administrativo de Faltas de Tránsito Provincial de Río Negro.
 
 
 ## Flujo recomendado
@@ -185,11 +182,11 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Río 
 
 ### ¿Qué organismo gestiona las multas en Río Negro?
 
-Las actas se gestionan por el organismo emisor. Para Río Negro, esta landing usa como fuente oficial Gobierno de Río Negro; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+El Juzgado Administrativo de Faltas de Tránsito Provincial, del Ministerio de Seguridad y Justicia, juzga y cobra las infracciones a la Ley Provincial de Tránsito 5263 y al Decreto 718/18 que constatan la Agencia Provincial de Seguridad Vial y los Cuerpos de Seguridad Vial de la Policía de Río Negro. El organismo emisor figura en el acta: las infracciones de un municipio o de controles nacionales pueden corresponder a otra autoridad o a SINAI.
 
 ### ¿Puedo pagar multas de Río Negro online?
 
-Usá solo canales oficiales publicados por Gobierno de Río Negro, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por el Juzgado Administrativo de Faltas de Tránsito Provincial de Río Negro, SINAI o el organismo que figure en el acta.
 
 ## Probar Río Negro en Playground
 

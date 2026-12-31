@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-florencio-varela/
 
 # API multas en Florencio Varela por patente
 
-Consultá tus multas de tránsito en Florencio Varela por patente y revisá qué organismo interviene, cómo pagar y dónde presentar un descargo.
+Información de Florencio Varela, fuentes de atención e historial de infracciones ya registrado en Patente.ar.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-florencio-varela`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-florencio-varela`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Florencio Varela por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Información de multas de Florencio Varela e historial conservado. Cuando la integración está inactiva, Patente.ar no realiza nuevas consultas municipales.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Florencio Varela por patente. Datos de organism
 | Pagina publica | [patente.ar/multas-en-florencio-varela](https://patente.ar/multas-en-florencio-varela) |
 | Slug publico | multas-en-florencio-varela |
 | Referencia de integracion | infracciones-florencio-varela |
-| Ultima actualizacion | 2026-05-20 |
-| Organismo o fuente | Juzgado de Faltas de Florencio Varela |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado de Faltas N.º 3 de Florencio Varela |
 | Host oficial | florenciovarela.gov.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Historial de infracciones ya registrado para Florencio Varela
 - Organismo o autoridad que interviene en la infracción
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
 - Canales oficiales de pago o atención publicados por la jurisdicción
@@ -64,26 +64,26 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado de Faltas de Florencio Varela
-- Direccion publicada: 25 de Mayo 2725, Florencio Varela, Buenos Aires
-- Horario publicado: Atención municipal en días hábiles; consultar turnos y canales vigentes en florenciovarela.gov.ar
-- Telefono o canal publicado: 0800-999-1234
+- Organismo o fuente informativa: Juzgado de Faltas N.º 3 de Florencio Varela
+- Direccion publicada: Lavalle 550, Florencio Varela
+- Horario publicado: 8:00 a 13:30
+- Telefono o canal publicado: 011 4287-1461
 - Sitio oficial: [florenciovarela.gov.ar](https://www.florenciovarela.gov.ar/)
 
 
 ## Contexto del organismo
 
-El municipio de Florencio Varela publica trámites y normativa municipal vinculada con infracciones y el Juzgado de Faltas. Las actas de tránsito locales se gestionan por los canales municipales y las infracciones de rutas por el organismo emisor correspondiente.
+El municipio de Florencio Varela publica trámites y normativa municipal vinculada con infracciones. InfraccionesBA lista el Juzgado de Faltas N.º 3 como el juzgado municipal de tránsito. Las actas de tránsito locales se gestionan por los canales municipales y las infracciones de rutas por el organismo emisor correspondiente. Dirección, horario y teléfono verificados el 25/11/2026 en InfraccionesBA, el listado provincial de juzgados de tránsito.
 
 
 ## Pago online
 
-El municipio publica trámites digitales y canales de atención, pero la liquidación válida depende del acta. Para infracciones provinciales o nacionales, usá el portal del organismo emisor o SINAI.
+El municipio publica trámites digitales y canales de atención, pero la liquidación válida depende del acta. Para infracciones provinciales o nacionales, usá InfraccionesBA o el portal del organismo emisor.
 
 
 ## Pago presencial
 
-Las actas municipales se gestionan ante el Juzgado de Faltas o el área indicada por Florencio Varela. Llevá DNI, dominio y número de acta.
+Las actas municipales se gestionan ante el Juzgado de Faltas N.º 3 o el área indicada por Florencio Varela. Llevá DNI, dominio y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +93,14 @@ El pago voluntario depende de la etapa del expediente y debe figurar en la liqui
 
 ## Descargo
 
-Si considerás que una multa en Florencio Varela fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado de Faltas de Florencio Varela. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si necesitás realizar una presentación sobre un acta de Florencio Varela, revisá el canal indicado por el organismo emisor. Los registros históricos de Patente.ar pueden servir como referencia, pero no sustituyen la notificación ni confirman el estado actual del expediente.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Juzgado de Faltas de Florencio Varela o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Juzgado de Faltas N.º 3 de Florencio Varela o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado de Faltas de Florencio Varela, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de Florencio Varela, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,35 +128,25 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Florencio Varela, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Florencio Varela, distinguí una consulta actual de los datos conservados. Una integración inactiva no acredita ausencia de multas; contrastá la información con el organismo emisor.
 
 
 ## Puntos a revisar antes de operar
 
 - Las multas pendientes pueden aparecer al transferir el vehículo
 - El comprador puede recibir una deuda que no estaba contemplada en el precio
-- Consultar la patente antes de firmar evita costos y demoras administrativas
+- Los registros históricos no sustituyen una consulta actual al organismo emisor
 
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Florencio Varela y las cruza con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Juzgado de Faltas de Florencio Varela.
+- **Revisá la disponibilidad:** El estado de la integración determina si se realizan nuevas consultas. Una ficha pública no equivale a una fuente activa.
+- **Conservá la referencia histórica:** Los registros anteriores siguen identificados como Florencio Varela. La baja de nuevas consultas no elimina actas ni reportes existentes.
+- **Revisá el detalle:** En los registros ya disponibles, revisá fecha, fuente y datos del acta. Su conservación no constituye una actualización del estado de la multa.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Juzgado de Faltas N.º 3 de Florencio Varela.
 
 
 ## Flujo recomendado
@@ -190,15 +180,15 @@ Si estás por comprar o vender un vehículo vinculado a Florencio Varela, consul
 
 ### ¿Cómo consultar multas en Florencio Varela por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Florencio Varela, vas a ver las infracciones disponibles y el organismo que interviene.
+Revisá primero el estado de la integración. Cuando figura Inactiva, Patente.ar no envía consultas nuevas ni reintentos a Florencio Varela. Los registros anteriores se conservan y no acreditan la situación actual del vehículo.
 
 ### ¿Qué organismo gestiona las multas en Florencio Varela?
 
-Las actas municipales se canalizan por Juzgado de Faltas de Florencio Varela. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Juzgado de Faltas N.º 3 de Florencio Varela. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Florencio Varela online?
 
-El municipio publica trámites digitales y canales de atención, pero la liquidación válida depende del acta. Para infracciones provinciales o nacionales, usá el portal del organismo emisor o SINAI.
+El municipio publica trámites digitales y canales de atención, pero la liquidación válida depende del acta. Para infracciones provinciales o nacionales, usá InfraccionesBA o el portal del organismo emisor.
 
 ## Probar Florencio Varela en Playground
 

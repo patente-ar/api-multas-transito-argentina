@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-lanus/
 
 # API multas en Lanús por patente
 
-Consultá gratis multas e infracciones de tránsito en Lanús — Ingresá la patente y verificá actas pendientes al instante
+Las multas de Lanús se consultan en el sistema del municipio con la patente o el documento, sin crear una cuenta. Las de rutas y autopistas están en InfraccionesBA, el sitio de la Provincia.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-lanus`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-lanus`.
 
 ## Resumen local
 
-Consultá gratis multas e infracciones en Lanús por patente o dominio. Juzgado de Faltas Municipal, descargos, pago y SINAI.
+Dónde consultar las multas de Lanús por patente o DNI sin crear una cuenta, cómo pagarlas con 50% de descuento y dónde queda el Tribunal de Faltas.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá gratis multas e infracciones en Lanús por patente o dominio. Juzgado 
 | Pagina publica | [patente.ar/multas-en-lanus](https://patente.ar/multas-en-lanus) |
 | Slug publico | multas-en-lanus |
 | Referencia de integracion | infracciones-lanus |
-| Ultima actualizacion | 2026-06-09 |
-| Organismo o fuente | Juzgado de Faltas Municipal de Lanús |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Tribunal Municipal de Faltas de Lanús |
 | Host oficial | lanus.gob.ar |
 
 ## Endpoint API
@@ -53,110 +53,86 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado de Faltas Municipal de Lanús
-- Direccion publicada: Av. Hipólito Yrigoyen 3863, Lanús
-- Horario publicado: Lunes a viernes de 8:00 a 14:00 hs
-- Telefono o canal publicado: (011) 4357-5300
+- Organismo o fuente informativa: Tribunal Municipal de Faltas de Lanús
+- Direccion publicada: Gobernador Felipe Llavallol 333, Lanús Oeste
+- Horario publicado: Atención telefónica de 8:00 a 14:00
+- Telefono o canal publicado: (011) 4357-5146 y (011) 4357-5100, internos 7285 y 7283
 - Sitio oficial: [lanus.gob.ar](https://www.lanus.gob.ar)
 
 
 ## Contexto del organismo
 
-El Juzgado de Faltas Municipal de Lanús es el organismo encargado de gestionar las infracciones de tránsito cometidas dentro del partido. Allí se pueden realizar descargos, consultar el estado de actas y gestionar el pago de multas de forma presencial. Si preferís evitar la fila, consultá gratis tus multas en Lanús online desde Patente.ar antes de acercarte.
+Juzga las infracciones de las calles del partido, recibe los descargos y emite el libre deuda de multas de un vehículo. Dirección y teléfono verificados el 31/12/2026 en la guía de trámites de la Municipalidad.
 
 
 ## Pago online
 
-La existencia de pago online de multas en Lanús debe verificarse en el sitio oficial lanus.gob.ar. En muchos partidos bonaerenses el trámite se realiza de forma presencial en el Juzgado de Faltas o en el portal infraccionesba.gba.gob.ar.
+Desde la misma consulta de Lanús elegís las actas y pagás con Mercado Pago, que acepta varias juntas, o con Net Pagos, que cobra de a una. Según el medio, el pago puede tardar hasta 15 días en figurar. Si pagaste dos veces la misma acta, el municipio tiene un trámite online de rectificación.
 
 
 ## Pago presencial
 
-Podés acercarte al Juzgado de Faltas Municipal de Lanús en el horario de atención. Se aceptan pagos en efectivo y con tarjeta según las modalidades habilitadas por la Tesorería Municipal.
+Por una multa municipal, consultá en el Tribunal de Faltas (Llavallol 333). Las provinciales se pagan con el cupón de InfraccionesBA en Banco Provincia, Provincia Net, Rapipago, Pago Fácil o cajeros de la red Link.
 
 
 ## Pago voluntario o descuento
 
-Las condiciones de pago voluntario y descuentos en Lanús deben verificarse directamente en el Juzgado de Faltas Municipal.
+Las actas que todavía admiten pago voluntario aparecen marcadas con «50 % DTO» y la fecha hasta la que vale. Para usarlo, la consulta pide llamar antes al Tribunal, de 8 a 14. Pagar equivale a aceptar la falta (Ley 13.927, art. 35, inc. g).
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada o tenés argumentos para impugnarla, podés presentar un descargo ante Juzgado de Faltas Municipal. Antes de ir, consultá gratis tus multas en Lanús desde Patente.ar para tener el detalle de cada acta. El procedimiento general es:
+Se presenta ante el Tribunal Municipal de Faltas. Si la multa es de una ruta o autopista, va al juzgado provincial que figura en el acta.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Tenés un plazo de 5 días hábiles desde la notificación del acta para presentar el descargo.
-- **Reunir la documentación:** Llevá copia del acta de infracción, DNI, licencia de conducir y toda la documentación que respalde tu descargo.
-- **Presentar el escrito:** Podés redactar el descargo por escrito explicando los motivos y presentarlo en mesa de entradas de Juzgado de Faltas Municipal.
-- **Resolución:** Juzgado de Faltas Municipal evaluará tu descargo y emitirá una resolución. En caso de rechazo, podés apelar ante la instancia correspondiente.
+- **Probá con el descargo web:** En las actas que lo admiten, la consulta de Lanús ofrece un descargo web que reemplaza la audiencia. Iniciarlo te hace perder el descuento.
+- **Mirá el plazo:** Son 15 días desde que vencen los 30 días de pago voluntario (Decreto 532/09, Anexo I, art. 35). El domicilio y la fecha que valen son los de tu notificación.
+- **Juntá las pruebas:** Copia del acta, DNI y licencia. Si ya habías vendido el auto, llevá la denuncia de venta hecha en el Registro del Automotor.
+- **Resolución y apelación:** El Tribunal resuelve dentro de los 20 días, prorrogables por otros 20. Si te condena, tenés 5 días para pedir revocatoria o apelar, con los fundamentos en el mismo escrito (Ley 13.927, art. 40).
 
 
 ## Plazos
 
-Las multas de tránsito en Lanús siguen los plazos establecidos por la normativa provincial (Ley 13.927 de la Provincia de Buenos Aires) y la ordenanza municipal vigente.
+En Lanús rigen la Ley 13.927 de la Provincia y la Ley nacional 24.449.
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la notificación del acta (Ley 13.927).
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves desde la fecha del acta (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves (Ley Nacional 24.449, art. 89).
+- **Plazo para notificarte:** 60 días hábiles desde la infracción para despachar la notificación (Ley 13.927, art. 35, inc. g).
+- **Plazo para presentar descargo:** 15 días desde que vencen los 30 días de pago voluntario (Decreto 532/09, Anexo I, art. 35).
+- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley nacional 24.449, art. 89).
+- **Prescripción de la multa firme:** 5 años para la sanción, sea la falta leve o grave (Ley nacional 24.449, art. 89).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan el Partido de Lanús (como el Acceso Sudeste, la Av. Hipólito Yrigoyen o la Av. 25 de Mayo), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en Juzgado de Faltas Municipal. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue en una ruta, autopista o semiautopista, la juzga la Provincia aunque la vía cruce Lanús (Ley 13.927, art. 32). El Tribunal de Lanús no figura en InfraccionesBA y las actas provinciales no aparecen en la consulta municipal: para saber si debés algo, revisá las dos. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
+- Fotomultas en autopistas
+- Exceso de velocidad
 - Controles provinciales
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Lanús, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Juzgado de Faltas Municipal de Lanús, Buenos Aires.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Lanús y otros municipios.
 
 
 ## Flujo recomendado
@@ -179,26 +155,26 @@ Si estás por comprar o vender un vehículo en Lanús, es fundamental verificar 
 
 ## Jurisdicciones cercanas o relacionadas
 
-- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
 - [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
-- [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
 - [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
+- [Consultar multas en Quilmes por patente](https://patente.ar/multas-en-quilmes)
+- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
+- [Consultar multas en Buenos Aires (Provincia) por patente](https://patente.ar/multas-en-buenos-aires)
 
 
 ## Preguntas frecuentes para integradores
 
 ### ¿Cómo consultar multas en Lanús por patente?
 
-Podés consultar multas e infracciones en Lanús ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las actas registradas en Juzgado de Faltas Municipal y te muestra el detalle de cada infracción pendiente.
-
-### ¿Qué necesito para consultar multas en Lanús?
-
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+Entrá a la consulta de Lanús, elegí «Por Dominio» y escribí la patente sin espacios. Pide resolver un captcha, pero no una cuenta. El botón «Infracciones de tránsito» de la web municipal, en cambio, lleva a Lanús Digital y exige usuario.
 
 ### ¿Cómo consultar multas en Lanús por DNI?
 
-Actualmente, la consulta de multas en Lanús se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Juzgado de Faltas Municipal con tu DNI.
+En la misma consulta, con «Por Documento»: acepta DNI, CUIT y pasaporte, entre otros. Las actas de rutas y autopistas se buscan aparte en InfraccionesBA, también por documento.
+
+### ¿Dónde saco el libre deuda de multas de Lanús?
+
+Se inicia en la Mesa General de Entradas del Centro de Atención Vecinal, Av. Hipólito Yrigoyen 3863, de lunes a viernes de 7:30 a 13:30. Hay que pagar un sellado y volver al mismo box con el comprobante y el DNI. Un resultado vacío en la consulta no reemplaza ese certificado.
 
 ## Probar Lanús en Playground
 

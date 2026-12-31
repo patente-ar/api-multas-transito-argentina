@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-ente-ansenuza/
 
 # API multas en Ente Ansenuza por patente
 
-Consultá tus multas de tránsito en Ente Ansenuza por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Ente Ansenuza, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-ente-ansenuza`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-ente-ansenuza`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Ente Ansenuza por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Ente Ansenuza: el Ente no publica juzgado de faltas; cómo pagar y hacer el descargo. Sitio oficial: cba.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Ente Ansenuza por patente. Información oficial
 | Pagina publica | [patente.ar/multas-en-ente-ansenuza](https://patente.ar/multas-en-ente-ansenuza) |
 | Slug publico | multas-en-ente-ansenuza |
 | Referencia de integracion | infracciones-ente-ansenuza |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Ente Ansenuza |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Ente Ansenuza |
 | Host oficial | cba.gov.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Ente Ansenuza y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,16 +64,13 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Ente Ansenuza
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Córdoba - Municipios y comunas antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Córdoba - Municipios y comunas antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Córdoba - Municipios y comunas antes de gestionar un acta.
+- Organismo o fuente informativa: Ente Ansenuza
 - Sitio oficial: [cba.gov.ar](https://www.cba.gov.ar/municipios-y-comunas/)
 
 
 ## Contexto del organismo
 
-Gobierno de Córdoba - Municipios y comunas es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de Ente Ansenuza, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+El Ente Ansenuza no es un municipio: según el Gobierno de Córdoba, agrupa a las localidades que rodean el Parque Nacional Ansenuza y lo preside un intendente de la región. Ninguna fuente oficial consultada publica un juzgado de faltas del ente. Si una multa menciona al Ente Ansenuza, el trámite de pago, liquidación o descargo debe seguir el canal indicado en la notificación o por el organismo emisor del acta.
 
 
 ## Pago online
@@ -93,7 +90,7 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Ente Ansenuza fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Ente Ansenuza o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Ente Ansenuza fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Ente Ansenuza o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Ente An
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Ente Ansenuza, puede no tramitarse por el canal local de Ente Ansenuza. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Ente Ansenuza, puede no tramitarse por el canal local de Ente Ansenuza. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Ente Ansenuza, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Ente Ansenuza, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,9 +140,9 @@ Si estás por comprar o vender un vehículo vinculado a Ente Ansenuza, consultá
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Ente Ansenuza y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
 - **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de Córdoba - Municipios y comunas.
 
 
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en Ente Ansenuza por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Ente Ansenuza, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Ente Ansenuza.
 
 ### ¿Qué organismo gestiona las multas en Ente Ansenuza?
 
-Las actas se gestionan por el organismo emisor. Para Ente Ansenuza, esta landing usa como fuente oficial Gobierno de Córdoba - Municipios y comunas; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta, que figura en la notificación; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de Ente Ansenuza online?
 
-Usá solo canales oficiales publicados por Gobierno de Córdoba - Municipios y comunas, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por Gobierno de Córdoba - Municipios y comunas, SINAI o el organismo que figure en el acta.
 
 ## Probar Ente Ansenuza en Playground
 

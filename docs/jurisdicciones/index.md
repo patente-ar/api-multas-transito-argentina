@@ -1,12 +1,12 @@
 ---
 title: "API multas Argentina por jurisdiccion"
-description: "Indice de 109 paginas por jurisdiccion para integrar la API de multas de transito de patente.ar."
+description: "Indice de 113 paginas por jurisdiccion para integrar la API de multas de transito de patente.ar."
 permalink: /jurisdicciones/
 ---
 
 # API multas Argentina por jurisdiccion
 
-Este indice agrupa las 109 paginas dedicadas del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) para consultas de multas por patente.
+Este indice agrupa las 113 paginas dedicadas del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) para consultas de multas por patente.
 
 Cada pagina resume como integrar `POST /v1/consultas` para una jurisdiccion y enlaza a la pagina publica correspondiente en patente.ar. El objetivo es que cada jurisdiccion tenga contexto local suficiente: organismo, pago, descargo, plazos, localidades y notas operativas cuando esos datos estan disponibles.
 
@@ -21,7 +21,6 @@ Cada pagina resume como integrar `POST /v1/consultas` para una jurisdiccion y en
 - [API multas en Bahía Blanca](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-bahia-blanca/) - [consulta web](https://patente.ar/multas-en-bahia-blanca)
 - [API multas en Berisso](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-berisso/) - [consulta web](https://patente.ar/multas-en-berisso)
 - [API multas en Bonpland](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-bonpland/) - [consulta web](https://patente.ar/multas-en-bonpland)
-- [API multas en Buenos Aires](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-buenos-aires/) - [consulta web](https://patente.ar/multas-en-buenos-aires)
 - [API multas en CABA](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-caba/) - [consulta web](https://patente.ar/multas-en-caba)
 - [API multas en Caminos de las Sierras](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-caminos-de-las-sierras/) - [consulta web](https://patente.ar/multas-en-caminos-de-las-sierras)
 - [API multas en Canals](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-canals/) - [consulta web](https://patente.ar/multas-en-canals)
@@ -38,6 +37,7 @@ Cada pagina resume como integrar `POST /v1/consultas` para una jurisdiccion y en
 - [API multas en Corrientes](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-corrientes/) - [consulta web](https://patente.ar/multas-en-corrientes)
 - [API multas en Cosquín](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-cosquin/) - [consulta web](https://patente.ar/multas-en-cosquin)
 - [API multas en Curuzú Cuatiá](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-curuzu-cuatia/) - [consulta web](https://patente.ar/multas-en-curuzu-cuatia)
+- [API multas en Dina Huapi](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-dina-huapi/) - [consulta web](https://patente.ar/multas-en-dina-huapi)
 - [API multas en El Alcázar](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-el-alcazar/) - [consulta web](https://patente.ar/multas-en-el-alcazar)
 - [API multas en Ente Ansenuza](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-ente-ansenuza/) - [consulta web](https://patente.ar/multas-en-ente-ansenuza)
 - [API multas en Entre Ríos](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-entre-rios/) - [consulta web](https://patente.ar/multas-en-entre-rios)
@@ -80,6 +80,8 @@ Cada pagina resume como integrar `POST /v1/consultas` para una jurisdiccion y en
 - [API multas en Pilar](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-pilar/) - [consulta web](https://patente.ar/multas-en-pilar)
 - [API multas en Plottier](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-plottier/) - [consulta web](https://patente.ar/multas-en-plottier)
 - [API multas en Posadas](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-posadas/) - [consulta web](https://patente.ar/multas-en-posadas)
+- [API multas en Provincia de Buenos Aires](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-buenos-aires/) - [consulta web](https://patente.ar/multas-en-buenos-aires)
+- [API multas en Puerto Iguazú](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-puerto-iguazu/) - [consulta web](https://patente.ar/multas-en-puerto-iguazu)
 - [API multas en Quilmes](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-quilmes/) - [consulta web](https://patente.ar/multas-en-quilmes)
 - [API multas en Ramada Paso](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-ramada-paso/) - [consulta web](https://patente.ar/multas-en-ramada-paso)
 - [API multas en Riachuelo](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-riachuelo/) - [consulta web](https://patente.ar/multas-en-riachuelo)
@@ -108,6 +110,7 @@ Cada pagina resume como integrar `POST /v1/consultas` para una jurisdiccion y en
 - [API multas en Santa Isabel](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-santa-isabel/) - [consulta web](https://patente.ar/multas-en-santa-isabel)
 - [API multas en Santa Rosa](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-santa-rosa/) - [consulta web](https://patente.ar/multas-en-santa-rosa)
 - [API multas en Santiago del Estero](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-santiago-del-estero/) - [consulta web](https://patente.ar/multas-en-santiago-del-estero)
+- [API multas en SINAI](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-sinai/) - [consulta web](https://patente.ar/multas-en-sinai)
 - [API multas en Tabay](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-tabay/) - [consulta web](https://patente.ar/multas-en-tabay)
 - [API multas en Tierra del Fuego](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-tierra-del-fuego/) - [consulta web](https://patente.ar/multas-en-tierra-del-fuego)
 - [API multas en Tigre](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-tigre/) - [consulta web](https://patente.ar/multas-en-tigre)
@@ -120,6 +123,7 @@ Cada pagina resume como integrar `POST /v1/consultas` para una jurisdiccion y en
 - [API multas en Villa de Soto](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-villa-de-soto/) - [consulta web](https://patente.ar/multas-en-villa-de-soto)
 - [API multas en Villa La Angostura](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-villa-la-angostura/) - [consulta web](https://patente.ar/multas-en-villa-la-angostura)
 - [API multas en Villa María](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-villa-maria/) - [consulta web](https://patente.ar/multas-en-villa-maria)
+- [API multas en Villa Mercedes](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-villa-mercedes/) - [consulta web](https://patente.ar/multas-en-villa-mercedes)
 - [API multas en Villa Olivari](https://patente-ar.github.io/api-multas-transito-argentina/jurisdicciones/multas-en-villa-olivari/) - [consulta web](https://patente.ar/multas-en-villa-olivari)
 
 ## Links utiles

@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-salta/
 
 # API multas en Salta por patente
 
-Consultá gratis tus multas de tránsito en Salta en segundos — Ingresá la patente y verificá infracciones pendientes al instante
+Las multas de la ciudad de Salta se consultan por patente en el portal de Rentas de la Municipalidad. Las de la Policía y de otras localidades salteñas se buscan en SINAI, la consulta nacional.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-salta`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-salta`.
 
 ## Resumen local
 
-Consultá gratis multas de tránsito en Salta por patente. Tribunal Administrativo de Faltas, pago online ARMSa, descuento 50%.
+Dónde consultar las multas de Salta por patente en el portal de Rentas Municipal, cómo pagarlas con 50% de descuento y hacer el descargo en el Tribunal.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá gratis multas de tránsito en Salta por patente. Tribunal Administrati
 | Pagina publica | [patente.ar/multas-en-salta](https://patente.ar/multas-en-salta) |
 | Slug publico | multas-en-salta |
 | Referencia de integracion | infracciones-salta |
-| Ultima actualizacion | 2026-04-29 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Tribunal Administrativo de Faltas de la Municipalidad de Salta |
 | Host oficial | municipalidadsalta.gob.ar |
 
@@ -53,11 +53,9 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Verificación de infracciones de tránsito pendientes
-- Detalle de cada acta o boleta
-- Fecha y tipo de infracción
-- Monto de la multa en Unidades Fijas (UF)
-- Estado de pago y vencimientos
+- Estado de infracciones por patente
+- Detalle normalizado del proveedor
+- Trazabilidad por request
 
 La disponibilidad efectiva por API puede depender del contrato, la fuente activa, el estado operativo del organismo y el flujo asincronico configurado para la cuenta.
 
@@ -66,97 +64,74 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 - Organismo o fuente informativa: Tribunal Administrativo de Faltas de la Municipalidad de Salta
 - Direccion publicada: Av. Paraguay N°1240, Salta
-- Horario publicado: Lunes a viernes de 8:00 a 20:00 hs
+- Horario publicado: De 8:00 a 14:00. Cajas del Tribunal: de 8:00 a 13:00.
 - Telefono o canal publicado: (0387) 416-0900 int. 1122
-- Sitio oficial: [municipalidadsalta.gob.ar](https://www.municipalidadsalta.gob.ar)
+- Sitio oficial: [municipalidadsalta.gob.ar](https://municipalidadsalta.gob.ar/tramites/pago-y-descargo-de-multas/)
 
 
 ## Contexto del organismo
 
-El Tribunal Administrativo de Faltas de la Municipalidad de Salta es el organismo que juzga las infracciones al Código de Faltas municipal y las contravenciones viales en la ciudad capital. Funciona con 5 Juzgados de Faltas y la Cámara de Apelaciones. En el resto de la Provincia, cada Juzgado de Faltas Municipal gestiona las multas de su ejido urbano. Si preferís evitar la fila, consultá gratis tus multas en Salta online desde Patente.ar antes de acercarte.
+Juzga las infracciones de tránsito de la ciudad capital. Tiene cinco Juzgados de Faltas y una Cámara de Apelaciones. En el resto de la Provincia, cada municipio tiene su propio juzgado. Si no sabés cuál lleva tu acta, lo informan en el interno 1122. Datos verificados el 31/12/2026 en municipalidadsalta.gob.ar.
 
 
 ## Pago online
 
-La Municipalidad de Salta ofrece consulta y pago online a través de armsa.dgrmsalta.gov.ar. Permite consultar por dominio, generar boleta y abonar con tarjeta. Disponible las 24 hs.
+Emitís la boleta en rentas.dgrmsalta.gov.ar y la pagás con tarjeta, Pago Mis Cuentas o Interbanking. La Municipalidad también ofrece un plan de facilidades.
 
 
 ## Pago presencial
 
-Podés acercarte al Tribunal Administrativo de Faltas (Av. Paraguay 1240) en horario de atención. El pago se acepta en cajas municipales, Banco Macro, Rapipago, Pago Fácil y Mercado Pago, en efectivo, débito o crédito.
+En las cajas del Tribunal (Av. Paraguay 1240, de 8:00 a 13:00), en las cajas municipales del Centro Cívico (de 8:00 a 19:30), Rapipago, Pago Fácil y Cobro Express. Aceptan efectivo, débito, crédito y QR.
 
 
 ## Pago voluntario o descuento
 
-La Ciudad de Salta ofrece un descuento del 50% sobre el monto mínimo de la multa por Pago Voluntario para faltas leves, dentro del plazo establecido tras la notificación.
+Las faltas leves tienen un 50 % de descuento sobre el monto mínimo si las pagás dentro de los 30 días hábiles de notificado (Decreto municipal 1010/2018). Las graves no tienen pago voluntario: el monto lo fija el juez. Si presentás un descargo y lo rechazan, perdés el descuento.
 
 
 ## Descargo
 
-Si considerás que una multa fue mal labrada, podés presentar un descargo ante el Tribunal Administrativo de Faltas. Antes de iniciar, consultá gratis tus multas en Salta desde Patente.ar.
+Se presenta una nota dirigida al juez que lleva tu acta. En las fotomultas, el juzgado figura en el acta.
 
 
 ## Pasos de descargo
 
-- **Presentarte dentro del plazo:** Dentro de los 5 días hábiles desde la realización de la multa para presentar el descargo.
-- **Reunir la documentación:** Nota de descargo, DNI del titular, cédula verde, título automotor, licencia (si corresponde), seguro y prueba que respalde tu defensa.
-- **Presentar el descargo:** Vía mail al Juzgado actuante (tribunaldefaltas01..05@municipalidadsalta.gob.ar) o presencialmente en Av. Paraguay 1240 con turno previo (Whyline).
-- **Resolución:** El Juzgado emite resolución que se notifica por el medio fijado. En caso de rechazo, podés apelar ante la Cámara de Apelaciones del Tribunal.
+- **Tenés 30 días hábiles:** Es el plazo que da la Municipalidad para las multas de la capital, desde la fecha de la infracción.
+- **Juntá la documentación:** Nota de descargo, DNI del titular, cédula, título del vehículo y las pruebas. Si lo mandás por correo, sumá la licencia y el seguro.
+- **Presentalo:** En persona, por duplicado, en Av. Paraguay 1240, o por correo a coordinacion.taf@municipalidadsalta.gob.ar.
+- **Audiencia y resolución:** Si el Tribunal admite la causa, te cita con 5 días hábiles para comparecer. Si no vas, puede declararte rebelde y dictar sentencia (Ordenanza 14.136, arts. 68, 70 y 71). Podés apelar ante la Cámara del Tribunal.
 
 
 ## Plazos
 
-Las multas de tránsito en la Provincia de Salta siguen los plazos establecidos por la Ordenanza 14.136/11 (Código de Faltas Municipal) y la Ley Nacional 24.449.
+En la capital rigen el Código de Tránsito (Ordenanza 14.395) y el Código de Procedimientos de Faltas (Ordenanza 14.136).
 
 
 ## Plazos operativos
 
-- **Plazo para presentar descargo:** 5 días hábiles desde la realización de la multa.
-- **Prescripción de la infracción:** 2 años para faltas leves y 5 años para faltas graves (Ley Nacional 24.449, art. 89).
-- **Prescripción de la multa firme:** 5 años desde que queda firme la resolución para faltas graves.
+- **Plazo para pagar con descuento:** 30 días hábiles desde la notificación, en faltas leves (Decreto municipal 1010/2018).
+- **Plazo para presentar descargo:** En la capital, 30 días hábiles desde la infracción. En las actas de la Policía de la Provincia, 5 días desde que se labró el acta (Decreto 2531/06, art. 16).
+- **Plazo para pagar una condena:** 5 días hábiles desde que te notifican la sentencia. Después pasa a cobro judicial.
+- **Prescripción:** 2 años para faltas leves y 5 años para faltas graves y para la sanción firme (Ordenanza 14.395, Anexo I, art. 90).
 
 
 ## Rutas, controles y SINAI
 
-Para infracciones cometidas en rutas provinciales o nacionales que atraviesan la Provincia de Salta (como la Ruta Nacional 9, la Ruta Nacional 51, la Ruta Nacional 34 o la Ruta Nacional 40), las multas son competencia provincial y se gestionan a través del sistema SINAI (Sistema Nacional de Administración de Infracciones) de la Agencia Nacional de Seguridad Vial. Estas infracciones no aparecen en el Tribunal Administrativo de Faltas. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+El Tribunal de Faltas de la capital sólo juzga las multas de la Municipalidad de Salta. Si te la hizo la Policía de la Provincia u otro municipio, no va a aparecer en Rentas: buscala en SINAI, por patente o documento, o usá el contacto que trae la notificación. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
 
-- Foto-radares
-- Exceso de velocidad en rutas
-- Controles provinciales
+- Actas de la Policía de la Provincia
+- Actas de otros municipios adheridos
 
-
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
 
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo en Salta, es fundamental verificar que no tenga multas de tránsito pendientes. Las infracciones impagas pueden bloquear la transferencia del dominio y generar costos inesperados para el comprador.
+Las multas en situación regular no frenan la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda no se borra con la venta. Buscá la patente antes de firmar y acordá quién la paga.
 
 
-## Puntos a revisar antes de operar
-
-- Las multas pendientes pueden impedir la transferencia del vehículo
-- El comprador puede heredar multas no declaradas por el vendedor
-- Verificar multas antes de la compra evita sorpresas y gastos no previstos
-
-
-## Consulta web usada como referencia
-
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar (formato viejo o nuevo: ABC123 o AB123CD).
-- **Verificación automática:** Nuestro sistema consulta en tiempo real las infracciones registradas en Tribunal Administrativo de Faltas de la Provincia de Salta.
-- **Revisá el resultado:** Vas a ver el detalle de cada acta o boleta: fecha, tipo de infracción, monto y estado de pago.
-- **Descargá tu informe:** Podés descargar un informe completo con todas las multas del vehículo en Salta y otros municipios.
 
 
 ## Flujo recomendado
@@ -185,26 +160,25 @@ Esta guía aplica para infracciones de tránsito en toda la Provincia de Salta
 
 ## Jurisdicciones cercanas o relacionadas
 
-- [Consultar multas en Almirante Brown por patente](https://patente.ar/multas-en-almirante-brown)
-- [Consultar multas en Avellaneda por patente](https://patente.ar/multas-en-avellaneda)
+- [Información de multas en Vaqueros](https://patente.ar/multas-en-vaqueros)
+- [Consultar multas en Tucumán por patente](https://patente.ar/multas-en-tucuman)
+- [Consultar multas nacionales en SINAI](https://patente.ar/multas-en-sinai)
 - [Consultar multas en CABA por patente](https://patente.ar/multas-en-caba)
-- [Consultar multas en Lanús por patente](https://patente.ar/multas-en-lanus)
-- [Consultar multas en Lomas de Zamora por patente](https://patente.ar/multas-en-lomas-de-zamora)
 
 
 ## Preguntas frecuentes para integradores
 
-### ¿Cómo puedo saber si tengo multas en Salta?
+### ¿Cómo consultar multas de tránsito en Salta por patente?
 
-Podés consultar si tu vehículo tiene multas de tránsito en Salta ingresando la patente en Patente.ar. Nuestro sistema verifica automáticamente las infracciones registradas en Tribunal Administrativo de Faltas y te muestra el detalle de cada acta pendiente.
+Entrá a Rentas Municipal, sección Automotor, «Multas de tránsito», y escribí el dominio sin espacios ni guiones. Vas a ver las pendientes de la capital y podés emitir la boleta. Si no aparece, buscá la patente también en SINAI.
 
-### ¿Qué necesito para consultar multas en Salta?
+### ¿Cómo consultar multas en Salta con DNI?
 
-Solo necesitás el número de patente (dominio) del vehículo. Aceptamos tanto el formato de patente vieja (ABC123) como el formato nuevo Mercosur (AB123CD).
+El portal de la Municipalidad no busca por DNI: pide la patente. Por documento podés buscar en SINAI las actas de la Policía y de los municipios adheridos.
 
-### ¿Cómo consultar multas en Salta por DNI?
+### ¿Dónde queda el Tribunal de Faltas de Salta?
 
-Actualmente, la consulta de multas en Salta se realiza por dominio del vehículo (patente), no por DNI. Ingresá la patente en Patente.ar para verificar si tiene infracciones pendientes. Si necesitás consultar multas asociadas a tu persona, podés acercarte a Tribunal Administrativo de Faltas con tu DNI.
+En Av. Paraguay 1240, en el Centro Cívico Municipal, de 8:00 a 14:00. Teléfono (0387) 416-0900; en el interno 1122 te dicen qué juzgado lleva tu acta.
 
 ## Probar Salta en Playground
 

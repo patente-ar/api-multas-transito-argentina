@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-quilmes/
 
 # API multas en Quilmes por patente
 
-Consultá tus multas de tránsito en Quilmes por patente y revisá qué organismo interviene, cómo pagar y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Quilmes, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-quilmes`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-quilmes`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Quilmes por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas de tránsito en Quilmes: Juzgado Municipal de Faltas, descargo y rutas en InfraccionesBA. Sitio oficial: quilmes.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en Quilmes por patente. Datos de organismo local, 
 | Pagina publica | [patente.ar/multas-en-quilmes](https://patente.ar/multas-en-quilmes) |
 | Slug publico | multas-en-quilmes |
 | Referencia de integracion | infracciones-quilmes |
-| Ultima actualizacion | 2026-05-20 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Juzgado Municipal de Faltas de Quilmes |
 | Host oficial | quilmes.gov.ar |
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Organismo o autoridad que interviene en la infracción
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
 - Canales oficiales de pago o atención publicados por la jurisdicción
@@ -65,9 +65,6 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Juzgado Municipal de Faltas de Quilmes
-- Direccion publicada: Alberdi 500, Quilmes, Buenos Aires
-- Horario publicado: Atención municipal en días hábiles; consultar turnos y canales vigentes en quilmes.gov.ar
-- Telefono o canal publicado: 0800-999-5656
 - Sitio oficial: [quilmes.gov.ar](https://www.quilmes.gov.ar/)
 
 
@@ -78,7 +75,7 @@ Quilmes publica canales de atención municipal y trámites vinculados con faltas
 
 ## Pago online
 
-Quilmes publica trámites digitales y canales de atención municipal. Para infracciones provinciales o nacionales, usá el portal del organismo emisor o SINAI.
+Quilmes publica trámites digitales y canales de atención municipal. Para infracciones provinciales o nacionales, usá InfraccionesBA o el portal del organismo emisor.
 
 
 ## Pago presencial
@@ -93,14 +90,14 @@ El pago voluntario, cuando corresponde, aparece en la liquidación oficial de la
 
 ## Descargo
 
-Si considerás que una multa en Quilmes fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Municipal de Faltas de Quilmes. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Quilmes fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado Municipal de Faltas de Quilmes.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Juzgado Municipal de Faltas de Quilmes o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Juzgado Municipal de Faltas de Quilmes o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Municipal de Faltas de Quilmes, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de Quilmes, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Quilmes, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Quilmes, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -153,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Quilmes, consultá multa
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Quilmes y las cruza con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Juzgado Municipal de Faltas de Quilmes.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Juzgado Municipal de Faltas de Quilmes.
 
 
 ## Flujo recomendado
@@ -192,15 +179,15 @@ Si estás por comprar o vender un vehículo vinculado a Quilmes, consultá multa
 
 ### ¿Cómo consultar multas en Quilmes por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Quilmes, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Quilmes.
 
 ### ¿Qué organismo gestiona las multas en Quilmes?
 
-Las actas municipales se canalizan por Juzgado Municipal de Faltas de Quilmes. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Juzgado Municipal de Faltas de Quilmes. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Quilmes online?
 
-Quilmes publica trámites digitales y canales de atención municipal. Para infracciones provinciales o nacionales, usá el portal del organismo emisor o SINAI.
+Quilmes publica trámites digitales y canales de atención municipal. Para infracciones provinciales o nacionales, usá InfraccionesBA o el portal del organismo emisor.
 
 ## Probar Quilmes en Playground
 

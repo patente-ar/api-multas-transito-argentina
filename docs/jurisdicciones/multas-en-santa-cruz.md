@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-santa-cruz/
 
 # API multas en Santa Cruz por patente
 
-Consultá tus multas de tránsito en Santa Cruz por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Santa Cruz, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-santa-cruz`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-santa-cruz`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Santa Cruz por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en Santa Cruz: Juzgado Provincial Administrativo de Infracciones de Tránsito (Ley 3935), en implementación.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,9 +20,9 @@ Consultá multas de tránsito en Santa Cruz por patente. Información oficial, p
 | Pagina publica | [patente.ar/multas-en-santa-cruz](https://patente.ar/multas-en-santa-cruz) |
 | Slug publico | multas-en-santa-cruz |
 | Referencia de integracion | infracciones-santa-cruz |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de Santa Cruz |
-| Host oficial | santacruz.gob.ar |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado Provincial Administrativo de Infracciones de Tránsito |
+| Host oficial | noticias.santacruz.gob.ar |
 
 ## Endpoint API
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Santa Cruz y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,23 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de Santa Cruz
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Santa Cruz antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Santa Cruz antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de Santa Cruz antes de gestionar un acta.
-- Sitio oficial: [santacruz.gob.ar](https://www.santacruz.gob.ar/)
+- Organismo o fuente informativa: Juzgado Provincial Administrativo de Infracciones de Tránsito
+- Sitio oficial: [noticias.santacruz.gob.ar](https://noticias.santacruz.gob.ar/organismos/gobernacion/vidal-encabezo-historica-entrega-de-flota-de-vehiculos-y-equipamiento-para-la-policia-de-santa-cruz)
 
 
 ## Contexto del organismo
 
-Gobierno de Santa Cruz es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de Santa Cruz, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La Ley Provincial 3935 creó el Juzgado Provincial Administrativo de Infracciones de Tránsito, que juzga las infracciones en rutas provinciales y nacionales que antes tramitaban los juzgados de paz. Según el Gobierno de Santa Cruz, su decreto reglamentario se firmó en julio de 2026, sus autoridades se presentaron el 11/11/2026 y la implementación es progresiva, con sedes previstas en Caleta Olivia, Puerto San Julián y Río Gallegos. Todavía no publica domicilios, horarios ni teléfonos.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de Santa Cruz. Si existe liquidación digital, usá únicamente el enlace publicado por Gobierno de Santa Cruz, SINAI o el organismo emisor del acta.
+No se confirmó un portal oficial único de pago online para todas las multas de Santa Cruz. Si existe liquidación digital, usá únicamente el enlace publicado por el Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz, SINAI o el organismo emisor del acta.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Santa Cruz. Presentate solo ante el canal indicado por Gobierno de Santa Cruz o por la notificación recibida, con dominio, DNI y número de acta.
+La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de Santa Cruz. Presentate solo ante el canal indicado por el Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz o por la notificación recibida, con dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +90,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Santa Cruz fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de Santa Cruz o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Santa Cruz fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Gobierno de Santa Cruz o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por el Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Santa C
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de Santa Cruz, puede no tramitarse por el canal local de Santa Cruz. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz, puede no tramitarse por el canal local de Santa Cruz. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Santa Cruz, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Santa Cruz, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +140,10 @@ Si estás por comprar o vender un vehículo vinculado a Santa Cruz, consultá mu
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de Santa Cruz y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de Santa Cruz.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por el Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz.
 
 
 ## Flujo recomendado
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones informadas por organismos de alcance provinc
 
 ### ¿Cómo consultar multas en Santa Cruz por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Santa Cruz, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Santa Cruz.
 
 ### ¿Qué organismo gestiona las multas en Santa Cruz?
 
-Las actas se gestionan por el organismo emisor. Para Santa Cruz, esta landing usa como fuente oficial Gobierno de Santa Cruz; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+La Ley Provincial 3935 creó el Juzgado Provincial Administrativo de Infracciones de Tránsito, que juzga las infracciones en rutas provinciales y nacionales que antes tramitaban los juzgados de paz. El organismo emisor figura en el acta: las infracciones de un municipio o de controles nacionales pueden corresponder a otra autoridad o a SINAI.
 
 ### ¿Puedo pagar multas de Santa Cruz online?
 
-Usá solo canales oficiales publicados por Gobierno de Santa Cruz, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por el Juzgado Provincial Administrativo de Infracciones de Tránsito de Santa Cruz, SINAI o el organismo que figure en el acta.
 
 ## Probar Santa Cruz en Playground
 

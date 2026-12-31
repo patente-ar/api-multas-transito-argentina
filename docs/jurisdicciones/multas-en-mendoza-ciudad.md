@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Mendoza Ciudad por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas de tránsito en Mendoza Ciudad. Pago, descargo y estacionamiento medido. Sitio oficial: ciudaddemendoza.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Mendoza Ciudad por patente. Datos de organismo 
 | Pagina publica | [patente.ar/multas-en-mendoza-ciudad](https://patente.ar/multas-en-mendoza-ciudad) |
 | Slug publico | multas-en-mendoza-ciudad |
 | Referencia de integracion | infracciones-mendoza-ciudad |
-| Ultima actualizacion | 2026-05-20 |
-| Organismo o fuente | Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Unidad de Juzgados de Tránsito |
 | Host oficial | ciudaddemendoza.gob.ar |
 
 ## Endpoint API
@@ -64,16 +64,16 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza
-- Direccion publicada: 9 de Julio 500, Ciudad de Mendoza
-- Horario publicado: Atención municipal en días hábiles; consultar turnos y canales vigentes en ciudaddemendoza.gob.ar
-- Telefono o canal publicado: 147 / 0800-222-248323
+- Organismo o fuente informativa: Unidad de Juzgados de Tránsito
+- Direccion publicada: Av. San Martín 188, Ciudad de Mendoza
+- Horario publicado: Lunes a viernes de 8:30 a 13:30
+- Telefono o canal publicado: 0261 449-5329 y 449-5331
 - Sitio oficial: [ciudaddemendoza.gob.ar](https://ciudaddemendoza.gob.ar/)
 
 
 ## Contexto del organismo
 
-La Ciudad de Mendoza publica canales oficiales para consultar y pagar multas de tránsito municipales, además de información sobre estacionamiento medido y juzgados administrativos de tránsito.
+La Ciudad de Mendoza publica canales oficiales para consultar y pagar multas de tránsito municipales, además de información sobre estacionamiento medido y sobre la Unidad de Juzgados de Tránsito, que gestiona las actas municipales. Dirección, horario y teléfono verificados el 25/11/2026 en ciudaddemendoza.gob.ar.
 
 
 ## Pago online
@@ -83,7 +83,7 @@ La Ciudad de Mendoza publica canales digitales para consultas y pagos municipale
 
 ## Pago presencial
 
-Las actas municipales se gestionan ante los Juzgados Administrativos de Tránsito o por los canales oficiales de la Ciudad de Mendoza.
+Las actas municipales se gestionan ante la Unidad de Juzgados de Tránsito o por los canales oficiales de la Ciudad de Mendoza.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +93,14 @@ El beneficio de pago voluntario depende del estado del acta y debe figurar en la
 
 ## Descargo
 
-Si considerás que una multa en Mendoza Ciudad fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Mendoza Ciudad fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de la Unidad de Juzgados de Tránsito de la Ciudad de Mendoza. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial de la Unidad de Juzgados de Tránsito de la Ciudad de Mendoza o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a la Unidad de Juzgados de Tránsito de la Ciudad de Mendoza, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +128,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Mendoza Ciudad, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Mendoza Ciudad, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +146,7 @@ Si estás por comprar o vender un vehículo vinculado a Mendoza Ciudad, consult�
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Mendoza Ciudad y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de la Unidad de Juzgados de Tránsito de la Ciudad de Mendoza.
 
 
 ## Flujo recomendado
@@ -198,7 +188,7 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Mendo
 
 ### ¿Qué organismo gestiona las multas en Mendoza Ciudad?
 
-Las actas municipales se canalizan por Unidad de Juzgados Administrativos de Tránsito de la Ciudad de Mendoza. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por la Unidad de Juzgados de Tránsito de la Ciudad de Mendoza. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Mendoza Ciudad online?
 

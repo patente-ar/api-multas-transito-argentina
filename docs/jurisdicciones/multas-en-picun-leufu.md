@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en Picún Leufú por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Multas de tránsito en Picún Leufú: la Municipalidad no publica juzgado de faltas; cómo pagar y hacer el descargo. Sitio oficial: picunleufu.gob.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en Picún Leufú por patente. Datos de organismo l
 | Pagina publica | [patente.ar/multas-en-picun-leufu](https://patente.ar/multas-en-picun-leufu) |
 | Slug publico | multas-en-picun-leufu |
 | Referencia de integracion | infracciones-picun-leufu |
-| Ultima actualizacion | 2026-05-20 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Municipalidad de Picún Leufú |
 | Host oficial | picunleufu.gob.ar |
 
@@ -65,9 +65,6 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 ## Fuente local y canales oficiales
 
 - Organismo o fuente informativa: Municipalidad de Picún Leufú
-- Direccion publicada: No publicada en la fuente oficial consultada
-- Horario publicado: No publicado en la fuente oficial consultada
-- Telefono o canal publicado: No publicado en la fuente oficial consultada
 - Sitio oficial: [picunleufu.gob.ar](https://picunleufu.gob.ar/)
 
 
@@ -128,20 +125,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Picún Leufú, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Picún Leufú, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar

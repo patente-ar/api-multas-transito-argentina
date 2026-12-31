@@ -12,7 +12,7 @@ Esta pagina forma parte del repo publico [api-multas-transito-argentina](https:/
 
 ## Resumen local
 
-Consultá multas de tránsito en San Miguel por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas de tránsito en San Miguel: Juzgado Municipal de Faltas N.º 4, descargo y rutas en InfraccionesBA. Sitio oficial: msm.gov.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en San Miguel por patente. Datos de organismo loca
 | Pagina publica | [patente.ar/multas-en-san-miguel](https://patente.ar/multas-en-san-miguel) |
 | Slug publico | multas-en-san-miguel |
 | Referencia de integracion | infracciones-san-miguel |
-| Ultima actualizacion | 2026-05-20 |
-| Organismo o fuente | Juzgado de Faltas de San Miguel |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Juzgado Municipal de Faltas N.º 4 de San Miguel |
 | Host oficial | msm.gov.ar |
 
 ## Endpoint API
@@ -64,16 +64,15 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado de Faltas de San Miguel
-- Direccion publicada: Av. Presidente Perón 4272, San Miguel, Buenos Aires
-- Horario publicado: Atención municipal en días hábiles; consultar turnos y canales vigentes en msm.gov.ar
-- Telefono o canal publicado: 0800-222-8324
+- Organismo o fuente informativa: Juzgado Municipal de Faltas N.º 4 de San Miguel
+- Direccion publicada: Sarmiento 1513, 1.º piso, San Miguel
+- Horario publicado: 8:00 a 14:00
 - Sitio oficial: [msm.gov.ar](https://www.msm.gov.ar/)
 
 
 ## Contexto del organismo
 
-San Miguel publica canales municipales para atención ciudadana, trámites e infracciones locales. Las actas de tránsito municipales se gestionan ante el Juzgado de Faltas o el área indicada por el municipio.
+San Miguel publica canales municipales para atención ciudadana, trámites e infracciones locales. Las actas de tránsito municipales se gestionan ante el Juzgado Municipal de Faltas N.º 4 o el área indicada por el municipio. Dirección y horario verificados el 25/11/2026 en InfraccionesBA, el listado provincial de juzgados de tránsito.
 
 
 ## Pago online
@@ -83,7 +82,7 @@ San Miguel publica canales digitales municipales; el medio de pago válido depen
 
 ## Pago presencial
 
-Podés gestionar actas municipales ante el Juzgado de Faltas o los canales oficiales de San Miguel. Llevá dominio, DNI y número de acta.
+Podés gestionar actas municipales ante el Juzgado Municipal de Faltas N.º 4 o los canales oficiales de San Miguel. Llevá dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +92,14 @@ El pago voluntario, cuando corresponde, aparece en la liquidación oficial de la
 
 ## Descargo
 
-Si considerás que una multa en San Miguel fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado de Faltas de San Miguel. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Miguel fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Juzgado Municipal de Faltas N.º 4 de San Miguel. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Juzgado de Faltas de San Miguel o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Juzgado Municipal de Faltas N.º 4 de San Miguel o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +117,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado de Faltas de San Miguel, puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Las infracciones de tránsito en rutas, caminos, autopistas, autovías o semiautopistas provinciales o nacionales que pasan por el partido de San Miguel, aunque crucen el ejido urbano, las juzga la Justicia Administrativa de Infracciones de Tránsito Provincial (Ley 13.927, art. 32). Por eso pueden no figurar entre las multas municipales: consultalas en InfraccionesBA, el sitio de la Provincia. Si la infracción fue en una ruta nacional y tu domicilio está en una jurisdicción adherida al sistema de cooperación interprovincial, podés pedir que la juzgue el juez de tu domicilio. Referencia: [infraccionesba.gba.gob.ar](https://infraccionesba.gba.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +127,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Controles provinciales
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Miguel, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Miguel, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -156,7 +145,7 @@ Si estás por comprar o vender un vehículo vinculado a San Miguel, consultá mu
 - **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
 - **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para San Miguel y las cruza con otras jurisdicciones integradas.
 - **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Juzgado de Faltas de San Miguel.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Juzgado Municipal de Faltas N.º 4 de San Miguel.
 
 
 ## Flujo recomendado
@@ -193,7 +182,7 @@ Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San M
 
 ### ¿Qué organismo gestiona las multas en San Miguel?
 
-Las actas municipales se canalizan por Juzgado de Faltas de San Miguel. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Juzgado Municipal de Faltas N.º 4 de San Miguel. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de San Miguel online?
 

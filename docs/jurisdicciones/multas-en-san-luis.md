@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-san-luis/
 
 # API multas en San Luis por patente
 
-Consultá tus multas de tránsito en San Luis por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en San Luis, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-san-luis`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-san-luis`.
 
 ## Resumen local
 
-Consultá multas de tránsito en San Luis por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Cómo consultar y pagar multas de tránsito en San Luis: Unidad Provincial de Juzgamiento de Contravenciones, sede en Terrazas del Portezuelo y descargo.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en San Luis por patente. Información oficial, pag
 | Pagina publica | [patente.ar/multas-en-san-luis](https://patente.ar/multas-en-san-luis) |
 | Slug publico | multas-en-san-luis |
 | Referencia de integracion | infracciones-san-luis |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Autoridad provincial de infracciones de San Luis |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Unidad Provincial de Juzgamiento de Contravenciones |
 | Host oficial | sanluis.gov.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para San Luis y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,26 +64,26 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Autoridad provincial de infracciones de San Luis
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de San Luis antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de San Luis antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Gobierno de San Luis antes de gestionar un acta.
+- Organismo o fuente informativa: Unidad Provincial de Juzgamiento de Contravenciones
+- Direccion publicada: Edificio Estrategia, Bloque 1, Terrazas del Portezuelo, San Luis
+- Horario publicado: 8:00 a 20:00
+- Telefono o canal publicado: 0266 445-2000 (int. 3612, 3615 y 3616)
 - Sitio oficial: [sanluis.gov.ar](https://www.sanluis.gov.ar/)
 
 
 ## Contexto del organismo
 
-Gobierno de San Luis es la fuente oficial usada para esta landing. Si una multa fue emitida por la Provincia de San Luis, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La Subdirección Unidad Provincial de Juzgamiento de Contravenciones, del Ministerio de Seguridad, aplica la Ley X-0630-2008 de Tránsito y Seguridad Vial en rutas, caminos y autovías fuera de los ejidos municipales. El acta trae un código de barras para pagar con los medios que indica. Dirección, horario y teléfono verificados el 25/11/2026 en seguridad.sanluis.gov.ar.
 
 
 ## Pago online
 
-No se confirmó un portal oficial único de pago online para todas las multas de San Luis. Si existe liquidación digital, usá únicamente el enlace publicado por Gobierno de San Luis, SINAI o el organismo emisor del acta.
+La Unidad Provincial de Juzgamiento de Contravenciones no publica un portal de pago: el acta trae un código de barras para pagar con los medios que indica.
 
 
 ## Pago presencial
 
-La fuente oficial consultada no publica en forma suficiente un punto presencial único para todas las actas de San Luis. Presentate solo ante el canal indicado por Gobierno de San Luis o por la notificación recibida, con dominio, DNI y número de acta.
+La Unidad Provincial de Juzgamiento de Contravenciones atiende en el Edificio Estrategia, Bloque 1, de Terrazas del Portezuelo, de 8:00 a 20:00. Llevá dominio, DNI y número de acta.
 
 
 ## Pago voluntario o descuento
@@ -93,14 +93,14 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en San Luis fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Autoridad provincial de infracciones de San Luis o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en San Luis fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de la Unidad Provincial de Juzgamiento de Contravenciones de San Luis o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial publicado por Gobierno de San Luis o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial publicado por la Unidad Provincial de Juzgamiento de Contravenciones de San Luis o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por número de expediente, acta o dominio.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en San Lui
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Autoridad provincial de infracciones de San Luis, puede no tramitarse por el canal local de San Luis. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a la Unidad Provincial de Juzgamiento de Contravenciones de San Luis, puede no tramitarse por el canal local de San Luis. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +131,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a San Luis, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a San Luis, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,10 +143,10 @@ Si estás por comprar o vender un vehículo vinculado a San Luis, consultá mult
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para la Provincia de San Luis y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Gobierno de San Luis.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por la Unidad Provincial de Juzgamiento de Contravenciones de San Luis.
 
 
 ## Flujo recomendado
@@ -181,15 +181,15 @@ Esta guía aplica para infracciones informadas por organismos de alcance provinc
 
 ### ¿Cómo consultar multas en San Luis por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para San Luis, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en San Luis.
 
 ### ¿Qué organismo gestiona las multas en San Luis?
 
-Las actas se gestionan por el organismo emisor. Para San Luis, esta landing usa como fuente oficial Gobierno de San Luis; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+La Subdirección Unidad Provincial de Juzgamiento de Contravenciones, del Ministerio de Seguridad, aplica la Ley X-0630-2008 de Tránsito y Seguridad Vial en rutas, caminos y autovías fuera de los ejidos municipales. El organismo emisor figura en el acta: las infracciones de un municipio o de controles nacionales pueden corresponder a otra autoridad o a SINAI.
 
 ### ¿Puedo pagar multas de San Luis online?
 
-Usá solo canales oficiales publicados por Gobierno de San Luis, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por la Unidad Provincial de Juzgamiento de Contravenciones de San Luis, SINAI o el organismo que figure en el acta.
 
 ## Probar San Luis en Playground
 

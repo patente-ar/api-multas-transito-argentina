@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-caminos-de-las-sierras/
 
 # API multas en Caminos de las Sierras por patente
 
-Consultá tus multas de tránsito en el corredor de Caminos de las Sierras por patente y revisá qué organismo interviene, cómo pagar y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Caminos de las Sierras, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-caminos-de-las-sierras`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-caminos-sierras`.
 
 ## Resumen local
 
-Consultá multas de tránsito en el corredor de Caminos de las Sierras por patente. Datos de organismo local, pago, descargos y rutas/SINAI con fuentes oficiales.
+Cómo consultar y pagar multas en el corredor de Caminos de las Sierras: peaje electrónico, actas y descargo. Sitio oficial: caminosdelassierras.com.ar.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,7 +20,7 @@ Consultá multas de tránsito en el corredor de Caminos de las Sierras por paten
 | Pagina publica | [patente.ar/multas-en-caminos-de-las-sierras](https://patente.ar/multas-en-caminos-de-las-sierras) |
 | Slug publico | multas-en-caminos-de-las-sierras |
 | Referencia de integracion | infracciones-caminos-sierras |
-| Ultima actualizacion | 2026-05-20 |
+| Ultima actualizacion | 2026-12-31 |
 | Organismo o fuente | Caminos de las Sierras S.A. |
 | Host oficial | caminosdelassierras.com.ar |
 
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Organismo o autoridad que interviene en la infracción
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
 - Canales oficiales de pago o atención publicados por la jurisdicción
@@ -73,7 +73,7 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Contexto del organismo
 
-Caminos de las Sierras administra la Red de Accesos a Córdoba y publica canales de atención para consultas vinculadas a peaje, tránsito y actas asociadas a su corredor. Las infracciones pueden convivir con controles provinciales o nacionales según el tramo y el organismo emisor.
+Caminos de las Sierras administra la Red de Accesos a Córdoba y publica canales de atención para consultas vinculadas a peaje, tránsito y actas asociadas a su corredor. Las infracciones pueden convivir con controles provinciales o nacionales según el tramo y el organismo emisor. Teléfono de peaje electrónico verificado el 25/11/2026 en caminosdelassierras.com.ar.
 
 
 ## Pago online
@@ -93,14 +93,14 @@ El beneficio de pago voluntario depende del acta y del organismo emisor. La liqu
 
 ## Descargo
 
-Si considerás que una multa en el corredor de Caminos de las Sierras fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Caminos de las Sierras S.A.. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en el corredor de Caminos de las Sierras fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Caminos de las Sierras S.A..
 
 
 ## Pasos de descargo
 
 - **Identificá el acta:** Reuní número de acta, dominio, fecha de infracción y organismo emisor.
 - **Prepará la documentación:** Tené a mano DNI, licencia, cédula o título del vehículo y la prueba que respalde tu presentación.
-- **Presentá el descargo:** Usá el canal oficial de Caminos de las Sierras S.A. o el que indique la notificación recibida.
+- **Presentá el descargo:** Usá el canal oficial del Caminos de las Sierras S.A. o el que indique la notificación recibida.
 - **Seguimiento:** Guardá constancia de la presentación y consultá el estado por el número de expediente o acta.
 
 
@@ -118,7 +118,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo dependen d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Caminos de las Sierras S.A., puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Caminos de las Sierras S.A., puede no tramitarse por el canal municipal. En esos casos conviene consultar el sistema SINAI o el organismo emisor que figura en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -128,20 +128,10 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 - Peajes impagos
 
 
-## Valores orientativos publicados
-
-| Infraccion | Rango UF |
-| --- | --- |
-| Estacionamiento en lugar prohibido | 50 a 200 UF |
-| Exceso de velocidad | 100 a 500 UF |
-| No respetar semáforo en rojo | 200 a 1000 UF |
-| Alcoholemia positiva | 500 a 2000 UF |
-| Conducir sin licencia | 300 a 1500 UF |
-
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Caminos de las Sierras, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Caminos de las Sierras, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -153,10 +143,10 @@ Si estás por comprar o vender un vehículo vinculado a Caminos de las Sierras, 
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar consulta las infracciones disponibles para Caminos de las Sierras y las cruza con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
-- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial de Caminos de las Sierras S.A..
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
+- **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, seguí el canal oficial del Caminos de las Sierras S.A..
 
 
 ## Flujo recomendado
@@ -192,11 +182,11 @@ Esta guía aplica para infracciones de tránsito en toda la red concesionada
 
 ### ¿Cómo consultar multas en Caminos de las Sierras por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Caminos de las Sierras, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Caminos de las Sierras.
 
 ### ¿Qué organismo gestiona las multas en Caminos de las Sierras?
 
-Las actas municipales se canalizan por Caminos de las Sierras S.A.. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
+Las actas municipales se canalizan por el Caminos de las Sierras S.A.. Las infracciones de rutas o controles provinciales y nacionales pueden corresponder a otra autoridad.
 
 ### ¿Puedo pagar multas de Caminos de las Sierras online?
 

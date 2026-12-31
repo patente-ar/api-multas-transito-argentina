@@ -6,13 +6,13 @@ permalink: /jurisdicciones/multas-en-tabay/
 
 # API multas en Tabay por patente
 
-Consultá tus multas de tránsito en Tabay por patente y revisá qué organismo interviene, cómo seguir el pago y dónde presentar un descargo.
+Cómo identificar al organismo que labró una multa en Tabay, averiguar el importe y presentar un descargo.
 
 Esta pagina forma parte del repo publico [api-multas-transito-argentina](https://github.com/patente-ar/api-multas-transito-argentina) y funciona como documentacion tecnica para la jurisdiccion `multas-en-tabay`. La API usa el endpoint unico `POST /v1/consultas`, API key del producto `infracciones`, idempotencia y webhook de resultado. Referencia interna de cobertura: `infracciones-tabay`.
 
 ## Resumen local
 
-Consultá multas de tránsito en Tabay por patente. Información oficial, pago, descargos y controles de rutas/SINAI.
+Multas de tránsito en Tabay: el Municipio no publica juzgado de faltas; cómo pagar y hacer el descargo. Ficha de Tabay en Munired.
 
 | Dato | Valor |
 | --- | --- |
@@ -20,8 +20,8 @@ Consultá multas de tránsito en Tabay por patente. Información oficial, pago, 
 | Pagina publica | [patente.ar/multas-en-tabay](https://patente.ar/multas-en-tabay) |
 | Slug publico | multas-en-tabay |
 | Referencia de integracion | infracciones-tabay |
-| Ultima actualizacion | 2026-06-30 |
-| Organismo o fuente | Juzgado Administrativo de Faltas de Tabay |
+| Ultima actualizacion | 2026-12-31 |
+| Organismo o fuente | Municipio de Tabay |
 | Host oficial | munired.mcypcorrientes.gob.ar |
 
 ## Endpoint API
@@ -53,7 +53,7 @@ x-token: orden-externa-001
 
 ## Que datos puede integrar
 
-- Consulta de infracciones por dominio del vehículo
+- Búsqueda por dominio en las fuentes habilitadas
 - Jurisdicción declarada para Tabay y provincia asociada
 - Organismo o autoridad que interviene en la infracción cuando el proveedor lo devuelve
 - Fecha, motivo, estado y monto informado cuando la jurisdicción lo devuelve
@@ -64,16 +64,13 @@ La disponibilidad efectiva por API puede depender del contrato, la fuente activa
 
 ## Fuente local y canales oficiales
 
-- Organismo o fuente informativa: Juzgado Administrativo de Faltas de Tabay
-- Direccion publicada: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - Tabay antes de gestionar un acta.
-- Horario publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - Tabay antes de gestionar un acta.
-- Telefono o canal publicado: No publicada en la fuente oficial consultada; verificar el dato vigente en Munired Corrientes - Tabay antes de gestionar un acta.
+- Organismo o fuente informativa: Municipio de Tabay
 - Sitio oficial: [munired.mcypcorrientes.gob.ar](https://munired.mcypcorrientes.gob.ar/municipios-de-corrientes/tabay)
 
 
 ## Contexto del organismo
 
-Munired Corrientes - Tabay es la fuente oficial usada para esta landing. Si una multa fue emitida por el Municipio de Tabay, el trámite de pago, liquidación o descargo debe seguir el canal oficial indicado por el organismo emisor. Cuando la fuente no publica un juzgado específico, Patente.ar lo deja explicitado para no inventar datos administrativos.
+La ficha del Municipio de Tabay en Munired, el portal de municipios de la Provincia de Corrientes, no nombra un juzgado ni un tribunal de faltas. Si una multa fue emitida por el Municipio de Tabay, el trámite de pago, liquidación o descargo debe seguir el canal oficial del Municipio de Tabay o el indicado en la notificación.
 
 
 ## Pago online
@@ -93,7 +90,7 @@ El pago voluntario o descuento por pronto pago depende de la liquidación oficia
 
 ## Descargo
 
-Si considerás que una multa en Tabay fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial de Juzgado Administrativo de Faltas de Tabay o por el medio indicado en la notificación. Antes de iniciar el trámite, consultá la patente en Patente.ar para ubicar las actas disponibles.
+Si considerás que una multa en Tabay fue mal labrada o tenés documentación para impugnarla, presentá el descargo por el canal oficial del Municipio de Tabay o por el medio indicado en la notificación.
 
 
 ## Pasos de descargo
@@ -118,7 +115,7 @@ Los plazos para pagar, adherir a pago voluntario o presentar descargo en Tabay d
 
 ## Rutas, controles y SINAI
 
-Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta a Juzgado Administrativo de Faltas de Tabay, puede no tramitarse por el canal local de Tabay. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
+Si la infracción fue labrada en rutas nacionales, provinciales o por una autoridad distinta al Municipio de Tabay, puede no tramitarse por el canal local de Tabay. En esos casos conviene consultar SINAI o el organismo emisor que figure en el acta. Referencia nacional: [SINAI](https://consultainfracciones.seguridadvial.gob.ar).
 
 
 ## Controles frecuentes
@@ -131,7 +128,7 @@ Si la infracción fue labrada en rutas nacionales, provinciales o por una autori
 
 ## Compra venta y riesgo operativo
 
-Si estás por comprar o vender un vehículo vinculado a Tabay, consultá multas pendientes antes de cerrar la operación. Las infracciones impagas pueden complicar transferencias, renovar documentación o generar costos no previstos.
+Si estás por comprar o vender un vehículo vinculado a Tabay, consultá multas pendientes antes de cerrar la operación. Las multas en situación regular no impiden inscribir la transferencia (artículo 9 del Régimen Jurídico del Automotor), pero la deuda sigue existiendo: conviene acordar quién la paga antes de firmar.
 
 
 ## Puntos a revisar antes de operar
@@ -143,9 +140,9 @@ Si estás por comprar o vender un vehículo vinculado a Tabay, consultá multas 
 
 ## Consulta web usada como referencia
 
-- **Ingresá el dominio:** Escribí la patente del vehículo en el buscador de Patente.ar, con formato viejo o Mercosur.
-- **Consulta por jurisdicción:** Patente.ar deja preparada la consulta para el Municipio de Tabay y cruza el dominio con otras jurisdicciones integradas.
-- **Revisá el detalle:** Cuando hay actas disponibles, vas a ver fecha, motivo, estado, monto informado y organismo emisor.
+- **Identificá el acta:** Buscá el dominio, el número de acta y el organismo emisor en la notificación.
+- **Revisá las fuentes disponibles:** Al ingresar una patente, el informe muestra las actas que devuelven las fuentes disponibles. Un resultado vacío no acredita libre deuda.
+- **Revisá el detalle:** Compará el dominio, el lugar, la fecha y el organismo emisor con los datos de tu notificación.
 - **Usá el canal oficial:** Para pagar, pedir una liquidación o presentar descargo, verificá siempre el canal oficial publicado por Munired Corrientes - Tabay.
 
 
@@ -181,15 +178,15 @@ Esta guía aplica para infracciones de tránsito vinculadas con la jurisdicción
 
 ### ¿Cómo consultar multas en Tabay por patente?
 
-Ingresá el dominio en Patente.ar. Si la jurisdicción devuelve datos para Tabay, vas a ver las infracciones disponibles y el organismo que interviene.
+Consultá al organismo que figura en la notificación con el dominio y, si lo tenés, el número de acta. Un informe sin resultados no descarta multas en Tabay.
 
 ### ¿Qué organismo gestiona las multas en Tabay?
 
-Las actas se gestionan por el organismo emisor. Para Tabay, esta landing usa como fuente oficial Munired Corrientes - Tabay; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
+Depende de quién labró el acta. Las municipales las gestiona el municipio de Tabay; las infracciones de rutas o controles nacionales pueden corresponder a SINAI u otra autoridad.
 
 ### ¿Puedo pagar multas de Tabay online?
 
-Usá solo canales oficiales publicados por Munired Corrientes - Tabay, SINAI o el organismo que figure en el acta. Si Patente.ar no recibe un portal de pago confirmado, no inventa enlaces de pago.
+Usá solo canales oficiales publicados por Munired Corrientes - Tabay, SINAI o el organismo que figure en el acta.
 
 ## Probar Tabay en Playground
 
